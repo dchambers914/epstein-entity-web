@@ -1,0 +1,896 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Epstein Entity Web: the map</title><meta name="description" content="An interactive map of 474 companies, trusts, people and banks tied to Jeffrey Epstein, with 4,341 itemised payments and a source for every one."><link rel="canonical" href="https://dchambers914.github.io/epstein-entity-web/map/"><meta property="og:type" content="website"><meta property="og:title" content="Epstein Entity Web: the map"><meta property="og:description" content="An interactive map of 474 companies, trusts, people and banks tied to Jeffrey Epstein, with 4,341 itemised payments and a source for every one."><meta property="og:url" content="https://dchambers914.github.io/epstein-entity-web/map/"><meta property="og:image" content="https://dchambers914.github.io/epstein-entity-web/assets/share.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../assets/font.css">
+<style>
+/* VOICE: sober investigator's working file, clinical
+   IDEA: a sea chart of holdings, St. Thomas waters as the ground
+   PICTURE: the live network graph, large, nodes coloured by kind, border by source strength
+   COLOUR and TYPE: deep sea ground, sky, white, signal pink for unverified; Hanken Grotesk
+   LAYOUT: title strip, search bar with results, graph + dossier panel, money timeline, events, registry table, sources */
+:root{color-scheme:light dark;--sea:#0a2540;--sea2:#0f3157;--sky:#8fd3ff;--pink:#ff5c8a;--bg:light-dark(#f4f7fb,#061a2e);--ink:light-dark(#0a2540,#e9f2fb);--mut:light-dark(#4a6582,#93acc6);--line:light-dark(#d5e0ec,#1d3d60);--card:light-dark(#fff,#0b2440);--hl:light-dark(#eaf3fb,#0f2e4f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(20px,3vw,40px) max(4vw,14px)}
+.wrap{max-width:1320px;margin:0 auto}
+h1,h2{font-weight:300;line-height:1.05;text-wrap:balance;margin:0}
+a{color:inherit}
+button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--sky);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:6.5em;margin-inline-start:-7em;white-space:normal;color:var(--mut)}.stack td:empty{display:none}}
+
+.top{background:var(--sea);color:#fff}
+.top h1{font-size:clamp(30px,4.5vw,48px)}
+.top p{color:#b9d3ea;max-width:70ch;margin:10px 0 0}
+.kpis{display:flex;flex-wrap:wrap;gap:10px 34px;margin-top:18px}
+.kpis b{display:block;font-size:30px;font-weight:300;color:var(--sky)}
+.kpis span{font-size:14px;color:#b9d3ea}
+
+/* search */
+.sbar{position:relative;display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.sbox{position:relative;flex:1 1 360px}
+.sbox input{width:100%;font:inherit;font-size:17px;padding:12px 44px 12px 16px;border:2px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);min-height:50px}
+.sbox input:focus{border-color:var(--sky);outline:none}
+.sbox .x{position:absolute;right:6px;top:50%;translate:0 -50%;width:38px;height:38px;border:0;background:none;color:var(--mut);cursor:pointer;font-size:22px;border-radius:8px}
+.res{position:absolute;z-index:20;left:0;right:0;top:calc(100% + 6px);background:var(--card);border:1px solid var(--line);border-radius:12px;box-shadow:0 12px 32px #0004;max-height:min(60vh,460px);overflow:auto;display:none}
+.res.open{display:block}
+.res button{display:grid;grid-template-columns:14px minmax(0,1fr) auto;gap:4px 10px;width:100%;text-align:left;padding:10px 14px;border:0;background:none;cursor:pointer;border-bottom:1px solid var(--line)}
+.res button[aria-selected=true],.res button:hover{background:var(--hl)}
+.res i{width:12px;height:12px;border-radius:50%;margin-top:6px}
+.res b{font-weight:600}.res small{grid-column:2/4;color:var(--mut);font-size:13px;line-height:1.4}
+.res em{font-style:normal;background:#ffd2a655;border-radius:3px}
+.res .k{font-size:12px;color:var(--mut);align-self:center}
+.res .none{padding:14px;color:var(--mut)}
+.count{font-size:14px;color:var(--mut)}
+.row2{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:12px}
+.lbl{font-size:13px;color:var(--mut);margin-right:2px}
+.chip{font-size:14px;min-height:40px;padding:0 13px;border-radius:20px;border:1px solid var(--line);background:var(--card);cursor:pointer;display:inline-flex;align-items:center;gap:7px}
+.chip[aria-pressed=false]{opacity:.45}
+.tog.money{border:1px solid #d7c27a;border-radius:20px;padding:4px 12px}
+.flowtip{white-space:pre-line;max-width:420px;font-size:13px}
+.chip.topic{border-style:dashed}
+.chip i{width:11px;height:11px;border-radius:50%;display:inline-block}
+select{font:inherit;font-size:15px;min-height:40px;padding:0 10px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+.tog{display:inline-flex;align-items:center;gap:8px;font-size:14px;min-height:40px;cursor:pointer}
+.tog input{width:18px;height:18px;accent-color:var(--sky)}
+
+/* main */
+.main{display:grid;grid-template-columns:minmax(0,1fr) 380px;gap:16px;margin-top:14px}
+@media(max-width:960px){.main{grid-template-columns:minmax(0,1fr)}}
+.fig{position:relative;height:clamp(460px,72vh,780px);background:var(--sea);border-radius:14px;overflow:hidden}
+#net{position:absolute;inset:0}
+#load{position:absolute;inset:0;pointer-events:none;display:grid;place-items:center;color:#b9d3ea}
+.figbar{position:absolute;left:10px;top:10px;right:10px;display:flex;flex-wrap:wrap;gap:6px;pointer-events:none;z-index:5}
+.figbar>*{pointer-events:auto}
+.fb{background:#0a2540e6;color:#e9f2fb;border:1px solid #2d557e;border-radius:9px;min-height:36px;padding:0 11px;font-size:13px;cursor:pointer;display:inline-flex;align-items:center;gap:6px}
+.fb[aria-pressed=true]{background:#8fd3ff;color:#0a2540;border-color:#8fd3ff}
+.fb.crumb{cursor:default;background:#ff5c8a;border-color:#ff5c8a;color:#fff}
+.hint{position:absolute;left:12px;bottom:10px;font-size:12px;color:#b9d3ea;pointer-events:none}
+.legend{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:13px;color:var(--mut);margin-top:10px}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.lb{width:18px;height:12px;border-radius:6px;border:2px solid var(--mut)}
+
+.panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;align-self:start;max-height:clamp(460px,72vh,780px);overflow:auto}
+.panel h2{font-size:25px;font-weight:400;padding-right:44px}
+.pclose{position:sticky;top:0;float:right;margin:-6px -8px 0 0;width:40px;height:40px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--mut);font-size:24px;line-height:1;cursor:pointer;z-index:2}
+.pclose:hover{color:var(--ink,inherit);border-color:#8fd3ff}
+.panel dl{display:grid;grid-template-columns:6.5em minmax(0,1fr);gap:4px 10px;margin:12px 0;font-size:15px}
+.panel dt{color:var(--mut)}.panel dd{margin:0}
+.panel h3{font-size:14px;font-weight:600;margin:16px 0 4px;color:var(--mut);text-transform:uppercase;letter-spacing:.04em}
+.role{font-size:15px;margin:6px 0 0;padding-left:18px}.role li{margin:5px 0}
+.conn{list-style:none;padding:0;margin:4px 0;font-size:14px}
+.conn li{padding:5px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:12px minmax(0,1fr);gap:8px}
+.conn i{width:10px;height:10px;border-radius:50%;margin-top:6px}
+.conn button{border:0;background:none;padding:0;text-align:left;cursor:pointer;text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:3px}
+.conn span{color:var(--mut)}
+.srcl{padding-left:18px;font-size:14px;margin:4px 0}.srcl li{margin:4px 0}
+.acts{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.tag{display:inline-block;font-size:13px;padding:2px 10px;border-radius:12px;margin-top:6px}
+.lt{display:inline-block;font-size:11.5px;padding:0 7px;border-radius:9px;border:1px solid currentColor;margin:0 4px 0 2px;white-space:nowrap;opacity:.95}
+.sref{font-size:12px;margin-left:3px;white-space:nowrap}
+.lnk{list-style:none;padding:0;margin:4px 0;font-size:14px}.lnk>li{padding:8px 0;border-bottom:1px solid var(--line)}.lnk .srcl{margin:4px 0 0}.sk{font-size:12px;color:var(--mut);white-space:nowrap}
+.sw{font-size:11.5px;color:var(--mut);white-space:nowrap;margin-left:6px;border:1px solid var(--line);border-radius:8px;padding:0 6px}
+.sw.st{border-color:#e3c766;color:light-dark(#7a5c00,#e3c766)}
+.pin{font:inherit;font-size:15px;min-height:40px;padding:0 12px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);flex:1 1 190px;max-width:270px;min-width:0}
+.pin:focus{border-color:var(--sky);outline:none}
+.hops{margin:6px 0 14px;padding-left:22px}.hops li{margin:7px 0;line-height:1.45}.hops li button{border:0;background:none;padding:0;color:var(--sky);cursor:pointer;font:inherit;font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.ll{display:inline-block;width:22px;border-top:3px solid var(--mut);vertical-align:middle}
+#grow{margin:14px 0 0}#mrmap{margin:10px 0 0;padding:10px 16px}
+#grow .chip{min-width:92px;justify-content:center}
+.edgetip{white-space:pre-line;max-width:440px;font-size:13px}
+.chip.ltc i{width:16px;height:4px;border-radius:2px}
+.chip.preset{border-style:dashed}
+.t-court{background:#8fd3ff33;color:light-dark(#0a4f7a,#8fd3ff)}.t-news{background:#ffffff22;border:1px dashed var(--mut)}.t-secondary{background:#ff5c8a26;color:light-dark(#b3204d,#ff8fae)}
+.muted{color:var(--mut);font-size:14px}
+
+.reg h2{font-size:30px;margin-bottom:6px}
+.reg p{color:var(--mut);margin:0 0 14px}
+table{width:100%;border-collapse:collapse;font-size:14.5px}
+th{text-align:left;font-weight:600;font-size:13.5px;color:var(--mut);border-bottom:2px solid var(--line);padding:8px;white-space:nowrap}
+th button{border:0;background:none;padding:0;cursor:pointer;font-weight:600;color:inherit}
+td{border-bottom:1px solid var(--line);padding:8px;vertical-align:top}
+td.r{max-width:60ch}
+tr.row{cursor:pointer}tr.row:hover td{background:var(--hl)}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:8px}
+.srcs li{margin:6px 0}
+mark{background:#ffd2a688;color:inherit;border-radius:3px}
+/* timeline */
+.tl h2{font-size:30px;margin-bottom:6px}.tl>.wrap>p{color:var(--mut);margin:0 0 14px}
+.yr{display:flex;flex-wrap:wrap;align-items:center;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin-bottom:16px}
+.yr input[type=range]{flex:1 1 260px;accent-color:var(--pink);height:28px}
+.yr b{font-size:26px;font-weight:300;min-width:3.2em;color:var(--ink)}
+.phases{display:grid;gap:14px}
+.phase{border-left:4px solid var(--sky);padding:4px 0 4px 16px}
+.phase h3{margin:0 0 6px;font-size:18px;font-weight:600}.phase h3 span{color:var(--mut);font-weight:400;font-size:14px;margin-left:8px}
+.evs{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:8px}
+.ev{text-align:left;border:1px solid var(--line);background:var(--card);border-radius:10px;padding:10px 12px;cursor:pointer;display:grid;gap:3px}
+.ev:hover,.ev[aria-pressed=true]{border-color:var(--pink);background:var(--hl)}
+.ev time{font-size:12.5px;color:var(--mut);font-variant-numeric:tabular-nums}.ev b{font-weight:600;font-size:15px;line-height:1.3}.ev small{color:var(--mut);font-size:13px;line-height:1.4}
+/* money timeline: year strip to one scale, then transfers in date order on a spine */
+:root{--mbar:light-dark(#1f6fa8,#4ba3e3)}
+.ystrip{display:flex;align-items:flex-end;gap:2px;padding:10px 12px 0;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow-x:auto}
+.yb{flex:1 0 34px;display:grid;grid-template-rows:96px auto;align-items:end;border:0;background:none;padding:0;cursor:pointer;color:var(--mut);font-size:11.5px;font-variant-numeric:tabular-nums}
+.yb i{display:block;height:var(--h,0);background:var(--mbar);border-radius:4px 4px 0 0}
+.yb span{display:block;padding:4px 0 7px;border-top:1px solid var(--line)}
+.yb:hover i,.yb:focus-visible i{background:var(--ink)}.yb:hover span,.yb:focus-visible span{color:var(--ink)}
+.yb:disabled{cursor:default}
+.reg p.yread{margin:8px 0 14px;min-height:1.5em;font-size:13.5px}
+.mctl{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;margin:0 0 16px}
+.mctl .chip[aria-pressed=false]{opacity:.75}.mctl .chip[aria-pressed=true]{border-color:var(--ink);font-weight:600}
+.mrange .dlab{display:inline-flex;align-items:center;gap:6px;font-size:13px;color:var(--mut)}
+.mrange input,.mrange select{min-height:40px;border:1px solid var(--line);border-radius:10px;padding:0 10px;background:var(--card);color:var(--ink);font:inherit;font-size:14px}
+.mrange .chip[aria-pressed=true]{border-color:var(--ink);font-weight:600}
+.mrange .chip[aria-pressed=false]{opacity:1}
+.yb.out{opacity:.3}
+.mempty{padding:18px;border:1px dashed var(--line);border-radius:12px;color:var(--mut)}
+.mleg{display:inline-flex;flex-wrap:wrap;align-items:center;gap:6px 14px;margin-left:auto;font-size:13px;color:var(--mut)}
+.mleg span{display:inline-flex;align-items:center;gap:6px}
+.mk{display:inline-block;flex:none;border-radius:50%;background:var(--mbar);position:relative}
+.mk.t0{width:8px;height:8px}.mk.t1{width:12px;height:12px}.mk.t2{width:16px;height:16px}.mk.t3{width:22px;height:22px}
+.mtl{display:grid;gap:20px}
+.my{display:grid;gap:6px;scroll-margin-top:14px}
+.my h3{margin:0;display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px;font-size:24px;font-weight:300;line-height:1.1}
+.my h3 span{font-size:13.5px;font-weight:400;color:var(--mut)}
+.my.hit h3 b{box-shadow:0 3px 0 var(--mbar)}
+.mfl{--dc:6.2em;list-style:none;margin:0;padding:0;position:relative}
+.mfl.flat{--dc:7.6em}
+.mfl::before{content:"";position:absolute;left:calc(var(--dc) + 13px);top:10px;bottom:10px;border-left:2px solid var(--line)}
+.mf{display:grid;grid-template-columns:var(--dc) 28px minmax(0,1fr);align-items:start;padding:7px 8px 7px 0;border-radius:8px;cursor:pointer}
+.mf:hover{background:var(--hl)}
+.mf time{font-size:13.5px;color:var(--mut);font-variant-numeric:tabular-nums;text-align:right;white-space:nowrap;padding:2px 6px 0 0}
+.mf .mk{justify-self:center;box-shadow:0 0 0 2px var(--bg)}
+.mf:hover .mk{box-shadow:0 0 0 2px var(--hl)}
+.mf .mk.t0{margin-top:8px}.mf .mk.t1{margin-top:6px}.mf .mk.t2{margin-top:4px}.mf .mk.t3{margin-top:1px}
+.mfb{display:grid;gap:2px;padding-left:6px}
+.mfh{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 8px;font-size:15px;line-height:1.35}
+.mfn{border:0;background:none;padding:0;cursor:pointer;text-align:left;text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:3px}
+.mfn .dot{margin-right:6px}
+.mfh .amt{margin-left:auto;font-weight:600;font-variant-numeric:tabular-nums;white-space:nowrap}
+.reg .mft{margin:0;font-size:13.5px;color:var(--mut);max-width:78ch}
+.mft a{margin-left:6px;display:inline-block}.mft em{font-style:normal;color:var(--ink)}
+.reg p.mnote{margin:16px 0 0;font-size:13.5px;max-width:78ch}
+@media(max-width:600px){.mfl{--dc:4.6em}.mfl.flat{--dc:6.4em}.mf time{font-size:12.5px}.mleg{margin-left:0}.mfh .amt{margin-left:0}}
+.tv{margin-top:22px}.tv table td:first-child{font-weight:600;white-space:nowrap}.tv th button{text-decoration:underline;text-underline-offset:3px}
+
+.start{padding-bottom:0}
+.start h2{font-size:30px;margin-bottom:6px}
+.start>.wrap>p{color:var(--mut);margin:0 0 14px}
+.stories{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+@media(max-width:1100px){.stories{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.stories{grid-template-columns:minmax(0,1fr)}}
+.story{text-align:left;border:1px solid var(--line);background:var(--card);border-radius:12px;padding:14px 16px;cursor:pointer;display:grid;gap:4px;align-content:start;min-height:112px}
+.story:hover,.story[aria-pressed=true]{border-color:var(--pink);background:var(--hl)}
+.story .k{font-size:22px;font-weight:300;line-height:1.15;color:light-dark(#0a4f7a,#8fd3ff)}
+.story b{font-weight:600;font-size:16px;line-height:1.3}
+.story small{color:var(--mut);font-size:13.5px;line-height:1.4}
+.skick{display:block;font-size:26px;font-weight:300;line-height:1.1;margin-bottom:2px;color:light-dark(#0a4f7a,#8fd3ff)}
+.stnav{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+@media(max-width:960px){.main.st-on .panel{order:-1;max-height:none}}
+@media(min-width:961px){.main.st-tall .fig{height:clamp(640px,112vh,1040px)}.main.st-tall .panel{max-height:clamp(640px,112vh,1040px)}}
+.uses{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.uses li{border-left:3px solid #5b86ad;padding:1px 0 1px 10px;font-size:14.5px;line-height:1.45}
+.uses li.dash{border-left-style:dashed;border-color:#ff9db8}
+.uses button{font:inherit;color:inherit;background:none;border:0;padding:0;text-align:left;cursor:pointer;display:block;width:100%;min-height:32px}
+.uses button:hover b,.uses button:focus-visible b{text-decoration:underline}
+</style>
+</head><body>
+<style>.sitenav{background:#061a2e;color:#e9f2fb;font-size:15px}.sitenav div{max-width:1240px;margin:0 auto;padding:0 20px;display:flex;gap:4px 22px;flex-wrap:wrap}.sitenav a{color:#b9d3ea;text-decoration:none;padding:12px 0;border-bottom:3px solid transparent}.sitenav a:hover{color:#fff}.sitenav a[aria-current]{color:#fff;border-color:#8fd3ff}</style><nav class="sitenav" aria-label="Site"><div><a href="../">Home</a><a href="./" aria-current="page">Map</a><a href="../findings/">Findings</a></div></nav>
+
+<header class="band top"><div class="wrap">
+<h1>Epstein entity web</h1>
+<p>Companies, trusts, foundations, aircraft, properties and counterparties tied to Jeffrey Epstein, mapped from court filings, DOJ library records and reporting. Every node carries its sources and how strong they are.</p>
+<div class="kpis" id="kpis"></div>
+</div></header>
+
+<section class="band start" aria-labelledby="sth"><div class="wrap">
+<h2 id="sth">Start here</h2>
+<p>Findings from the records. Each one opens the part of the map behind it and lists the DOJ files it rests on.</p>
+<div class="stories" id="stories"></div>
+</div></section>
+
+<section class="band"><div class="wrap">
+<div class="sbar">
+ <div class="sbox">
+  <input type="text" id="q" placeholder="Search names, roles, places, dates, sources…" aria-label="Search the map" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="res">
+  <button class="x" id="qx" aria-label="Clear search" hidden>×</button>
+  <div class="res" id="res" role="listbox"></div>
+ </div>
+ <label class="tog"><input type="checkbox" id="only"> Show only matches</label>
+ <span class="count" id="count"></span>
+</div>
+<div class="row2" id="topics"><span class="lbl">Quick topics</span></div>
+<div class="row2" id="cats"><span class="lbl">Kinds</span></div>
+<div class="row2" id="ltypes"><span class="lbl">Links</span></div>
+<div class="row2">
+ <span class="lbl">Sources</span>
+ <select id="conf" aria-label="Minimum source strength"><option value="all">All sources</option><option value="news">Court + news only</option><option value="court">Court / regulator only</option></select>
+ <label class="tog"><input type="checkbox" id="hub" checked> Hide Epstein's links to companies and assets (declutter; links to people always show)</label>
+ <label class="tog money"><input type="checkbox" id="money"> <b>Money view</b>: only itemised dollar transfers, arrows sized by amount</label>
+ <label class="tog"><input type="checkbox" id="strong"> <span><b>Strong links only</b> <span class="muted" id="strc"></span>: backed by a court or regulator record and by itemised dollars or 2+ sources</span></label>
+</div>
+<div class="row2" id="pathrow">
+ <span class="lbl">How is A connected to B?</span>
+ <input class="pin" id="pa" list="nlist" placeholder="From… (e.g. Leon Black)" aria-label="Path from entity" autocomplete="off">
+ <span aria-hidden="true">→</span>
+ <input class="pin" id="pb" list="nlist" placeholder="To… (e.g. Southern Trust)" aria-label="Path to entity" autocomplete="off">
+ <label class="tog"><input type="checkbox" id="pje" checked> Route around Epstein himself</label>
+ <button class="chip" id="pgo">Find the connection</button>
+ <datalist id="nlist"></datalist>
+</div>
+<div class="yr" id="grow">
+ <span class="lbl">Network growth</span>
+ <button class="chip" id="play" aria-label="Play the network growing year by year">&#9654; Play</button>
+ <label class="tog"><input type="checkbox" id="yon"> Show map as of</label>
+ <input type="range" id="yr" min="1985" max="2026" value="2026" aria-label="Year"><b id="yrv">All</b>
+ <label class="tog"><input type="checkbox" id="und"> Include undated <span class="muted" id="undc"></span></label>
+ <span class="muted" id="yrc"></span>
+</div>
+
+<div class="yr mrange" id="mrmap" role="group" aria-label="Date range for the map and the money flows"><span class="lbl">Dates</span><label class="dlab">From <input type="date" data-mr="from" min="1990-01-01" max="2030-12-31"></label><label class="dlab">To <input type="date" data-mr="to" min="1990-01-01" max="2030-12-31"></label><select data-mr="year" aria-label="Show one whole year"><option value="">Pick a year</option></select><button class="chip" data-mr="all" aria-pressed="true">All dates</button><span class="muted" id="mrc">Applies to the map and to Money flows below.</span></div>
+<div class="main">
+<div>
+ <div class="fig">
+  <div id="net"></div><div id="load">Loading graph…</div>
+  <div class="figbar" id="figbar"></div>
+  <div class="hint" id="hint">Click a node to focus · with a node selected, click one of its lines for the records behind it · click the node again, click empty space or press Esc to clear · double-click for its neighbourhood · scroll to zoom</div>
+ </div>
+ <div class="legend" id="legend"><span><b>Select an entity, then click one of its lines to see the records behind it</b></span><span>Line colour = link type (see Links above)</span><span><i class="lb" style="border-style:solid"></i>Court or regulator record</span><span><i class="lb" style="border-style:dashed"></i>Major news</span><span><i class="lb" style="border-style:dotted;border-color:var(--pink)"></i>Secondary only, verify</span><span>Node size = number of links</span><span>Closer to the centre = more links</span><span><i class="ll" style="border-top-width:6px"></i>Thicker line = more dollars itemised and more sources</span><span><i class="ll" style="border-top-style:dashed"></i>Dashed line = news only</span><span><i class="ll" style="border-top-style:dotted;border-color:var(--pink)"></i>Dotted = secondary only</span></div>
+</div>
+<aside class="panel" id="panel" aria-live="polite"><h2>Select an entity</h2><p class="muted">Search above, tap a quick topic, or click any node. The panel shows the entity's role, every connection (click to jump) and its sources.</p></aside>
+</div>
+</div></section>
+
+
+<section class="band reg" style="padding-top:0"><div class="wrap">
+<h2>Money flows</h2>
+<p>Every transfer on the map that a document itemises with a dollar figure, in the order the money moved. Round-number claims that would double-count these (such as "Black paid $158M–$170M in total") are left out. Select a transfer to open the payer in the money view.</p>
+<p id="msum" class="muted"></p>
+<div class="ystrip" id="ystrip" role="group" aria-label="Dollars itemised per year. Choose a year to jump to it."></div>
+<p class="muted yread" id="yread" aria-live="polite"></p>
+<div class="mctl"><span class="lbl">Order</span><button class="chip" id="mo-date" aria-pressed="true">In date order</button><button class="chip" id="mo-amt" aria-pressed="false">Largest first</button>
+ <span class="mleg"><span class="lbl">Dot size</span><span><i class="mk t0"></i>under $1M</span><span><i class="mk t1"></i>$1M to $10M</span><span><i class="mk t2"></i>$10M to $100M</span><span><i class="mk t3"></i>$100M or more</span></span></div>
+<div class="mtl" id="mtl"></div>
+<p class="muted mnote">A transfer dated only to a month or a year sits at the start of that month or year. Totals that cover several years sit at their first year and are left out of the bars above.</p>
+</div></section>
+
+<section class="band tl" style="padding-top:0"><div class="wrap">
+<h2>Timeline</h2>
+<p>Key dated events from the documents. Click an event to light up the entities involved on the map. To watch the network grow year by year, use <b>Network growth</b> above the map.</p>
+<div class="phases" id="phases"></div>
+<div class="tv"><h2 style="font-size:24px">How Epstein's trust changed, 2015 → 2019</h2><p class="muted">Click a column title to open that trust on the map.</p><div class="scroll"><table class="stack" id="tvt"></table></div></div>
+</div></section>
+<section class="band reg" style="padding-top:0"><div class="wrap">
+<h2>Registry</h2>
+<p>Every entity in the map, filtered by the same search and settings. Click a column to sort; click a row to open it. Pink rows rest only on secondary write-ups.</p>
+<div class="scroll"><table class="stack"><thead><tr><th><button data-s="label">Entity</button></th><th><button data-s="cat">Kind</button></th><th><button data-s="jur">Jurisdiction</button></th><th><button data-s="formed">Formed</button></th><th><button data-s="deg">Links</button></th><th>Role</th><th>Sources</th></tr></thead><tbody id="tb"></tbody></table></div>
+</div></section>
+
+<section class="band reg" style="padding-top:0"><div class="wrap">
+<h2>Source register</h2>
+<p id="upd"></p>
+<ol class="srcs" id="srcs"></ol>
+</div></section>
+
+<script src="vis-network.min.js"></script>
+<script>
+{
+const CAT={person:['People','#ffd2a6'],trust:['Estate & trusts','#7ee0c3'],finance:['Finance cos.','#8fd3ff'],property:['Property holders','#e6edf5'],asset:['Properties & aircraft','#9fb4c9'],aviation:['Aviation cos.','#ffb3c7'],charity:['Foundations','#c4b5ff'],bank:['Banks','#5b9bd5'],external:['Counterparties','#d7c27a'],case:['Lawsuits','#ff5c8a']};
+const TOPICS=[['Wexner','wexner'],['Maxwell','maxwell'],['Indyke','indyke'],['Kahn','kahn'],['JPMorgan','jpmorgan'],['Deutsche Bank','deutsche'],['Bear Stearns','bear stearns'],['Leon Black','black'],['Zuckerman','zuckerman'],['Virgin Islands','usvi|st. thomas|virgin islands|st. james'],['Zorro Ranch','zorro'],['Aircraft','aircraft|helicopter|gulfstream|boeing|jet|aviation'],['Paris','paris']];
+const RANK={court:3,news:2,secondary:1};
+const LT={owns:['Ownership & control','#7ee0c3'],trusts:['Trusts & inheritance','#c4b5ff'],officer:['Officers & staff','#8fd3ff'],money:['Money & deals','#e3c766'],bank:['Banking','#5b9bd5'],legal:['Lawsuits','#ff5c8a'],ties:['Advisers & personal ties','#ffb98a'],address:['Shared addresses','#9fb4c9'],other:['Mentioned in files / other','#7f93a8']};
+const LTORD=Object.keys(LT);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $=id=>document.getElementById(id);
+let D,N={},ADJ={},DEG={},EDGES=[],RINGS=[],LBL={},PLAY=null,net,nodesDS,edgesDS,POS={},MPOS={},SEED={},MAXDEG=1,WHOLE=false,FIRST=true,MIN={},MOUT={},LEG='';
+const fmt$=v=>v>=1e9?'$'+(v/1e9).toFixed(2)+'B':v>=1e6?'$'+(v/1e6).toFixed(v>=1e8?0:1).replace(/\.0$/,'')+'M':v>=1e3?'$'+Math.round(v/1e3)+'K':'$'+v;
+const S={evt:null,year:null,on:new Set(Object.keys(CAT)),q:'',only:false,hub:true,sel:null,hops:0,sort:['deg',-1],hits:new Map(),active:-1,money:false,relayout:false,lt:new Set(Object.keys(LT)),strong:false,undated:false,path:null,story:null};
+
+fetch('entities.json').then(r=>r.json()).then(d=>{D=d;init()}).catch(()=>{$('load').textContent='Could not load entities.json'});
+
+function init(){
+  D.nodes.forEach(n=>{N[n.id]=n;ADJ[n.id]=[];DEG[n.id]=0});
+  // merge parallel edges into one display edge per pair
+  const m=new Map();
+  D.edges.forEach(([a,b,l,t,src,yr])=>{if(!N[a]||!N[b])return;const k=[a,b].sort().join('|');
+    if(!m.has(k))m.set(k,{id:k,a,b,labels:[],items:[],fw:false,bw:false});const e=m.get(k),t2=LT[t]?t:'other',dup=e.items.find(i=>i.l===l&&i.t===t2);if(a===e.a)e.fw=true;else e.bw=true;if(dup){(src||[]).forEach(s=>{if(!dup.src.includes(s))dup.src.push(s)});if(yr&&(!dup.y||yr<dup.y))dup.y=yr;return}e.labels.push(l);e.items.push({l,t:t2,src:[...(src||[])],from:a,y:yr||null});});
+  EDGES=[...m.values()];
+  EDGES.forEach(e=>{ADJ[e.a].push(e);ADJ[e.b].push(e);DEG[e.a]++;DEG[e.b]++});
+  MAXDEG=Math.max(...D.nodes.filter(n=>n.id!=='JE').map(n=>DEG[n.id]));
+  { // radial layout: the more links an entity has, the closer to the centre it sits
+    const cats=Object.keys(CAT),cnt={};D.nodes.forEach(n=>{if(n.id!=='JE')cnt[n.cat]=(cnt[n.cat]||0)+1});
+    const total=D.nodes.length-1,CA={},CI={};let a0=-Math.PI/2;
+    cats.forEach((c,ci)=>{const span=2*Math.PI*(cnt[c]||0)/total;CA[c]=a0+span/2;CI[c]=ci;a0+=span});
+    const order=D.nodes.filter(n=>n.id!=='JE').map(n=>n.id).sort((p,q)=>DEG[q]-DEG[p]||hash(p)-hash(q));
+    RINGS=[];let i=0,k=0;
+    while(i<order.length){const r=280+k*150,sp=[170,130,100,80,68][k]||60,cap=Math.max(1,Math.floor(2*Math.PI*r/sp));
+      const L=order.slice(i,i+cap).sort((p,q)=>CI[N[p].cat]-CI[N[q].cat]||DEG[q]-DEG[p]||hash(p)-hash(q));
+      i+=L.length;RINGS.push(r);const st=2*Math.PI/L.length;
+      let sx=0,sy=0;L.forEach((id,j)=>{const d=CA[N[id].cat]-j*st;sx+=Math.cos(d);sy+=Math.sin(d)});
+      const off=Math.atan2(sy,sx);
+      L.forEach((id,j)=>{const a=off+j*st;SEED[id]={x:Math.cos(a)*r,y:Math.sin(a)*r}});k++}
+    SEED.JE={x:0,y:0} }
+  D.nodes.forEach(n=>{n._txt=[n.label,n.role,n.jur,n.formed,n.status].join(' \u2022 ').toLowerCase();n._lab=n.label.toLowerCase();const m=String(n.formed||'').match(/\b(19|20)\d{2}\b/);n._yr=m?+m[0]:null;LBL[n._lab]=n.id});
+  linkStats();
+  const n=D.nodes;
+  $('kpis').innerHTML=[[n.filter(x=>!['person','bank','case','external'].includes(x.cat)).length,'entities & assets'],[n.filter(x=>x.cat==='person').length,'people'],[D.edges.length,'links'],[Object.keys(D.sources).length,'sources'],[n.filter(x=>x.conf==='court').length,'backed by a filing']].map(([v,l])=>`<div><b>${v}</b><span>${l}</span></div>`).join('');
+  $('upd').textContent='Last updated '+D.updated+'. "Court" = court filing, DOJ library record, probate record, regulator order or Senate report.';
+  $('srcs').innerHTML=Object.entries(D.sources).map(([k,s])=>`<li id="src-${esc(k)}"><a href="${esc(s.u)}" target="_blank" rel="noopener">${esc(s.t)}</a> <span class="tag t-${esc(s.k)}">${esc(s.k)}</span></li>`).join('');
+  $('topics').insertAdjacentHTML('beforeend',TOPICS.map(([l,q])=>`<button class="chip topic" data-q="${esc(q)}">${esc(l)}</button>`).join(''));
+  $('topics').addEventListener('click',e=>{const b=e.target.closest('[data-q]');if(!b)return;if(S.story)dropStory();S.path=null;$('q').value=b.dataset.q;$('only').checked=true;S.only=true;S.sel=null;S.hops=0;$('panel').innerHTML=blank();onQuery(false)});
+  $('cats').insertAdjacentHTML('beforeend',Object.entries(CAT).map(([k,[l,col]])=>`<button class="chip" data-c="${k}" aria-pressed="true"><i style="background:${col}"></i>${l} <span class="muted">${n.filter(x=>x.cat===k).length}</span></button>`).join(''));
+  $('cats').addEventListener('click',e=>{const b=e.target.closest('[data-c]');if(!b)return;const k=b.dataset.c;S.on.has(k)?S.on.delete(k):S.on.add(k);b.setAttribute('aria-pressed',S.on.has(k));render()});
+  const ltc={};EDGES.forEach(e=>e.items.forEach(i=>ltc[i.t]=(ltc[i.t]||0)+1));
+  $('ltypes').insertAdjacentHTML('beforeend',`<button class="chip preset" data-lp="tree" title="Only ownership, control and trust links; hides entities with none">Ownership tree</button><button class="chip preset" data-lp="all">All links</button>`+LTORD.map(k=>`<button class="chip ltc" data-lt="${k}" aria-pressed="true"><i style="background:${LT[k][1]}"></i>${esc(LT[k][0])} <span class="muted">${ltc[k]||0}</span></button>`).join(''));
+  $('ltypes').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+    if(b.dataset.lp)S.lt=new Set(b.dataset.lp==='tree'?['owns','trusts']:LTORD);
+    else if(b.dataset.lt){const k=b.dataset.lt;S.lt.has(k)?S.lt.delete(k):S.lt.add(k)}
+    document.querySelectorAll('[data-lt]').forEach(c=>c.setAttribute('aria-pressed',S.lt.has(c.dataset.lt)));
+    S.relayout=true;render();if(S.sel)pick(S.sel,false)});
+  $('conf').addEventListener('change',render);
+  $('strc').textContent='('+EDGES.filter(e=>e.strong).length+' of '+EDGES.length+')';
+  $('strong').addEventListener('change',e=>{S.strong=e.target.checked;S.relayout=!S.path;if(S.path)findPath(S.path.a,S.path.b,true);else render();if(S.sel&&!S.path)pick(S.sel,false)});
+  $('nlist').innerHTML=[...D.nodes].sort((a,b)=>a.label.localeCompare(b.label)).map(x=>`<option value="${esc(x.label)}"></option>`).join('');
+  const go=()=>{const a=resolveName($('pa').value),b=resolveName($('pb').value);
+    if(!a||!b){$('panel').innerHTML=`<button class="pclose" data-close aria-label="Close" title="Close (Esc)">×</button><h2>Pick two entities</h2><p class="muted">Type a name in each box and choose it from the list. ${!a&&$('pa').value?'“'+esc($('pa').value)+'” is not on the map. ':''}${!b&&$('pb').value?'“'+esc($('pb').value)+'” is not on the map.':''}</p>`;return}
+    findPath(a,b)};
+  $('pgo').addEventListener('click',go);
+  ['pa','pb'].forEach(k=>$(k).addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();if(k==='pa'&&!$('pb').value)$('pb').focus();else go()}}));
+  $('pje').addEventListener('change',()=>{if(S.path)findPath(S.path.a,S.path.b,true)});
+  $('hub').addEventListener('change',e=>{S.hub=e.target.checked;render()});
+  $('only').addEventListener('change',e=>{S.only=e.target.checked;render()});
+  const q=$('q');
+  q.addEventListener('input',()=>onQuery(true));
+  q.addEventListener('focus',()=>{if(S.q)openRes(true)});
+  q.addEventListener('keydown',e=>{const items=[...$('res').querySelectorAll('button')];
+    if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();if(!items.length)return;S.active=(S.active+(e.key==='ArrowDown'?1:-1)+items.length)%items.length;items.forEach((b,i)=>b.setAttribute('aria-selected',i===S.active));items[S.active].scrollIntoView({block:'nearest'})}
+    else if(e.key==='Enter'){e.preventDefault();const b=items[S.active>=0?S.active:0];if(b){pick(b.dataset.id,true);openRes(false)}}
+    else if(e.key==='Escape'){openRes(false)}});
+  $('qx').addEventListener('click',()=>{q.value='';onQuery(false);q.focus()});
+  $('res').addEventListener('click',e=>{const b=e.target.closest('button[data-id]');if(b){pick(b.dataset.id,true);openRes(false)}});
+  document.addEventListener('click',e=>{if(!e.target.closest('.sbox'))openRes(false)});
+  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!e.target.closest('.sbox')&&!e.target.closest('.pin')&&(S.sel||S.evt||S.path||$('panel').querySelector('[data-close]')))clearSel()});
+  $('panel').addEventListener('click',e=>{if(e.target.closest('[data-close]'))clearSel()});
+  document.querySelector('thead').addEventListener('click',e=>{const b=e.target.closest('[data-s]');if(!b)return;const k=b.dataset.s;S.sort=[k,S.sort[0]===k?-S.sort[1]:(k==='deg'?-1:1)];table()});
+  $('tb').addEventListener('click',e=>{const r=e.target.closest('tr.row');if(r&&!e.target.closest('a'))pick(r.dataset.id,true)});
+
+  buildTimeline();buildMoney();buildStories();LEG=$('legend').innerHTML;HINT=$('hint').textContent;
+  $('money').addEventListener('change',e=>{if(S.story)dropStory();S.money=e.target.checked;if(S.money)S.path=null;S.relayout=true;S.hops=S.sel?S.hops:0;render();if(S.sel)pick(S.sel,false)});
+  if(typeof vis==='undefined'){$('load').textContent='The graph library did not load. Search and the registry below still work.';render();return}
+  nodesDS=new vis.DataSet();edgesDS=new vis.DataSet();
+  net=new vis.Network($('net'),{nodes:nodesDS,edges:edgesDS},{
+    nodes:{shape:'dot',borderWidth:2,font:{color:'#e9f2fb',face:'Hanken Grotesk',size:14,strokeWidth:4,strokeColor:'#0a2540'},
+      scaling:{min:7,max:34,label:{enabled:false}}},
+    edges:{color:{color:'#3f6890',highlight:'#8fd3ff',hover:'#8fd3ff',opacity:.75},width:1,selectionWidth:2,hoverWidth:1.5,smooth:{type:'continuous',roundness:.2},
+      font:{size:11,color:'#e9f2fb',strokeWidth:3,strokeColor:'#0a2540',align:'middle'},arrows:{to:{enabled:false,scaleFactor:.45}}},
+    physics:{enabled:false,solver:'forceAtlas2Based',forceAtlas2Based:{gravitationalConstant:-130,centralGravity:.01,springLength:150,springConstant:.05,avoidOverlap:1},maxVelocity:60,minVelocity:1,stabilization:{iterations:600,fit:true}},
+    interaction:{hover:true,tooltipDelay:200,hideEdgesOnDrag:true,navigationButtons:false,keyboard:false},layout:{improvedLayout:false}});
+  net.once('stabilized',()=>{if(WHOLE)POS=net.getPositions();net.setOptions({physics:{enabled:false}});hideLoad()});
+  net.on('stabilizationIterationsDone',hideLoad);
+  net.on('beforeDrawing',ctx=>{if(inStory()&&S.story.roomy)roomyGroup(S.story,ctx);if(!radialView())return;ctx.save();ctx.strokeStyle='rgba(143,211,255,0.09)';ctx.lineWidth=1/Math.max(net.getScale(),.2);RINGS.forEach(r=>{ctx.beginPath();ctx.arc(0,0,r,0,2*Math.PI);ctx.stroke()});ctx.restore()});
+  net.on('dragging',p=>{if(!p.nodes.length||!inStory()||!S.story.roomy)return;roomyMove(S.story,net.getPositions(p.nodes))});
+  net.on('afterDrawing',ctx=>{if(inStory()&&S.story.roomy){roomyLabels(S.story,ctx);roomyHeads(S.story,ctx)}const sc=net.getScale();if(Math.abs(sc-LASTSC)>LASTSC*.04){LASTSC=sc;relabel()}});
+  net.on('dragEnd',p=>{if(!p.nodes.length)return;const P=net.getPositions(p.nodes);if(inStory()){Object.assign(S.story.pos,P);if(S.story.roomy)roomyMove(S.story,P)}else if(S.path)Object.assign(S.path.pos,P);else if(S.money)Object.assign(MPOS,P);else if(!(S.sel&&S.hops)&&!(S.only&&S.q))Object.assign(POS,P)});
+  net.once('afterDrawing',hideLoad);setTimeout(hideLoad,5000);
+  let clickT;
+  net.on('click',p=>{clearTimeout(clickT);const un=p.nodes.length?String(p.nodes[0]):p.edges.length&&String(p.edges[0]).startsWith('u:')?'='+String(p.edges[0]).slice(2):'';if(un[0]==='='&&inStory()){if(S.sel){S.sel=null;render(true)}showUse(un.slice(1));return}p.nodes=p.nodes.map(i=>String(i)[0]==='~'?String(i).slice(1).split('|')[0]:i);if(p.nodes.length){if(p.nodes[0]===S.sel)clickT=setTimeout(clearSel,300);else pick(p.nodes[0],false);return}
+    if(inStory()&&p.edges.length&&String(p.edges[0]).startsWith('m:')){showPair(p.edges[0]);return}
+    if(S.money&&p.edges.length){showPair(p.edges[0]);return}
+    const eid=S.sel&&!S.money?nearEdge(p.pointer&&p.pointer.canvas,S.sel):null;
+    if(eid){net.setSelection({nodes:[S.sel],edges:[eid]});showLink(eid)}else if(S.sel||S.evt||$('panel').querySelector('[data-link]'))clearSel();else net.unselectAll()});
+  net.on('hoverEdge',p=>{const e=edgesDS.get(p.edge);$('net').style.cursor=S.money||(inStory()&&/^[mu]:/.test(p.edge))||(S.sel&&e&&(e.from===S.sel||e.to===S.sel))?'pointer':''});net.on('blurEdge',()=>{$('net').style.cursor=''});net.on('hoverNode',p=>{if(String(p.node)[0]==='=')$('net').style.cursor='pointer'});net.on('blurNode',()=>{$('net').style.cursor=''});
+  net.on('doubleClick',p=>{clearTimeout(clickT);if(p.nodes.length&&N[p.nodes[0]]){S.hops=1;pick(p.nodes[0],true)}});
+  render();
+  setTimeout(()=>{net.fit();hideLoad()},40);
+  const h=decodeURIComponent(location.hash.slice(1));if(h&&N[h])pick(h,true);else if(h.startsWith('story-')){const si=(D.stories||[]).findIndex(x=>'story-'+x.id===h);if(si>=0)openStory(si,true)}
+}
+let HINT='';let fitT;function fitTo(ids){if(!net)return;clearTimeout(fitT);fitT=setTimeout(()=>{net.fit({nodes:ids.filter(i=>nodesDS.get(i)),animation:{duration:450,easingFunction:'easeInOutQuad'}});const sc=net.getScale();if(ids.length<4&&sc>1.4)net.moveTo({scale:1.4})},120)}
+function splitRole(r){if(r.length<=280)return [r];const raw=r.split(/(?<=[.;])\s+(?=[A-Z'"(\u2018\u201c])/),out=[];
+  raw.forEach(p=>{const last=out[out.length-1];if(last&&(/\b(Exh|No|Nos|Inc|Corp|Co|Ltd|St|Mr|Ms|Dr|Jr|Fig|vs|v|approx|[A-Z])\.$/.test(last)||p.length<6))out[out.length-1]=last+' '+p;else out.push(p)});return out}
+function clearSel(){if(S.path&&!S.sel){clearPath();return}
+  if(S.story&&!S.sel){if($('panel').querySelector('[data-story]')){clearStory();return}if(net)net.unselectAll();storyPanel();return}
+  const wasHops=S.hops;S.sel=null;S.hops=0;S.evt=null;markEv();$('panel').innerHTML=blank();
+  try{history.replaceState(null,'',location.pathname+location.search)}catch(e){}if(net)net.unselectAll();render(!wasHops||!!S.path);if(S.path)pathPanel();else if(S.story){storyPanel();try{history.replaceState(null,'','#story-'+S.story.id)}catch(e){}}}
+function clearPath(){S.path=null;S.sel=null;$('panel').innerHTML=blank();if(net)net.unselectAll();render()}
+function hideLoad(){const l=$('load');if(l)l.remove()}
+function blank(){return `<h2>Select an entity</h2><p class="muted">Search above, tap a quick topic, or click any node.</p>`}
+
+/* ---------- money ---------- */
+function flowYr(f){const m=String(f.date||'').match(/\b(19|20)\d{2}\b/);return m?+m[0]:null}
+const MON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];let MFL=[],MORD='date',MREST='';
+function flowKey(f){const s=String(f.date||'');let m;
+  if(m=s.match(/^(\d{4})-(\d{4})$/))return{y:+m[1],mo:0,d:0,rng:[+m[1],+m[2]]};
+  if(m=s.match(/^(\d{4})(?:-(\d{2}))?(?:-(\d{2}))?$/))return{y:+m[1],mo:+(m[2]||0),d:+(m[3]||0)};
+  return{y:flowYr(f),mo:0,d:0}}
+function flowWhen(f,short){const k=flowKey(f);if(k.y==null)return'No date';if(k.rng)return k.rng[0]+'–'+k.rng[1];if(!k.mo)return String(k.y);
+  const md=MON[k.mo-1]+(k.d?' '+k.d:'');return short?md:md+(k.d?', ':' ')+k.y}
+function byDate(a,b){const x=flowKey(a),y=flowKey(b);return (x.y==null)-(y.y==null)||x.y-y.y||x.mo-y.mo||x.d-y.d||b.amt-a.amt}
+const full$=v=>'$'+v.toLocaleString('en-US',{maximumFractionDigits:2});
+function mfRow(f,short){const k=flowKey(f),t=f.amt>=1e8?3:f.amt>=1e7?2:f.amt>=1e6?1:0;
+  const nm=i=>`<button class="mfn" data-id="${esc(i)}"><span class="dot" style="background:${CAT[N[i].cat][1]}"></span>${esc(N[i].label)}</button>`;
+  return `<li class="mf" data-id="${esc(f.from)}"><time>${esc(flowWhen(f,short))}</time><i class="mk t${t}" aria-hidden="true"></i><div class="mfb"><div class="mfh">${nm(f.from)}<span aria-hidden="true">→</span>${nm(f.to)}<b class="amt" title="${esc(full$(f.amt))}">${fmt$(f.amt)}</b></div><p class="mft">${k.rng?`<em>Total for ${k.rng[0]}–${k.rng[1]}.</em> `:''}${esc(f.t||'')}${f.src.map(x=>`<a href="#src-${esc(x)}">${esc(x)}</a>`).join('')}</p></div></li>`}
+let MALL=[],MR=null;
+function flowSpan(f){const k=flowKey(f);if(k.y==null)return null;const p=n=>String(n).padStart(2,'0');
+  if(k.rng)return{a:k.rng[0]+'-01-01',b:k.rng[1]+'-12-31',multi:true};
+  if(!k.mo)return{a:k.y+'-01-01',b:k.y+'-12-31'};
+  if(!k.d){const last=new Date(Date.UTC(k.y,k.mo,0)).getUTCDate();return{a:k.y+'-'+p(k.mo)+'-01',b:k.y+'-'+p(k.mo)+'-'+p(last)}}
+  return{a:k.y+'-'+p(k.mo)+'-'+p(k.d),b:k.y+'-'+p(k.mo)+'-'+p(k.d)}}
+function inRange(f){if(!MR)return true;const s=flowSpan(f);if(!s)return false;
+  return s.multi?(s.a>=MR.a&&s.b<=MR.b):(s.a<=MR.b&&s.b>=MR.a)}
+function dayTxt(d){const [y,m,dd]=d.split('-').map(Number);return MON[m-1]+' '+dd+', '+y}
+function rangeTxt(){return dayTxt(MR.a)+' to '+dayTxt(MR.b)}
+function setRange(a,b,quiet){a=a||'';b=b||'';
+  if(!a&&!b)MR=null;else{if(!a)a='1990-01-01';if(!b)b='2030-12-31';if(a>b)[a,b]=[b,a];MR={a,b}}
+  const y=MR&&MR.a.slice(5)==='01-01'&&MR.b.slice(5)==='12-31'&&MR.a.slice(0,4)===MR.b.slice(0,4)?MR.a.slice(0,4):'';
+  document.querySelectorAll('[data-mr=from]').forEach(i=>i.value=MR?MR.a:'');document.querySelectorAll('[data-mr=to]').forEach(i=>i.value=MR?MR.b:'');
+  document.querySelectorAll('[data-mr=year]').forEach(sl=>sl.value=[...sl.options].some(o=>o.value===y)?y:'');
+  document.querySelectorAll('[data-mr=all]').forEach(bt=>bt.setAttribute('aria-pressed',!MR));
+  if(MR&&S.year){stopPlay();S.year=null;$('yon').checked=false;$('yrv').textContent='All'}
+  MFL=MALL.filter(inRange);drawMoney();markStrip();sumMoney();
+  if(!quiet){if(S.path){S.path=null;$('panel').innerHTML=blank()}S.relayout=true;render();if(S.sel&&visibleIds().has(S.sel))pick(S.sel,false);else if(S.story&&!S.sel)storyPanel()}}
+function markStrip(){document.querySelectorAll('#ystrip .yb').forEach(b=>{const y=b.dataset.y,out=MR&&(y+'-12-31'<MR.a||y+'-01-01'>MR.b);b.classList.toggle('out',!!out);if(b.dataset.has)b.disabled=!!out})}
+function sumMoney(){const fl=MFL,tot=fl.reduce((a,f)=>a+f.amt,0),IN={};fl.forEach(f=>{IN[f.to]=(IN[f.to]||0)+f.amt});
+  const top=Object.entries(IN).sort((a,b)=>b[1]-a[1]).slice(0,4).map(([k,v])=>`${esc(N[k].label)} ${fmt$(v)}`).join(' · ');
+  $('msum').innerHTML=MR?(fl.length?`Showing ${fl.length} itemised transfer${fl.length===1?'':'s'} from ${esc(rangeTxt())}, totalling ${fmt$(tot)}. Largest receivers in this period: ${top}. Transfers dated only to a month or year are shown when that month or year overlaps the dates; totals that cover several years are shown only when all their years fall inside them. To change them, use the Dates row above the map.`:`No itemised transfers from ${esc(rangeTxt())}. To change them, use the Dates row above the map.`)
+    :`${fl.length} itemised transfers totalling ${fmt$(tot)} (money moving between Epstein's own entities is counted each time it moves). Largest receivers: ${top}.`;}
+function drawMoney(){const el=$('mtl');
+  if(!MFL.length){el.innerHTML=`<p class="mempty">${MR?'No itemised transfers from '+esc(rangeTxt())+'.':'No itemised transfers.'}</p>`;return}
+  if(MORD==='amt'){el.innerHTML=`<ol class="mfl flat">${[...MFL].sort((a,b)=>b.amt-a.amt).map(f=>mfRow(f,false)).join('')}</ol>`;return}
+  const g=new Map();[...MFL].sort(byDate).forEach(f=>{const y=flowKey(f).y,k=y==null?'none':y;if(!g.has(k))g.set(k,[]);g.get(k).push(f)});
+  const pl=(n,w)=>n+' '+w+(n===1?'':'s');
+  el.innerHTML=[...g].map(([k,list])=>{const one=list.filter(f=>!flowKey(f).rng),nr=list.length-one.length,tot=one.reduce((a,f)=>a+f.amt,0);
+    const sub=k==='none'?pl(list.length,'transfer')+' the records do not date':[one.length?pl(one.length,'transfer')+' · '+fmt$(tot):'',nr?(one.length?'plus ':'')+pl(nr,'multi-year total'):''].filter(Boolean).join(' · ');
+    return `<section class="my" id="my-${k}"><h3><b>${k==='none'?'No date':k}</b><span>${sub}</span></h3><ol class="mfl">${list.map(f=>mfRow(f,true)).join('')}</ol></section>`}).join('')}
+function setMord(m){MORD=m;$('mo-date').setAttribute('aria-pressed',m==='date');$('mo-amt').setAttribute('aria-pressed',m==='amt');drawMoney()}
+function drawStrip(){const T={},C={};MFL.forEach(f=>{const k=flowKey(f);if(k.y==null||k.rng)return;T[k.y]=(T[k.y]||0)+f.amt;C[k.y]=(C[k.y]||0)+1});
+  const ys=Object.keys(T).map(Number);if(!ys.length)return;const a=Math.min(...ys),b=Math.max(...ys),mx=Math.max(...ys.map(y=>T[y])),top=ys.find(y=>T[y]===mx);
+  const say=y=>T[y]?`${y}: ${C[y]} transfer${C[y]>1?'s':''}, ${fmt$(T[y])}`:`${y}: no dated transfers`;let h='';
+  for(let y=a;y<=b;y++)h+=`<button class="yb" data-y="${y}"${T[y]?' data-has="1"':' disabled'} aria-label="${say(y)}"><i style="--h:${T[y]?Math.max(2,Math.round(T[y]/mx*96)):0}px"></i><span>${y}</span></button>`;
+  const st=$('ystrip'),rd=$('yread');st.innerHTML=h;MREST=`Dollars itemised each year, all bars to one scale; the tallest is ${top} at ${fmt$(mx)}. Point at a year for its total, or select it to jump there.`;rd.textContent=MREST;
+  const on=e=>{const y=e.target.closest('.yb');if(y)rd.textContent=say(+y.dataset.y)},off=()=>{rd.textContent=MREST};
+  st.addEventListener('pointerover',on);st.addEventListener('focusin',on);st.addEventListener('pointerleave',off);st.addEventListener('focusout',off);
+  st.addEventListener('click',e=>{const y=e.target.closest('.yb');if(!y||y.disabled)return;if(MORD!=='date')setMord('date');const sec=$('my-'+y.dataset.y);if(!sec)return;
+    document.querySelectorAll('.my.hit').forEach(x=>x.classList.remove('hit'));sec.classList.add('hit');sec.scrollIntoView({block:'start',behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})})}
+function buildMoney(){
+  const fl=(D.flows||[]).filter(f=>N[f.from]&&N[f.to]);MIN={};MOUT={};
+  fl.forEach(f=>{MOUT[f.from]=(MOUT[f.from]||0)+f.amt;MIN[f.to]=(MIN[f.to]||0)+f.amt});
+  MALL=fl;MFL=fl;drawStrip();drawMoney();
+  const yrs=[...new Set(fl.map(f=>flowKey(f)).filter(k=>k.y!=null&&!k.rng).map(k=>k.y))].sort((a,b)=>a-b);
+  document.querySelectorAll('[data-mr=year]').forEach(sl=>{sl.insertAdjacentHTML('beforeend',yrs.map(y=>`<option value="${y}">${y}</option>`).join(''));sl.addEventListener('change',e=>{const y=e.target.value;y?setRange(y+'-01-01',y+'-12-31'):setRange('','')})});
+  document.querySelectorAll('.mrange').forEach(row=>{const f=row.querySelector('[data-mr=from]'),t=row.querySelector('[data-mr=to]');[f,t].forEach(i=>i.addEventListener('change',()=>setRange(f.value,t.value)));row.querySelector('[data-mr=all]').addEventListener('click',()=>setRange('',''))});
+  $('mtl').addEventListener('click',e=>{if(e.target.closest('a'))return;const r=e.target.closest('[data-id]');if(!r)return;if(!S.money){S.money=true;$('money').checked=true;S.relayout=true}S.hops=1;pick(r.dataset.id,true)});
+  [['mo-date','date'],['mo-amt','amt']].forEach(([id,m])=>$(id).addEventListener('click',()=>setMord(m)));
+  sumMoney();
+}
+function moneyFlows(){const min=$('conf').value==='all'?1:RANK[$('conf').value];
+  return (D.flows||[]).filter(f=>N[f.from]&&N[f.to]&&inRange(f)&&(!S.year||(flowYr(f)==null?S.undated:flowYr(f)<=S.year))&&[f.from,f.to].every(i=>(S.on.has(N[i].cat)||i===S.sel)&&RANK[N[i].conf]>=min))}
+function moneyPairs(fl){const m=new Map();fl.forEach(f=>{const k=f.from+'>'+f.to;if(!m.has(k))m.set(k,{id:'m:'+k,a:f.from,b:f.to,sum:0,items:[]});const p=m.get(k);p.sum+=f.amt;p.items.push(f)});return [...m.values()]}
+function moneyIds(){const fl=moneyFlows();let ids=new Set(fl.flatMap(f=>[f.from,f.to]));
+  if(S.sel&&S.hops&&ids.has(S.sel)){const adj={};fl.forEach(f=>{(adj[f.from]=adj[f.from]||[]).push(f.to);(adj[f.to]=adj[f.to]||[]).push(f.from)});
+    const seen=new Set([S.sel]);let fr=[S.sel];for(let h=0;h<S.hops;h++){const nx=[];fr.forEach(i=>(adj[i]||[]).forEach(o=>{if(!seen.has(o)){seen.add(o);nx.push(o)}}));fr=nx}ids=seen}
+  else if(S.only&&S.q){ids=new Set([...ids].filter(i=>S.hits.has(i)))}
+  return ids}
+function nearEdge(pt,sel){if(!pt||!sel||!net||!net.body)return null;const sc=net.getScale()||1,tol=9/sc;let best=null,bd=tol;
+  edgesDS.getIds().forEach(id=>{const ed=net.body.edges[id];if(!ed||!ed.connected||ed.options.hidden||!ed.from||!ed.to||(ed.fromId!==sel&&ed.toId!==sel))return;
+    try{const d=ed.edgeType.getDistanceToEdge(ed.from.x,ed.from.y,ed.to.x,ed.to.y,pt.x,pt.y);if(d<bd){bd=d;best=id}}catch(err){}});return best}
+function edgeScreenPt(a,b){if(!net||!net.body)return null;const ed=Object.values(net.body.edges).find(e=>e.connected&&!e.options.hidden&&((e.fromId===a&&e.toId===b)||(e.fromId===b&&e.toId===a)));if(!ed)return null;
+  const v=ed.edgeType.getPoint?ed.edgeType.getPoint(.5):{x:(ed.from.x+ed.to.x)/2,y:(ed.from.y+ed.to.y)/2},d=net.canvasToDOM(v),r=$('net').getBoundingClientRect();return {x:r.left+d.x,y:r.top+d.y,id:ed.id,scale:net.getScale()}}
+function srcItem(s){const x=D.sources[s];if(!x)return '';const k=x.k==='court'?'Court / record':x.k==='news'?'Major news':'Secondary, verify';
+  return `<li><a href="${esc(x.u)}" target="_blank" rel="noopener">${esc(x.t)}</a> <span class="sk">${esc(s)} · ${k}</span></li>`}
+function showLink(eid){const e=EDGES.find(x=>x.id===eid);if(!e)return;S.evt=null;markEv&&markEv();
+  const items=[...e.items].sort((p,q)=>LTORD.indexOf(p.t)-LTORD.indexOf(q.t)||(p.y||9999)-(q.y||9999));
+  const fl=(D.flows||[]).filter(f=>(f.from===e.a&&f.to===e.b)||(f.from===e.b&&f.to===e.a)).sort(byDate);
+  const allS=[...new Set(items.flatMap(i=>i.src).concat(fl.flatMap(f=>f.src)))].filter(s=>D.sources[s]);
+  const g=['none','Secondary only, verify','Major news','Court / record'][e.grade],gc=['secondary','secondary','news','court'][e.grade];
+  const dir=i=>i.from&&N[i.from]?` <span class="muted">(from ${esc(N[i.from].label)})</span>`:'';
+  $('panel').innerHTML=`<button class="pclose" data-close data-link aria-label="Close" title="Close (Esc)">×</button><h2>${esc(N[e.a].label)} — ${esc(N[e.b].label)}</h2><span class="tag t-${gc}">Best evidence: ${g}</span>
+   <p class="muted" style="margin:8px 0 0">${esc(strengthTxt(e).replace(/^Strength: /,''))}</p>
+   <h3>What links them</h3><ul class="lnk">${items.map(i=>`<li><div><b>${esc(i.l)}</b>${dir(i)} <span class="lt" style="color:${LT[i.t][1]}">${esc(LT[i.t][0])}</span>${i.y?` <span class="muted">· ${i.y}</span>`:''}</div>${i.src.length?`<ol class="srcl">${i.src.map(srcItem).join('')}</ol>`:'<p class="muted" style="margin:2px 0">No document attached to this line yet.</p>'}</li>`).join('')}</ul>
+   ${fl.length?`<h3 style="margin-top:18px">Money between them (${fl.length}, in date order)</h3><ul class="lnk">${fl.map(f=>`<li><div><b>${fmt$(f.amt)}</b> ${esc(N[f.from].label)} → ${esc(N[f.to].label)} <span class="muted">— ${esc(flowWhen(f))}</span></div>${f.t?`<p style="margin:2px 0">${esc(f.t)}</p>`:''}${f.src.length?`<ol class="srcl">${f.src.map(srcItem).join('')}</ol>`:''}</li>`).join('')}</ul>`:''}
+   <div class="acts"><button class="chip" data-go="${esc(e.a)}">Open ${esc(N[e.a].label)}</button><button class="chip" data-go="${esc(e.b)}">Open ${esc(N[e.b].label)}</button></div>
+   <p class="muted" style="margin-top:14px">${allS.length} document${allS.length===1?'':'s'} behind this link. Each opens the original file in a new tab.</p>`;
+  $('panel').scrollTop=0;
+  $('panel').querySelectorAll('[data-go]').forEach(a=>a.addEventListener('click',()=>pick(a.dataset.go,true)));
+  if(matchMedia('(max-width:960px)').matches)$('panel').scrollIntoView({block:'nearest',behavior:'smooth'})}
+function showPair(eid){const p=moneyPairs(inStory()?storyFlows():(D.flows||[])).find(x=>x.id===eid);if(!p)return;
+  $('panel').innerHTML=`<button class="pclose" data-close aria-label="Close" title="Close (Esc)">×</button><h2>${esc(N[p.a].label)} → ${esc(N[p.b].label)}</h2><span class="tag t-court">${fmt$(p.sum)} itemised</span>
+   <ul class="conn" style="margin-top:12px">${[...p.items].sort(byDate).map(f=>`<li><div><b>${fmt$(f.amt)}</b> <span>— ${esc(flowWhen(f))}${f.t?'; '+esc(f.t):''}</span></div></li>`).join('')}</ul>
+   <div class="acts"><button class="chip" data-go="${esc(p.a)}">Open ${esc(N[p.a].label)}</button><button class="chip" data-go="${esc(p.b)}">Open ${esc(N[p.b].label)}</button>${S.story?'<button class="chip" data-bs>Back to the story</button>':''}</div>
+   <h3>Sources</h3><ol class="srcl">${[...new Set(p.items.flatMap(f=>f.src))].map(s=>D.sources[s]?`<li><a href="${esc(D.sources[s].u)}" target="_blank" rel="noopener">${esc(D.sources[s].t)}</a></li>`:'').join('')}</ol>`;
+  $('panel').querySelectorAll('[data-go]').forEach(a=>a.addEventListener('click',()=>pick(a.dataset.go,true)));
+  $('panel').querySelectorAll('[data-bs]').forEach(a=>a.addEventListener('click',()=>{if(net)net.unselectAll();storyPanel()}))}
+
+/* ---------- search ---------- */
+function score(n,toks){let s=0;for(const tt of toks){const alts=tt.split('|').filter(Boolean),t=alts.find(a=>n._txt.includes(a));if(!t)return 0;
+  if(n._lab===t)s+=200;else if(n._lab.startsWith(t))s+=120;else if(new RegExp('\\b'+t.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')).test(n._lab))s+=90;else if(n._lab.includes(t))s+=60;else s+=10+(n._txt.split(t).length-1)*2}
+  return s+Math.min(DEG[n.id],20)/4}
+function onQuery(open){
+  S.q=$('q').value.trim().toLowerCase();$('qx').hidden=!S.q;if(S.q){S.evt=null;markEv();if(S.story)dropStory()}S.active=-1;
+  const toks=S.q.split(/\s+/).filter(Boolean);S.hits=new Map();
+  if(toks.length)D.nodes.forEach(n=>{const s=score(n,toks);if(s)S.hits.set(n.id,s)});
+  if(!S.q){S.only=false;$('only').checked=false}
+  results();openRes(open&&!!S.q);render();
+}
+function snip(n,toks){const r=n.role||'';const t=toks.find(t=>r.toLowerCase().includes(t)&&!n._lab.includes(t));
+  if(!t)return esc(r.slice(0,110))+(r.length>110?'…':'');const i=r.toLowerCase().indexOf(t),a=Math.max(0,i-50),b=Math.min(r.length,i+t.length+70);
+  return (a?'…':'')+esc(r.slice(a,i))+'<em>'+esc(r.slice(i,i+t.length))+'</em>'+esc(r.slice(i+t.length,b))+(b<r.length?'…':'')}
+function hiLab(s,toks){let h=esc(s);toks.forEach(t=>{if(t.length>1)h=h.replace(new RegExp('('+esc(t).replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+')','ig'),'<em>$1</em>')});return h}
+function results(){
+  const toks=S.q.split(/[\s|]+/).filter(Boolean);const list=[...S.hits].sort((a,b)=>b[1]-a[1]).slice(0,14);
+  $('res').innerHTML=list.length?list.map(([id])=>{const n=N[id];return `<button role="option" data-id="${esc(id)}" aria-selected="false"><i style="background:${CAT[n.cat][1]}"></i><b>${hiLab(n.label,toks)}</b><span class="k">${esc(CAT[n.cat][0])} · ${DEG[id]} links</span><small>${snip(n,toks)}</small></button>`}).join('')+(S.hits.size>14?`<div class="none">${S.hits.size-14} more — tick “Show only matches” to see all on the map</div>`:''):`<div class="none">No entity mentions “${esc(S.q)}”.</div>`;
+  $('count').textContent=S.q?`${S.hits.size} match${S.hits.size===1?'':'es'}`:'';
+}
+function openRes(v){$('res').classList.toggle('open',v);$('q').setAttribute('aria-expanded',v)}
+
+/* ---------- visibility ---------- */
+function baseIds(){const min=$('conf').value==='all'?1:RANK[$('conf').value];
+  return new Set(D.nodes.filter(x=>(S.on.has(x.cat)||x.id===S.sel)&&RANK[x.conf]>=min&&(!S.year||(x._y0==null?S.undated:x._y0<=S.year))).map(x=>x.id))}
+let LIT=null,SHOWN=new Map(),BASE=new Map(),FCOL=new Map(),labT=0,LASTSC=0;
+function fsz(id){const sc=net?net.getScale():1;return Math.round(Math.min(46,Math.max(12,(BASE.get(id)||13)/Math.max(sc,.05))))}
+function minDeg(){const sc=net?net.getScale():1;return sc>=1.05?0:sc>=.8?3:sc>=.6?6:sc>=.45?10:sc>=.32?15:22}
+function showLab(id,lit){if(S.money||inStory())return true;if(id==='JE'||id===S.sel)return true;if(lit&&lit.has(id))return lit.size<=25||DEG[id]>=Math.floor(minDeg()/3);return DEG[id]>=minDeg()}
+function relabel(){cancelAnimationFrame(labT);labT=requestAnimationFrame(()=>{if(!nodesDS||inStory())return;const up=[];nodesDS.getIds().forEach(id=>{const v=showLab(id,LIT)?N[id].label:'',z=fsz(id),k=v+'|'+z;if(SHOWN.get(id)!==k){SHOWN.set(id,k);up.push({id,label:v,font:{color:FCOL.get(id)||'#e9f2fb',size:z}})}});if(up.length)nodesDS.update(up)})}
+function radialView(){return !S.path&&!S.money&&!(S.sel&&S.hops)&&!(S.only&&S.q)&&!inStory()}
+function ringR(id){return 1.2*(170+480/Math.sqrt(Math.max(1,DEG[id])))}
+function hash(t){let h=2166136261;for(const c of t){h^=c.charCodeAt(0);h=Math.imul(h,16777619)}return ((h>>>0)%10007)/10007}
+function vItems(e){return e.items.filter(i=>S.lt.has(i.t))}
+function eInRange(e){if(!MR)return true;if(!e.yrs||!e.yrs.length)return S.undated;const a=+MR.a.slice(0,4),b=+MR.b.slice(0,4);return e.yrs.some(y=>y>=a&&y<=b)}
+function eShow(e){return vItems(e).length&&(!S.strong||e.strong)&&(!S.year||(e.y0==null?S.undated:e.y0<=S.year))&&eInRange(e)}
+function eType(e){const v=vItems(e);let best='other',r=99;v.forEach(i=>{const k=LTORD.indexOf(i.t);if(k<r){r=k;best=i.t}});return best}
+function srcTag(s){const x=D.sources[s];return x?`<a class="sref" href="${esc(x.u)}" target="_blank" rel="noopener" title="${esc(x.t)}">${esc(s)}${x.k==='court'?'':x.k==='news'?' (news)':' (secondary)'}</a>`:''}
+function hubHidden(e){if(S.lt.size<LTORD.length)return false;if(!S.hub||!(e.a==='JE'||e.b==='JE'))return false;const o=e.a==='JE'?e.b:e.a;if(N[o].cat==='person')return false;return !(S.sel&&(e.a===S.sel||e.b===S.sel))}
+function edgeOk(e,ids){return ids.has(e.a)&&ids.has(e.b)&&!(S.hub&&(e.a==='JE'||e.b==='JE')&&!(S.sel&&(e.a===S.sel||e.b===S.sel)))}
+function hood(start,hops,ids){const seen=new Set([start]);let fr=[start];for(let h=0;h<hops;h++){const nx=[];fr.forEach(id=>ADJ[id].forEach(e=>{if(!ids.has(e.a)||!ids.has(e.b)||!eShow(e))return;if(S.hub&&start!=='JE'&&(e.a==='JE'||e.b==='JE')&&id!=='JE'&&h>0)return;const o=e.a===id?e.b:e.a;if(!seen.has(o)){seen.add(o);nx.push(o)}}));fr=nx}return seen}
+function visibleIds(){
+  if(S.path)return new Set(S.path.nodes);
+  if(inStory()){const v=new Set(S.story.ids);if(S.sel)v.add(S.sel);return v}
+  if(S.money)return moneyIds();
+  let ids=baseIds();
+  if(S.sel&&S.hops){ids=hood(S.sel,S.hops,ids)}
+  else if(S.only&&S.q){const keep=new Set([...S.hits.keys()].filter(i=>ids.has(i)));ids=keep}
+  if(S.lt.size<LTORD.length||S.strong||MR){const has=new Set();EDGES.forEach(e=>{if(ids.has(e.a)&&ids.has(e.b)&&eShow(e)){has.add(e.a);has.add(e.b)}});ids=new Set([...ids].filter(i=>has.has(i)||i===S.sel))}
+  return ids;
+}
+function render(keepView){
+  if(net&&WHOLE&&!FIRST)Object.assign(POS,net.getPositions());
+  const ids=visibleIds();
+  const stOn=inStory(),SV={};if(stOn)storyFlows().forEach(f=>{SV[f.from]=(SV[f.from]||0)+f.amt;SV[f.to]=(SV[f.to]||0)+f.amt});
+  const lit=S.sel?new Set([S.sel,...ADJ[S.sel].map(e=>e.a===S.sel?e.b:e.a)]):S.path?new Set(S.path.nodes):stOn?new Set(S.story.ids):S.evt?new Set(S.evt.ids):(S.q?new Set(S.hits.keys()):null);
+  if(nodesDS){
+    const CIRC={};if(S.money&&!Object.keys(MPOS).length){const arr=[...ids].filter(i=>i!=='JE').sort((p,q)=>((MIN[q]||0)+(MOUT[q]||0))-((MIN[p]||0)+(MOUT[p]||0)));arr.forEach((id,i)=>{const a=2.399963*i;const r=160+38*Math.sqrt(i+1)*4;CIRC[id]={x:Math.cos(a)*r,y:Math.sin(a)*r}})}
+    LIT=lit;
+    const vis=[...ids].map(id=>{const x=N[id],col=CAT[x.cat][1],dim=lit&&!lit.has(id);
+      const pin=id==='JE'&&!S.path&&!(S.sel&&S.hops)&&!(S.only&&S.q)&&!stOn;
+      const pos=S.path?(S.path.pos[id]||{}):stOn?(S.story.pos[id]||{}):pin?{x:0,y:0}:S.money?(MPOS[id]||CIRC[id]||SEED[id]):(POS[id]||SEED[id]||{});
+      const mt=(MIN[id]||0)+(MOUT[id]||0);
+      const hl=S.sel===id||(S.path&&(id===S.path.a||id===S.path.b))||(S.evt&&S.evt.ids.includes(id))||(S.q&&S.hits.has(id));BASE.set(id,hl?16:id==='JE'?17:DEG[id]>=12?14:12.5);FCOL.set(id,dim?'#e9f2fb44':'#e9f2fb');
+      return{id,x:pos.x,y:pos.y,fixed:pin?{x:true,y:true}:false,mass:id==='JE'?8:1+Math.min(DEG[id],40)/12,label:showLab(id,lit)?x.label:'',value:stOn?Math.max(1,Math.sqrt((SV[id]||0)/1e6)):S.money?Math.max(1,Math.sqrt(mt/1e6)):(id==='JE'?MAXDEG*1.5:Math.max(1,DEG[id])),title:stOn?`${x.label} — ${CAT[x.cat][0]}${SV[id]?', '+fmt$(SV[id])+' moved in this view':''}`:S.money?`${x.label} — in ${fmt$(MIN[id]||0)}, out ${fmt$(MOUT[id]||0)}`:`${x.label} — ${CAT[x.cat][0]}, ${DEG[id]} links`,
+        color:{background:col,border:x.conf==='secondary'?'#ff5c8a':x.conf==='news'?'#ffffff':'#0a2540',highlight:{background:'#ffffff',border:'#ff5c8a'},hover:{background:'#ffffff',border:'#8fd3ff'}},
+        opacity:dim?.18:1,font:{color:dim?'#e9f2fb44':'#e9f2fb',size:fsz(id)},
+        shapeProperties:{borderDashes:x.conf==='news'?[4,3]:x.conf==='secondary'?[2,3]:false},borderWidth:S.sel===id?4:x.conf==='court'?2:2.5,
+        ...(stOn?{shape:'box',label:x.label,margin:{top:9,bottom:9,left:12,right:12},widthConstraint:{maximum:190},font:{color:dim?'#0a254077':'#0a2540',size:18,face:'"Hanken Grotesk",system-ui,sans-serif',strokeWidth:0},shapeProperties:{borderRadius:9,borderDashes:false},borderWidth:S.sel===id?4:1.5,...(S.story.roomy?{widthConstraint:{minimum:S.story.W,maximum:S.story.W},heightConstraint:{minimum:S.story.H[id],valign:'middle'}}:{})}:{})}});
+    const es=stOn?storyEdges(ids):S.money?moneyEdges(ids):EDGES.filter(e=>ids.has(e.a)&&ids.has(e.b)&&(S.path?S.path.er.has(e.id):eShow(e))).map(e=>{const touch=S.sel&&(e.a===S.sel||e.b===S.sel);const dim=lit&&!(touch||(!S.sel&&lit.has(e.a)&&lit.has(e.b)));
+      const pr=S.path?S.path.er.get(e.id):-1;
+      const hub=e.a==='JE'||e.b==='JE';const other=e.a==='JE'?e.b:e.a;
+      const vi=vItems(e),col=LT[eType(e)][1],tip=document.createElement('div');tip.className='edgetip';
+      tip.textContent=`${N[e.a].label} — ${N[e.b].label}\n${strengthTxt(e)}\n`+vi.map(i=>`• ${i.l} [${LT[i.t][0]}]`+(i.src.length?`  (${i.src.join(', ')})`:'')).join('\n')+(touch?'\nClick the line to open its sources.':'');
+      const pp=hub&&N[other].cat==='person';
+      const op=dim?.06:pr>=0?(pr?.7:.95):touch?.95:Math.min(.9,(pp?.6:S.lt.size<LTORD.length||S.strong?.62:.38)*(e.grade<=1?.75:1)+(e.strong?.1:0));
+      return{id:e.id,from:e.a,to:e.b,hidden:S.path?false:hubHidden(e),length:hub?170+480/Math.sqrt(Math.max(1,DEG[other])):undefined,label:pr>=0||(touch&&ADJ[S.sel].length<=14)?shortLab(vi.length?vi.map(i=>i.l):e.labels):'',title:tip,
+        arrows:{to:{enabled:e.fw},from:{enabled:e.bw}},color:{color:col,highlight:col,hover:col,opacity:op},font:{size:pr>=0?17:11},smooth:pr>=0?{enabled:false}:{enabled:true,type:'continuous',roundness:.2},dashes:e.grade===2?[7,5]:e.grade<=1?[2,5]:false,
+        width:pr>=0?e.w+(pr?.6:1.6):touch?e.w+.8:pp?Math.max(e.w,1.4):e.w}});
+    if(stOn&&S.story.roomy){vis.push(...portNodes(S.story),...useNodes(S.story));es.push(...useEdges(S.story))}
+    const keep=new Set(vis.map(v=>v.id));nodesDS.remove(nodesDS.getIds().filter(i=>!keep.has(i)));
+    vis.forEach(v=>{if(v.x===undefined){delete v.x;delete v.y}SHOWN.set(v.id,v.label+'|'+v.font.size)});nodesDS.update(vis);
+    const ke=new Set(es.map(v=>v.id));edgesDS.remove(edgesDS.getIds().filter(i=>!ke.has(i)));edgesDS.update(es);
+    if(S.sel&&ids.has(S.sel))net.selectNodes([S.sel]);
+    const zoomTo=!S.path&&((S.sel&&S.hops)||(S.only&&S.q)||S.relayout);
+    $('legend').innerHTML=stOn?'<span><b>Gold arrow = dollars itemised between the two, in the direction paid</b></span><span>Thicker arrow = more dollars</span><span>Dotted line = a link on record with no itemised transfer in this view</span><span>Click an arrow for the transfers behind it</span>'+(S.story.U?'<span>Right-hand notes = what the money was used for; a dashed note means the records don’t show it, or it is my reading</span>':''):S.money?'<span>Arrow width and node size = dollars moved</span><span>Label = itemised total for that direction</span><span>Hover or click an arrow for the individual transfers</span>':LEG;
+    $('hint').textContent=stOn?(S.story.U?'Click a note on the right for details · click an arrow for its transfers · click a box to open that entity · Esc closes the story':'Click an arrow for the transfers behind it · click a box to open that entity · drag to rearrange · Esc closes the story'):HINT;
+    if(stOn){S.relayout=false;if(S.story.fit){S.story.fit=false;const fi=[...ids];clearTimeout(fitT);fitT=setTimeout(()=>{if(!inStory())return;if(S.story.roomy){fitRoomy(S.story,0);return}net.fit({nodes:fi.filter(i=>nodesDS.get(i)),animation:false});net.moveTo({scale:net.getScale()*.9,animation:{duration:350,easingFunction:'easeInOutQuad'}})},120)}}
+    else if(S.path){S.relayout=false;if(!keepView&&!FIRST)fitTo([...ids])}
+    else if(!FIRST&&S.relayout&&!S.money){S.relayout=false;setTimeout(()=>net.fit({animation:{duration:400}}),50)}
+    else if(!FIRST&&zoomTo&&ids.size<=60){S.relayout=false;net.setOptions({physics:{enabled:true}});const fresh=S.money&&!Object.keys(MPOS).length,ids2=[...ids];setTimeout(()=>{net.stabilize(fresh?700:220);net.once('stabilized',()=>{net.setOptions({physics:{enabled:false}});if(S.money&&!(S.sel&&S.hops))MPOS=net.getPositions();fitTo(ids2)})},40)}
+    else if(!keepView&&!FIRST&&zoomTo)fitTo([...ids]);
+    if(!S.path&&!stOn&&!keepView&&!FIRST&&!zoomTo&&!S.sel)setTimeout(()=>net.fit({animation:{duration:400}}),50);
+    FIRST=false;
+    WHOLE=!S.path&&!stOn&&!S.money&&!(S.sel&&S.hops)&&!(S.only&&S.q)&&S.lt.size===LTORD.length&&!S.strong&&!S.year&&!MR;
+    $('mrc').textContent=MR?(S.money?`${ids.size} entities moved money from ${rangeTxt()}`:`${ids.size} entities and ${es.filter(x=>!x.hidden&&!x.use).length} links on record from ${rangeTxt()}`):'Applies to the map and to Money flows below.';
+    $('yrc').textContent=S.year?`${ids.size} entities and ${es.filter(x=>!x.hidden&&!x.use).length} links on the map by ${S.year}`:'';
+  }
+  figbar(ids);table(ids);
+}
+function moneyEdges(ids){const pairs=moneyPairs(moneyFlows()).filter(p=>ids.has(p.a)&&ids.has(p.b));const mx=Math.max(1,...pairs.map(p=>p.sum));
+  return pairs.map(p=>{const touch=S.sel&&(p.a===S.sel||p.b===S.sel);const dim=S.sel&&!touch;const t=document.createElement('div');t.className='flowtip';
+    t.textContent=`${N[p.a].label} → ${N[p.b].label}: ${fmt$(p.sum)}\n`+p.items.map(f=>`${f.date}: ${fmt$(f.amt)}${f.t?' — '+f.t:''}`).join('\n');
+    return{id:p.id,from:p.a,to:p.b,length:230,label:fmt$(p.sum),title:t,arrows:{to:{enabled:true,scaleFactor:.6},from:{enabled:false}},width:1.5+11*Math.sqrt(p.sum/mx),
+      color:{color:touch?'#8fd3ff':'#d7c27a',opacity:dim?.12:.85},font:{size:12,color:dim?'#e9f2fb33':'#e9f2fb'}}})}
+/* ---------- stories: guided findings, each a saved view ---------- */
+function inStory(){return !!(S.story&&S.story.ids.length&&!S.path&&!(S.sel&&S.hops))}
+/* roomy stories: boxes spaced by their real height, one entry point per arrow, dollar labels kept clear of each other */
+function roomyLines(t,w,px){const c=roomyLines.c||(roomyLines.c=document.createElement('canvas').getContext('2d'));c.font=(px||18)+'px "Hanken Grotesk",system-ui,sans-serif';let n=1,l='';
+  t.split(/\s+/).forEach(x=>{const k=l?l+' '+x:x;if(l&&c.measureText(k).width>w){n++;l=x}else l=k});return n}
+function layRoomy(st){const nar=$('net').clientWidth<700,U=st.U=st.uses&&!nar?st.uses:null,UW=st.UW=350,W=st.W=nar?146:220,gx=W+(nar?130:U?212:190),vg=nar?30:U?22:44,cols=st.cols.map(c=>c.filter(i=>N[i])),nc=cols.length,ids=new Set(cols.flat()),sk=new Set((st.skip||[]).map(p=>p[0]+'>'+p[1])),deg={},nb={},col={},stk=new Set(),gap=(a,b,g)=>stk.has(a+'|'+b)?Math.max(g,nar?74:88):g;
+  cols.forEach((c,i)=>c.forEach(id=>{col[id]=i}));
+  moneyPairs(moneyFlows().filter(f=>ids.has(f.from)&&ids.has(f.to)&&!sk.has(f.from+'>'+f.to))).forEach(p=>[[p.a,p.b],[p.b,p.a]].forEach(([a,b])=>{if(col[a]===col[b]){stk.add(a+'|'+b);return}const k=a+(col[a]<col[b]?'R':'L');deg[k]=(deg[k]||0)+1;(nb[a]=nb[a]||new Set()).add(b)}));
+  st.H={};ids.forEach(id=>{st.H[id]=Math.max(18*roomyLines(N[id].label,W-26)+20,17*Math.max(deg[id+'L']||0,deg[id+'R']||0)+22)});
+  st.UH={};if(U)Object.keys(U).forEach(id=>{st.UH[id]=22*roomyLines(U[id].t,UW-54,18)+22});const RH=id=>Math.max(st.H[id],st.UH[id]||0);
+  st.pos={};const x=i=>(i-(nc-1)/2)*gx,big=cols.reduce((m,c,i)=>c.length>cols[m].length?i:m,0),tot=cols[big].reduce((n,id,k,c)=>n+RH(id)+(k?gap(c[k-1],id,vg):0),0);let y=-tot/2;
+  cols[big].forEach((id,k,c)=>{if(k)y+=gap(c[k-1],id,vg);st.pos[id]={x:x(big),y:y+RH(id)/2};y+=RH(id)});
+  [...cols.keys()].filter(i=>i!==big).sort((a,b)=>Math.abs(a-big)-Math.abs(b-big)).forEach(i=>{const c=cols[i],g=vg*1.5;
+    const w=c.map(id=>{const v=[...(nb[id]||[])].filter(k=>st.pos[k]&&col[k]!==i).map(k=>st.pos[k].y);return v.length?v.reduce((p,q)=>p+q,0)/v.length:0});
+    for(let k=1;k<c.length;k++)w[k]=Math.max(w[k],w[k-1]+(st.H[c[k-1]]+st.H[c[k]])/2+gap(c[k-1],c[k],g));
+    c.forEach((id,k)=>{st.pos[id]={x:x(i),y:w[k]}})})}
+function roomyPorts(st,es){const by={},up={};st.ports=[];es.filter(e=>st.pos[e.from].x===st.pos[e.to].x).forEach(e=>{(up[e.from+'|'+e.to]=up[e.from+'|'+e.to]||[]).push(e)});
+  Object.values(up).forEach(a=>a.forEach((e,k)=>{const dx=(k-(a.length-1)/2)*st.W*.46,f=e.from,t=e.to;e.vert=true;e.from='~'+f+'|B|'+e.id;e.to='~'+t+'|T|'+e.id;st.ports.push({id:e.from,node:f,dx,dy:st.H[f]/2+1},{id:e.to,node:t,dx,dy:-st.H[t]/2-1})}));
+  es.filter(e=>!e.vert).forEach(e=>[['from','to','R'],['to','from','L']].forEach(([m,o,sd])=>{(by[e[m]+'|'+sd]=by[e[m]+'|'+sd]||[]).push({e,m,oy:st.pos[e[o]].y,id:e[m],sd})}));
+  Object.values(by).forEach(a=>{a.sort((p,q)=>p.oy-q.oy||(p.e.id<q.e.id?-1:1));const n=a.length,room=st.H[a[0].id]-20,step=n>1?Math.min(24,room/(n-1)):0;
+    a.forEach((p,k)=>{p.off=(k-(n-1)/2)*step;p.pid='~'+p.id+'|'+p.sd+'|'+p.e.id})});
+  Object.values(by).flat().forEach(p=>{p.e[p.m]=p.pid;st.ports.push({id:p.pid,node:p.id,dx:(p.sd==='R'?1:-1)*(st.W/2+1),dy:p.off})})}
+/* the "what they did with it" layer: one note beside each box a story explains */
+function useNodes(st){st.notes=[];if(!st.U)return[];const dx=st.W/2+58+st.UW/2;return Object.keys(st.U).filter(id=>st.pos[id]).map(id=>{const u=st.U[id],dim=S.sel&&S.sel!==id,q=st.pos[id];st.notes.push({id:'='+id,node:id,dx,dy:0});
+  return{id:'='+id,x:q.x+dx,y:q.y,label:u.t,title:'Click for the details and the DOJ files behind this',shape:'box',value:undefined,opacity:dim?.25:1,font:{color:dim?'#e9f2fb55':'#e9f2fb',size:18,align:'left',face:'"Hanken Grotesk",system-ui,sans-serif',strokeWidth:0},margin:{top:9,bottom:9,left:15,right:15},widthConstraint:{minimum:st.UW,maximum:st.UW},heightConstraint:{minimum:st.UH[id]-18,valign:'middle'},
+    color:{background:'#143554',border:u.k?'#ff9db8':'#5b86ad',highlight:{background:'#1d4569',border:'#8fd3ff'},hover:{background:'#1d4569',border:'#8fd3ff'}},borderWidth:1.5,shapeProperties:{borderRadius:9,borderDashes:u.k?[7,5]:false},fixed:{x:true,y:true},physics:false}})}
+function useEdges(st){if(!st.U)return[];return Object.keys(st.U).filter(id=>st.pos[id]).map(id=>{const dim=S.sel&&S.sel!==id;return{id:'u:'+id,use:true,from:id,to:'='+id,hidden:false,label:'',arrows:{to:{enabled:true,scaleFactor:.5},from:{enabled:false}},width:1.5,dashes:false,smooth:{enabled:false},color:{color:'#7f9dbb',highlight:'#8fd3ff',hover:'#8fd3ff',opacity:dim?.15:.8},font:{size:11}}})}
+function roomyMove(st,Q){st.ports.concat(st.notes||[]).forEach(o=>{const q=Q[o.node];if(q)net.moveNode(o.id,q.x+o.dx,q.y+o.dy)})}
+function roomyHeads(st,ctx){if(!st.heads)return;const P=net.getPositions();ctx.save();ctx.font='600 20px "Hanken Grotesk",system-ui,sans-serif';ctx.fillStyle='#b9cde0';ctx.textAlign='center';ctx.textBaseline='alphabetic';
+  st.cols.forEach((c,i)=>{const id=c.find(k=>P[k]);if(!id||!st.heads[i])return;const top=P[id].y-Math.max(st.H[id],i===st.cols.length-1?st.UH[id]||0:0)/2-16;ctx.fillText(st.heads[i],P[id].x,top);if(st.U&&i===st.cols.length-1&&P['='+id])ctx.fillText(st.heads[i+1]||'',P['='+id].x,top)});ctx.restore()}
+function useH(id){return S.story.uses[id].h||`What ${N[id].label} did with it`}
+function usesList(st){if(!st.uses)return'';return `<h3>${esc(st.usesHead||'What they did with it')}</h3><ul class="uses">${st.ids.filter(i=>st.uses[i]).map(i=>`<li${st.uses[i].k?' class="dash"':''}><button data-use="${esc(i)}"><b>${esc(N[i].label)}</b><br>${esc(st.uses[i].t)}</button></li>`).join('')}</ul>`}
+function showUse(id){const st=S.story,u=st&&st.uses&&st.uses[id];if(!u)return;const p=moneyPairs(storyFlows()).find(x=>x.a==='JE'&&x.b===id);
+  $('panel').innerHTML=`<button class="pclose" data-close aria-label="Close" title="Close (Esc)">×</button><h2>${esc(useH(id))}</h2>${p?`<span class="tag t-court">${fmt$(p.sum)} from Epstein, ${p.items.length} transfer${p.items.length===1?'':'s'}</span>`:''}
+   <p style="margin:12px 0 4px"><b>${esc(u.t)}.</b></p><ul class="role">${u.d.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>
+   <h3>DOJ files behind this</h3><ol class="srcl">${u.src.map(k=>D.sources[k]?`<li><a href="${esc(D.sources[k].u)}" target="_blank" rel="noopener">${esc(D.sources[k].t)}</a></li>`:'').join('')}</ol>
+   <div class="acts"><button class="chip" data-go="${esc(id)}">Open ${esc(N[id].label)}</button><button class="chip" data-bs>Back to the story</button></div>`;
+  $('panel').scrollTop=0;
+  $('panel').querySelectorAll('[data-go]').forEach(a=>a.addEventListener('click',()=>pick(a.dataset.go,false)));
+  $('panel').querySelectorAll('[data-bs]').forEach(a=>a.addEventListener('click',()=>{if(net)net.unselectAll();storyPanel()}));
+  if(matchMedia('(max-width:960px)').matches)$('panel').scrollIntoView({block:'nearest',behavior:'smooth'})}
+function portNodes(st){return st.ports.map(p=>({id:p.id,x:st.pos[p.node].x+p.dx,y:st.pos[p.node].y+p.dy,label:'',shape:'dot',size:.5,value:undefined,borderWidth:0,color:'rgba(0,0,0,0)',font:{size:1},chosen:false,physics:false,fixed:{x:true,y:true}}))}
+function roomyLabels(st,ctx){const P=net.getPositions(),L=st.labs||[],key=L.map(l=>[P[l.f],P[l.t]].map(p=>p?p.x.toFixed(0)+','+p.y.toFixed(0):'').join()).join(';')+L.length;ctx.font='600 17px "Hanken Grotesk",system-ui,sans-serif';
+  if(st.lkey!==key){st.lkey=key;const at=(l,t)=>{const a=P[l.f],b=P[l.t],u=1-t,d=(b.x-a.x)*.5;return{x:u*u*u*a.x+3*u*u*t*(a.x+d)+3*u*t*t*(b.x-d)+t*t*t*b.x,y:u*u*u*a.y+3*u*u*t*a.y+3*u*t*t*b.y+t*t*t*b.y}};
+    const ok=L.filter(l=>P[l.f]&&P[l.t]);ok.forEach(l=>{l.pts=Array.from({length:41},(_,i)=>at(l,i/40));l.w=ctx.measureText(l.s).width+12});
+    const boxes=st.ids.filter(i=>P[i]).map(i=>[P[i].x-st.W/2,P[i].y-st.H[i]/2,P[i].x+st.W/2,P[i].y+st.H[i]/2]),done=[],hit=(a,b,g)=>a[0]<b[2]+g&&a[2]>b[0]-g&&a[1]<b[3]+g&&a[3]>b[1]-g;
+    ok.sort((a,b)=>b.v-a.v).forEach(l=>{let best=null;for(let t=.14;t<=.87;t+=.02){const c=at(l,t),r=[c.x-l.w/2,c.y-12,c.x+l.w/2,c.y+12];
+        const sc=done.filter(o=>hit(r,o,5)).length*100+boxes.filter(o=>hit(r,o,6)).length*100+ok.filter(o=>o!==l&&o.pts.some(q=>q.x>r[0]&&q.x<r[2]&&q.y>r[1]&&q.y<r[3])).length*6+Math.abs(t-l.p)*9;
+        if(!best||sc<best.sc)best={sc,r,c}}
+      l.c=best.c;done.push(best.r)})}
+  ctx.save();ctx.textAlign='center';ctx.textBaseline='middle';L.forEach(l=>{if(!l.c)return;ctx.globalAlpha=l.dim?.25:1;ctx.fillStyle='#0a2540';ctx.beginPath();ctx.roundRect?ctx.roundRect(l.c.x-l.w/2,l.c.y-12,l.w,24,6):ctx.rect(l.c.x-l.w/2,l.c.y-12,l.w,24);ctx.fill();ctx.fillStyle='#e9f2fb';ctx.fillText(l.s,l.c.x,l.c.y+1)});ctx.restore()}
+function fitRoomy(st,ms){const b=st.ids.map(i=>[st.pos[i],Math.max(st.H[i],(st.UH||{})[i]||0)/2]).filter(p=>p[0]),x0=Math.min(...b.map(p=>p[0].x))-st.W/2-(st.group?52:0),x1=Math.max(...b.map(p=>p[0].x))+st.W/2+(st.U?58+st.UW:0),y0=Math.min(...b.map(p=>p[0].y-p[1]))-(st.heads?46:0),y1=Math.max(...b.map(p=>p[0].y+p[1]));
+  const w=$('net').clientWidth,h=$('net').clientHeight,nar=w<700,fb=$('figbar'),top=Math.max(62,fb?fb.offsetTop+fb.offsetHeight+12:0),bot=nar?56:46,sc=Math.min((w-(nar?16:44))/(x1-x0),(h-top-bot)/(y1-y0),1.3);
+  net.moveTo({position:{x:(x0+x1)/2,y:(y0+y1)/2-(top-bot)/2/sc},scale:sc,animation:ms?{duration:ms,easingFunction:'easeInOutQuad'}:false})}
+function roomyGroup(st,ctx){const g=st.group;if(!g)return;const b=g.ids.map(i=>{const p=nodesDS.get(i)&&net.getPosition(i);return p&&{x:p.x-st.W/2,y:p.y}}).filter(Boolean);if(b.length<2)return;const x=Math.min(...b.map(p=>p.x))-28,ys=b.map(p=>p.y),t=Math.min(...ys),m=Math.max(...ys);
+  ctx.save();ctx.strokeStyle='#7f9dbb';ctx.lineWidth=1.5;ctx.beginPath();ctx.moveTo(x,t);ctx.lineTo(x,m);b.forEach(p=>{ctx.moveTo(x,p.y);ctx.lineTo(p.x-3,p.y)});ctx.stroke();ctx.fillStyle='#b9cde0';b.forEach(p=>{ctx.beginPath();ctx.arc(p.x-4,p.y,4.5,0,7);ctx.fill()});ctx.translate(x-13,(t+m)/2);ctx.rotate(-Math.PI/2);ctx.font='15px "Hanken Grotesk",system-ui,sans-serif';ctx.fillStyle='#b9cde0';ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillText(g.label,0,0);ctx.restore()}
+function layStory(st){if(st.roomy)return layRoomy(st);const cols=st.cols||[],nc=cols.length,mr=Math.max(1,...cols.map(c=>c.length)),gy=mr>=8?76:mr>=6?94:118,gx=nc>=4?275:370;st.pos={};
+  cols.forEach((c,ci)=>c.forEach((id,ri)=>{st.pos[id]={x:(ci-(nc-1)/2)*gx,y:(ri-(c.length-1)/2)*gy}}))}
+function buildStories(){const st=D.stories||[],box=$('stories');if(!st.length){box.closest('section').hidden=true;return}
+  st.forEach(x=>{x.ids=(x.cols||[]).flat().filter(i=>N[i]);layStory(x)});
+  box.innerHTML=st.map((x,i)=>`<button class="story" data-i="${i}" aria-pressed="false"><span class="k">${esc(x.kicker)}</span><b>${esc(x.title)}</b><small>${esc(x.dek)}</small></button>`).join('');
+  box.addEventListener('click',e=>{const b=e.target.closest('.story');if(!b)return;if(S.story===st[+b.dataset.i]){clearStory();return}openStory(+b.dataset.i)})}
+function markStories(){document.querySelectorAll('.story').forEach(b=>b.setAttribute('aria-pressed',!!(S.story&&D.stories[+b.dataset.i]===S.story)))}
+function storyFlows(){const st=S.story,ids=new Set(st.ids),sk=new Set((st.skip||[]).map(p=>p[0]+'>'+p[1]));
+  return moneyFlows().filter(f=>ids.has(f.from)&&ids.has(f.to)&&!sk.has(f.from+'>'+f.to))}
+function storyEdges(ids){const pairs=moneyPairs(storyFlows()),mx=Math.max(1,...pairs.map(p=>p.sum)),has=new Set(pairs.map(p=>p.a+'>'+p.b));
+  const sk=new Set((S.story.skip||[]).flatMap(p=>[p[0]+'>'+p[1],p[1]+'>'+p[0]]));
+  const P=S.story.pos||{},HD={enabled:true,scaleFactor:.6},NO={enabled:false};
+  const m=pairs.map(p=>{const touch=S.sel&&(p.a===S.sel||p.b===S.sel),dim=S.sel&&!touch,both=has.has(p.b+'>'+p.a),t=document.createElement('div');t.className='flowtip';
+    const xa=P[p.a]?P[p.a].x:0,xb=P[p.b]?P[p.b].x:0,ya=P[p.a]?P[p.a].y:0,yb=P[p.b]?P[p.b].y:0,ltr=xa<xb||(xa===xb&&ya<=yb);
+    t.textContent=`${N[p.a].label} → ${N[p.b].label}: ${fmt$(p.sum)} in ${p.items.length} transfer${p.items.length===1?'':'s'}\nClick the arrow for the list.`;
+    return{id:p.id,from:ltr?p.a:p.b,to:ltr?p.b:p.a,hidden:false,label:fmt$(p.sum),title:t,arrows:ltr?{to:HD,from:NO}:{to:NO,from:HD},width:1.5+9*Math.sqrt(p.sum/mx),dashes:false,
+      smooth:both?{enabled:true,type:ltr?'curvedCW':'curvedCCW',roundness:.2}:xa===xb?{enabled:true,type:'continuous',roundness:.2}:{enabled:true,type:'cubicBezier',forceDirection:'horizontal',roundness:.55},
+      color:{color:touch?'#8fd3ff':'#d7c27a',highlight:'#8fd3ff',hover:'#8fd3ff',opacity:dim?.15:.9},font:{size:17,color:dim?'#e9f2fb33':'#e9f2fb',strokeWidth:5,strokeColor:'#0a2540',align:'top'}}});
+  const c=EDGES.filter(e=>ids.has(e.a)&&ids.has(e.b)&&e.a!=='JE'&&e.b!=='JE'&&vItems(e).length&&!has.has(e.a+'>'+e.b)&&!has.has(e.b+'>'+e.a)&&!sk.has(e.a+'>'+e.b)).map(e=>{const t=document.createElement('div');t.className='edgetip';
+    t.textContent=`${N[e.a].label} — ${N[e.b].label}\n`+vItems(e).map(i=>'• '+i.l).join('\n')+'\nNo itemised transfer between them in this view.';
+    return{id:e.id,from:e.a,to:e.b,hidden:false,label:'',title:t,arrows:{to:{enabled:false},from:{enabled:false}},width:1,dashes:[2,6],smooth:{enabled:true,type:'continuous',roundness:.2},
+      color:{color:'#7f9dbb',highlight:'#7f9dbb',hover:'#7f9dbb',opacity:.55},font:{size:11}}});
+  if(S.story.roomy){const st=S.story,co={};st.cols.forEach((k,i)=>k.forEach(id=>{co[id]=i}));const all=m.concat(c.filter(e=>co[e.from]!==co[e.to]).map(e=>co[e.from]<co[e.to]?e:{...e,from:e.to,to:e.from})),dg={};
+    m.forEach(e=>[e.from,e.to].forEach(i=>{dg[i]=(dg[i]||0)+1}));const cnt=all.map(e=>[dg[e.from]||0,dg[e.to]||0]);
+    roomyPorts(st,all);all.forEach(e=>{e.smooth=e.vert?{enabled:false}:{enabled:true,type:'cubicBezier',forceDirection:'horizontal',roundness:.5}});
+    st.labs=m.map((e,i)=>{const s=e.label;e.label='';return{f:e.from,t:e.to,s,v:e.width,dim:e.color.opacity<.5,p:e.vert?.5:cnt[i][0]<=cnt[i][1]?.3:.7}});st.lkey='';return all}
+  return m.concat(c)}
+function openStory(i,quiet){const st=(D.stories||[])[i];if(!st)return;if(S.story&&S.story!==st)dropStory();
+  S.sel=null;S.hops=0;S.path=null;S.evt=null;markEv();$('q').value='';S.q='';S.hits=new Map();$('qx').hidden=true;S.only=false;$('only').checked=false;openRes(false);
+  if(st.ids.length){stopPlay();S.year=null;$('yon').checked=false;$('yrv').textContent='All';if(S.money){S.money=false;$('money').checked=false}
+    st.ids.forEach(id=>{const c=N[id].cat;if(!S.on.has(c)){S.on.add(c);document.querySelector(`[data-c="${c}"]`)?.setAttribute('aria-pressed','true')}});
+    if(S.lt.size<LTORD.length){S.lt=new Set(LTORD);document.querySelectorAll('[data-lt]').forEach(c=>c.setAttribute('aria-pressed','true'))}
+    if(S.story!==st)st.prev=MR?[MR.a,MR.b]:null;
+    if(st.range)setRange(st.range[0],st.range[1],true);else if(MR)setRange('','',true);
+    document.querySelector('.main').classList.toggle('st-tall',!!st.uses);if(net&&st.uses)net.setSize('100%','100%');layStory(st);st.fit=true;if(edgesDS){edgesDS.clear();nodesDS.clear()}}
+  S.story=st;if(net)net.unselectAll();markStories();document.querySelector('.main').classList.add('st-on');render(true);storyPanel();
+  try{history.replaceState(null,'','#story-'+st.id)}catch(e){}
+  if(!quiet)document.querySelector('.main').scrollIntoView({block:'start',behavior:'smooth'})}
+function dropStory(){const st=S.story;if(!st)return;S.story=null;document.querySelector('.main').classList.remove('st-on');if(st.uses){document.querySelector('.main').classList.remove('st-tall');if(net)net.setSize('100%','100%')}markStories();
+  if(st.ids.length){const cur=MR?[MR.a,MR.b]:null,same=(a,b)=>(!a&&!b)||!!(a&&b&&a[0]===b[0]&&a[1]===b[1]);
+    if(same(cur,st.range||null)&&!same(cur,st.prev||null))setRange(st.prev?st.prev[0]:'',st.prev?st.prev[1]:'',true);
+    if(edgesDS){edgesDS.clear();nodesDS.clear()}S.relayout=true}}
+function clearStory(){dropStory();S.sel=null;S.hops=0;$('panel').innerHTML=blank();try{history.replaceState(null,'',location.pathname+location.search)}catch(e){}if(net)net.unselectAll();render()}
+function storyPanel(){const st=S.story;if(!st)return;const all=D.stories,i=all.indexOf(st),n=all.length,nx=all[(i+1)%n];let tr='';
+  if(st.ids.length){const fl=storyFlows(),top=[...fl].sort((a,b)=>b.amt-a.amt).slice(0,8);
+    if(fl.length)tr=`<h3>Largest transfers in this view</h3><ul class="conn">${top.map(f=>`<li><i style="background:${CAT[N[f.from].cat][1]}"></i><div><b>${fmt$(f.amt)}</b> <button data-go="${esc(f.from)}">${esc(N[f.from].label)}</button> → <button data-go="${esc(f.to)}">${esc(N[f.to].label)}</button> <span>— ${esc(flowWhen(f))}</span></div></li>`).join('')}</ul><p class="muted" style="margin:6px 0 0">${fl.length} itemised transfer${fl.length===1?' sits':'s sit'} behind these arrows${MR?', '+esc(rangeTxt()):''}. Click an arrow on the map for its list.</p>`}
+  $('panel').innerHTML=`<button class="pclose" data-close data-story aria-label="Close the story" title="Close (Esc)">×</button><span class="skick">${esc(st.kicker)}</span><h2>${esc(st.title)}</h2>
+   <p style="margin:10px 0 4px">${esc(st.body)}</p>${usesList(st)}${st.uses?'<h3>More on this</h3>':''}<ul class="role">${st.points.map(p=>`<li>${esc(p)}</li>`).join('')}</ul>${tr}
+   <h3>DOJ files behind this</h3><ol class="srcl">${st.src.map(k=>D.sources[k]?`<li><a href="${esc(D.sources[k].u)}" target="_blank" rel="noopener">${esc(D.sources[k].t)}</a></li>`:'').join('')}</ol>
+   <div class="stnav"><button class="chip" data-st="${(i+1)%n}">Next: ${esc(nx.title)} →</button><button class="chip" data-st="x">${st.ids.length?'Back to the whole map':'Close'}</button></div>`;
+  $('panel').scrollTop=0;
+  $('panel').querySelectorAll('[data-go]').forEach(a=>a.addEventListener('click',()=>pick(a.dataset.go,false)));
+  $('panel').querySelectorAll('[data-use]').forEach(a=>a.addEventListener('click',()=>showUse(a.dataset.use)));
+  $('panel').querySelectorAll('[data-st]').forEach(a=>a.addEventListener('click',()=>{a.dataset.st==='x'?clearStory():openStory(+a.dataset.st,true)}))}
+function shortLab(ls){const t=ls.join(' · ');return t.length>46?t.slice(0,44)+'…':t}
+function figbar(ids){
+  const b=[];
+  if(inStory())b.push(`<span class="fb crumb">${esc(S.story.title)}</span><button class="fb" data-exst>Back to the whole map</button>`);
+  if(S.money)b.push(`<span class="fb crumb">Money view</span><button class="fb" data-nomoney>Exit money view</button>`);
+  if(S.path)b.push(`<span class="fb crumb">${esc(N[S.path.a].label)} → ${esc(N[S.path.b].label)}</span><button class="fb" data-pp>Route details</button><button class="fb" data-clrpath>Clear path</button>`);
+  if(S.sel){b.push(`<span class="fb crumb">${esc(N[S.sel].label)}</span>`);
+    if(!S.path&&!inStory())[[0,'Whole map'],[1,'1 hop'],[2,'2 hops']].forEach(([h,l])=>b.push(`<button class="fb" data-h="${h}" aria-pressed="${S.hops===h}">${l}</button>`));
+    b.push(`<button class="fb" data-clear>Clear selection</button>`)}
+  if(S.evt&&!S.sel)b.push(`<span class="fb crumb">${esc(S.evt.date)} · ${esc(S.evt.t)}</span><button class="fb" data-clrev>Clear event</button>`);
+  if(S.year&&!S.path)b.push(`<span class="fb" style="cursor:default">As of ${S.year}</span>`);
+  if(MR&&!S.path)b.push(`<span class="fb crumb">${esc(rangeTxt())}</span><button class="fb" data-alldates>All dates</button>`);
+  if(S.strong&&!S.money)b.push(`<span class="fb" style="cursor:default">Strong links only</span>`);
+  b.push(`<button class="fb" data-fit>Fit view</button>`);
+  if(radialView())b.push(`<button class="fb" data-reset title="Put every entity back on its ring">Reset layout</button>`);
+  b.push(`<span class="fb" style="cursor:default">${ids.size} shown</span>`);
+  $('figbar').innerHTML=b.join('');
+  $('figbar').onclick=e=>{const t=e.target.closest('button');if(!t)return;
+    if(t.dataset.h!==undefined){S.hops=+t.dataset.h;render()}else if('exst' in t.dataset){clearStory()}else if('clrpath' in t.dataset){clearPath()}else if('pp' in t.dataset){S.sel=null;net&&net.unselectAll();render(true);pathPanel()}else if('clear' in t.dataset){clearSel()}else if('fit' in t.dataset){if(net&&inStory()&&S.story.roomy)fitRoomy(S.story,400);else net&&net.fit({animation:{duration:400}})}else if('reset' in t.dataset){POS={};render();net&&net.fit({animation:{duration:400}})}else if('clrev' in t.dataset){S.evt=null;markEv();render()}else if('nomoney' in t.dataset){S.money=false;$('money').checked=false;S.relayout=true;render();if(S.sel)pick(S.sel,false)}else if('alldates' in t.dataset){setRange('','')}};
+}
+
+/* ---------- table ---------- */
+function table(ids){
+  ids=ids||visibleIds();const toks=S.q.split(/[\s|]+/).filter(Boolean);const [k,dir]=S.sort;
+  const rows=[...ids].map(i=>N[i]).sort((a,b)=>{const va=k==='deg'?DEG[a.id]:k==='cat'?CAT[a.cat][0]:(a[k]||'');const vb=k==='deg'?DEG[b.id]:k==='cat'?CAT[b.cat][0]:(b[k]||'');return (va>vb?1:va<vb?-1:0)*dir||a.label.localeCompare(b.label)});
+  const mk=s=>{let h=esc(s);toks.forEach(t=>{if(t.length>1)h=h.replace(new RegExp('('+esc(t).replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+')','ig'),'<mark>$1</mark>')});return h};
+  $('tb').innerHTML=rows.map(x=>{const r=x.role||'';return `<tr class="row" data-id="${esc(x.id)}" style="${x.conf==='secondary'?'background:light-dark(#fff0f4,#2a1426)':''}"><td><span class="dot" style="background:${CAT[x.cat][1]}"></span>${mk(x.label)}</td><td>${esc(CAT[x.cat][0])}</td><td>${esc(x.jur||'')}</td><td>${esc([x.formed,x.status].filter(Boolean).join(' · '))}</td><td>${DEG[x.id]}</td><td class="r">${mk(r.length>260?r.slice(0,258)+'…':r)}</td><td>${x.src.map(s=>`<a href="#src-${esc(s)}">${esc(s)}</a>`).join(' ')}</td></tr>`}).join('');
+}
+
+
+/* ---------- timeline ---------- */
+const PH=[[1985,2006,'Building the structure','Wexner years, Financial Trust, early trusts'],[2007,2010,'Split with Wexner','returned fees, Florida case, Zwirn and Bear Stearns disputes'],[2011,2012,'The 2011 restructuring','new property companies under trusts, Southern Trust set up'],[2013,2018,'Southern Trust years','JPMorgan exit, Barak partnership, living-trust changes'],[2019,2030,'Final trusts and the estate','2019 trust, The 1953 Trust, estate litigation']];
+function markEv(){document.querySelectorAll('.ev').forEach(b=>b.setAttribute('aria-pressed',!!(S.evt&&b.dataset.i==String(D.events.indexOf(S.evt)))))}
+function buildTimeline(){
+  const ev=D.events||[];
+  $('phases').innerHTML=PH.map(([a,b,t,sub])=>{const list=ev.map((e,i)=>[e,i]).filter(([e])=>e.year>=a&&e.year<=b).sort((x,y)=>String(x[0].date).localeCompare(String(y[0].date)));if(!list.length)return'';
+    return `<div class="phase"><h3>${esc(t)}<span>${a}–${b>2026?'':b} · ${esc(sub)}</span></h3><div class="evs">${list.map(([e,i])=>`<button class="ev" data-i="${i}" aria-pressed="false"><time>${esc(e.date)}</time><b>${esc(e.t)}</b><small>${esc(e.d)}</small></button>`).join('')}</div></div>`}).join('');
+  $('phases').addEventListener('click',e=>{const b=e.target.closest('.ev');if(!b)return;const ev2=D.events[+b.dataset.i];
+    if(S.story)dropStory();
+    if(S.evt===ev2){S.evt=null;markEv();render();return}
+    S.evt=ev2;S.sel=null;S.hops=0;S.path=null;if(S.year&&ev2.year>S.year){S.year=ev2.year;$('yr').value=ev2.year;$('yrv').textContent=ev2.year}$('q').value='';S.q='';S.hits=new Map();$('qx').hidden=true;S.only=false;$('only').checked=false;
+    ev2.ids.forEach(i=>{const c=N[i]&&N[i].cat;if(c&&!S.on.has(c)){S.on.add(c);document.querySelector(`[data-c="${c}"]`)?.setAttribute('aria-pressed','true')}});
+    markEv();render(true);fitTo(ev2.ids);
+    $('panel').innerHTML=`<button class="pclose" data-close aria-label="Close and clear selection" title="Close (Esc)">×</button><h2>${esc(ev2.t)}</h2><span class="tag t-court">${esc(ev2.date)}</span><p style="margin:10px 0">${esc(ev2.d)}</p><h3>Entities involved</h3><ul class="conn">${ev2.ids.map(i=>`<li><i style="background:${CAT[N[i].cat][1]}"></i><div><button data-go="${esc(i)}">${esc(N[i].label)}</button></div></li>`).join('')}</ul>${ev2.src.length?`<h3>Sources</h3><ol class="srcl">${ev2.src.map(s=>`<li><a href="${esc(D.sources[s].u)}" target="_blank" rel="noopener">${esc(D.sources[s].t)}</a></li>`).join('')}</ol>`:''}`;
+    $('panel').querySelectorAll('[data-go]').forEach(a=>a.addEventListener('click',()=>pick(a.dataset.go,true)));
+    $('net').scrollIntoView({block:'nearest',behavior:'smooth'})});
+  const upd=()=>{if(S.story)dropStory();S.year=$('yon').checked?+$('yr').value:null;if(S.year&&MR)setRange('','',true);$('yrv').textContent=S.year||'All';if(S.path){S.path=null;$('panel').innerHTML=blank()}render(true)};
+  $('yon').addEventListener('change',()=>{stopPlay();upd();if(!S.year&&net)net.fit({animation:{duration:400}})});$('yr').addEventListener('input',()=>{stopPlay();if(!$('yon').checked)$('yon').checked=true;upd()});
+  $('und').addEventListener('change',e=>{S.undated=e.target.checked;render(true)});
+  const nu=D.nodes.filter(x=>x._y0==null).length,eu=EDGES.filter(e=>e.y0==null).length;$('undc').textContent=`(${nu} entities, ${eu} links)`;
+  $('play').addEventListener('click',()=>{if(PLAY){stopPlay();return}
+    let y=$('yon').checked&&+$('yr').value<2026?+$('yr').value:1985;$('yon').checked=true;
+    if(net&&!S.sel&&!S.path&&!S.money)net.fit({animation:false});
+    const step=()=>{$('yr').value=y;upd();y++;if(y>2026)stopPlay()};
+    $('play').innerHTML='&#10074;&#10074; Pause';$('play').setAttribute('aria-label','Pause');step();PLAY=setInterval(step,480)});
+  const T=D.trusts;if(T){$('tvt').innerHTML=`<thead><tr><th></th>${T.cols.map((c,i)=>`<th><button data-tr="${esc(T.ids[i])}">${esc(c)}</button></th>`).join('')}</tr></thead><tbody>${T.rows.map(r=>`<tr>${r.map(c=>`<td>${esc(c)}</td>`).join('')}</tr>`).join('')}</tbody>`;
+    $('tvt').addEventListener('click',e=>{const b=e.target.closest('[data-tr]');if(b){stopPlay();S.year=null;S.path=null;$('yon').checked=false;$('yrv').textContent='All';S.hops=1;pick(b.dataset.tr,true)}})}
+}
+function stopPlay(){if(!PLAY)return;clearInterval(PLAY);PLAY=null;$('play').innerHTML='&#9654; Play';$('play').setAttribute('aria-label','Play the network growing year by year')}
+
+/* ---------- link strength & dating ---------- */
+function linkStats(){
+  const FLS=new Map(),PY=new Map(),PYS=new Map(),pmin=(k,y)=>{if(!y)return;if(!PY.has(k)||y<PY.get(k))PY.set(k,y);if(!PYS.has(k))PYS.set(k,new Set());PYS.get(k).add(y)};
+  (D.flows||[]).forEach(f=>{if(!N[f.from]||!N[f.to])return;const k=[f.from,f.to].sort().join('|');FLS.set(k,(FLS.get(k)||0)+f.amt);pmin(k,flowYr(f))});
+  (D.events||[]).forEach(ev=>{const ids=ev.ids.filter(i=>N[i]),y=+ev.year||null;ids.forEach(a=>ids.forEach(b=>{if(a<b)pmin(a+'|'+b,y)}))});
+  const YR=/\b(198\d|199\d|20[0-2]\d)\b/g,yrs=t=>[...new Set((String(t||'').match(YR)||[]).map(Number))];
+  // a source counts only when its title carries a single year (its document date); titles spanning several years are skipped
+  const SY={};Object.entries(D.sources).forEach(([k,s])=>{const y=yrs(s.t);SY[k]=y.length===1?y[0]:null});
+  EDGES.forEach(e=>{const ss=[...new Set(e.items.flatMap(i=>i.src))];
+    e.usd=FLS.get(e.id)||0;e.nsrc=ss.length;e.grade=Math.max(0,...ss.map(s=>RANK[D.sources[s]&&D.sources[s].k]||0));
+    e.strong=e.grade===3&&(e.usd>0||e.nsrc>=2);
+    e.w=1+(e.usd>=1e5?Math.min(4,Math.log10(e.usd/1e5)):0)+Math.min(1.5,Math.max(0,e.nsrc-1)*.35);
+    const ex=[PY.get(e.id),...e.items.map(i=>i.y),...e.items.flatMap(i=>yrs(i.l))].filter(Boolean),sy=ss.map(s=>SY[s]).filter(Boolean);
+    e.y0=ex.length?Math.min(...ex):sy.length?Math.min(...sy):(N[e.a]._yr&&N[e.b]._yr?Math.max(N[e.a]._yr,N[e.b]._yr):null);
+    const all=[...(PYS.get(e.id)||[]),...e.items.map(i=>i.y),...e.items.flatMap(i=>yrs(i.l)),...sy].filter(Boolean);e.yrs=all.length?[...new Set(all)]:(e.y0?[e.y0]:[])});
+  const NY={};const nmin=(i,y)=>{if(y&&(!NY[i]||y<NY[i]))NY[i]=y};
+  EDGES.forEach(e=>{nmin(e.a,e.y0);nmin(e.b,e.y0)});(D.flows||[]).forEach(f=>{nmin(f.from,flowYr(f));nmin(f.to,flowYr(f))});(D.events||[]).forEach(ev=>ev.ids.forEach(i=>nmin(i,+ev.year||null)));
+  D.nodes.forEach(n=>{n._y0=n._yr||NY[n.id]||null});
+}
+function escore(e){return e.grade+(e.usd?Math.log10(e.usd/1e4):0)+.5*e.nsrc}
+function strengthTxt(e){return `Strength: ${e.usd?fmt$(e.usd)+' itemised · ':''}${e.nsrc} source${e.nsrc===1?'':'s'} · best evidence: ${['none','secondary only','major news','court / regulator record'][e.grade]}${e.strong?' · STRONG LINK':''}${e.y0?' · first on record '+e.y0:''}`}
+function swTag(e){return `<span class="sw${e.strong?' st':''}" title="${esc(strengthTxt(e))}">${e.usd?fmt$(e.usd)+' · ':''}${e.nsrc} src${e.strong?' · strong':''}</span>`}
+
+/* ---------- path finder ---------- */
+function resolveName(v){v=String(v||'').trim().toLowerCase();if(!v)return null;if(LBL[v])return LBL[v];const toks=v.split(/\s+/).filter(Boolean);let best=null,bs=0;D.nodes.forEach(n=>{const s=score(n,toks);if(s>bs){bs=s;best=n.id}});return best}
+function minRank(){return $('conf').value==='all'?1:RANK[$('conf').value]}
+function pathOk(e){return vItems(e).length&&e.grade>=minRank()&&(!S.strong||e.strong)}
+function ecost(e){return (e.grade===3?1:e.grade===2?1.7:2.6)*(e.usd?.75:1)*(e.nsrc>=2?.9:1)}
+function route(s,t,ban,banE){const dist={[s]:0},prev={},done=new Set(),pq=[[0,s]];
+  while(pq.length){let bi=0;for(let i=1;i<pq.length;i++)if(pq[i][0]<pq[bi][0])bi=i;const [d,u]=pq.splice(bi,1)[0];if(done.has(u))continue;done.add(u);if(u===t)break;
+    for(const e of ADJ[u]){const v=e.a===u?e.b:e.a;if(done.has(v)||(ban.has(v)&&v!==t)||banE.has(e.id)||!pathOk(e))continue;
+      const nd=d+ecost(e)+(v===t?0:.07*Math.sqrt(DEG[v]));if(nd<(dist[v]??Infinity)){dist[v]=nd;prev[v]=[u,e];pq.push([nd,v])}}}
+  if(!prev[t])return null;const nodes=[t],edges=[];let c=t;while(c!==s){const [p,e]=prev[c];edges.unshift(e);nodes.unshift(p);c=p}return {nodes,edges}}
+function findPath(a,b,keep){
+  stopPlay();if(S.story)dropStory();
+  if(a===b){$('panel').innerHTML=`<button class="pclose" data-close aria-label="Close" title="Close (Esc)">×</button><h2>Same entity twice</h2><p class="muted">Pick two different entities.</p>`;return}
+  const ban=new Set(),banE=new Set();if($('pje').checked&&a!=='JE'&&b!=='JE')ban.add('JE');
+  const routes=[];for(let k=0;k<3;k++){const r=route(a,b,ban,banE);if(!r)break;if(routes.length&&r.edges.length>routes[0].edges.length+2)break;routes.push(r);r.nodes.slice(1,-1).forEach(i=>ban.add(i));r.edges.forEach(e=>banE.add(e.id))}
+  const uniq=[];const seen=new Set();routes.forEach(r=>{const k=r.edges.map(e=>e.id).join(',');if(!seen.has(k)){seen.add(k);uniq.push(r)}});
+  if(!uniq.length){S.path=null;render(true);
+    $('panel').innerHTML=`<button class="pclose" data-close aria-label="Close" title="Close (Esc)">×</button><h2>No route found</h2><p>${esc(N[a].label)} and ${esc(N[b].label)} are not connected through the links currently allowed.</p><p class="muted">Try unticking “Route around Epstein himself”, turning off “Strong links only”, setting Sources to “All sources”, or switching all link types back on.</p>`;return}
+  const er=new Map(),nodes=[];uniq.forEach((r,ri)=>{r.edges.forEach(e=>{if(!er.has(e.id))er.set(e.id,ri)});r.nodes.forEach(i=>{if(!nodes.includes(i))nodes.push(i)})});
+  const maxL=Math.max(...uniq.map(r=>r.edges.length)),W=Math.max(1,maxL)*380,pos={};
+  pos[a]={x:-W/2,y:0};pos[b]={x:W/2,y:.6};
+  uniq.forEach((r,ri)=>{const k=r.edges.length,yy=[0,-200,200][ri];r.nodes.slice(1,-1).forEach((i,j)=>{pos[i]={x:-W/2+W*(j+1)/k,y:yy+.6*(j+1)*(j%2?-1:1)}})});
+  S.path={a,b,routes:uniq,nodes,er,pos};S.sel=null;S.hops=0;S.evt=null;S.money=false;$('money').checked=false;markEv();
+  $('pa').value=N[a].label;$('pb').value=N[b].label;
+  if(net)net.unselectAll();render();pathPanel();
+  $('net').scrollIntoView({block:'nearest',behavior:'smooth'});
+}
+function pathPanel(){const P=S.path;if(!P)return;
+  const lines=P.routes.map((r,ri)=>{const g=Math.min(...r.edges.map(e=>e.grade)),usd=r.edges.reduce((s,e)=>s+e.usd,0);
+    return `<h3 style="margin-top:${ri?18:12}px">${ri?'Alternative route '+ri:'Best-documented route'} · ${r.edges.length} link${r.edges.length===1?'':'s'}</h3>
+    <p class="muted" style="margin:2px 0 4px">${g===3?'Every step backed by a court or regulator record':g===2?'Weakest step rests on major news':'Weakest step rests on a secondary source, verify'}${usd?' · '+fmt$(usd)+' itemised along the way':''}</p>
+    <ol class="hops">${r.edges.map((e,j)=>{const u=r.nodes[j],v=r.nodes[j+1];return `<li><button data-go="${esc(u)}">${esc(N[u].label)}</button> → <button data-go="${esc(v)}">${esc(N[v].label)}</button>${swTag(e)}<br><span class="muted">${e.items.map(i=>`${esc(i.l)}<span class="lt" style="color:${LT[i.t][1]}">${esc(LT[i.t][0])}</span>${i.src.map(srcTag).join('')}`).join('; ')}</span></li>`}).join('')}</ol>`}).join('');
+  $('panel').innerHTML=`<button class="pclose" data-close aria-label="Clear path" title="Clear path (Esc)">×</button><h2>How ${esc(N[P.a].label)} connects to ${esc(N[P.b].label)}</h2>
+   <p class="muted">Routes are ranked by evidence: court-backed links and links with itemised dollars count as shorter, news and secondary links as longer, and passing through a very busy hub costs a little extra. ${$('pje').checked&&P.a!=='JE'&&P.b!=='JE'?'Epstein himself is left out as a go-between. ':''}Alternatives avoid the entities used by the routes above them. A route shows that records link each pair; it does not by itself show the two ends dealt with each other.</p>
+   <div class="acts"><button class="chip" data-swap>Swap direction</button><button class="chip" data-pclear>Clear path</button></div>${lines}`;
+  $('panel').scrollTop=0;
+  $('panel').querySelectorAll('[data-go]').forEach(x=>x.addEventListener('click',()=>pick(x.dataset.go,false)));
+  $('panel').querySelector('[data-swap]').addEventListener('click',()=>findPath(P.b,P.a));
+  $('panel').querySelector('[data-pclear]').addEventListener('click',clearPath);
+}
+
+/* ---------- dossier ---------- */
+function pick(id,focus){
+  const x=N[id];if(!x)return;if(S.story&&(S.hops||!S.story.ids.includes(id)))dropStory();if(S.path&&!S.path.nodes.includes(id))S.path=null;S.sel=id;S.evt=null;markEv&&markEv();
+  if(!S.on.has(x.cat)){S.on.add(x.cat);document.querySelector(`[data-c="${x.cat}"]`)?.setAttribute('aria-pressed','true')}
+  render(true);
+  if(net&&nodesDS.get(id)){net.selectNodes([id]);if(focus&&!S.hops)net.focus(id,{scale:1.15,animation:{duration:500}});if(focus)$('net').scrollIntoView({block:'nearest',behavior:'smooth'})}
+  if(S.hops)fitTo([...visibleIds()]);
+  const groups={};ADJ[id].forEach(e=>{const o=e.a===id?e.b:e.a;(groups[N[o].cat]=groups[N[o].cat]||[]).push([o,e])});
+  const conn=Object.keys(CAT).filter(c=>groups[c]).map(c=>`<h3>${esc(CAT[c][0])} (${groups[c].length})</h3><ul class="conn">${groups[c].sort((p,q)=>N[p[0]].label.localeCompare(N[q[0]].label)).map(([o,e])=>`<li><i style="background:${CAT[N[o].cat][1]}"></i><div><button data-go="${esc(o)}">${esc(N[o].label)}</button>${swTag(e)} <span>— ${e.items.map(i=>`${esc(i.l)}<span class="lt" style="color:${LT[i.t][1]}">${esc(LT[i.t][0])}</span>${i.src.map(srcTag).join('')}`).join('; ')}</span></div></li>`).join('')}</ul>`).join('');
+  const top=[...ADJ[id]].filter(e=>e.strong).sort((p,q)=>escore(q)-escore(p)).slice(0,6);
+  const strongest=top.length?`<h3 style="margin-top:20px">Strongest links</h3><p class="muted" style="margin:2px 0 6px">Court-backed, ranked by dollars itemised and number of sources.</p><ul class="conn">${top.map(e=>{const o=e.a===id?e.b:e.a;return `<li><i style="background:${CAT[N[o].cat][1]}"></i><div><button data-go="${esc(o)}">${esc(N[o].label)}</button>${swTag(e)} <span>— ${esc(shortLab(e.labels))}</span></div></li>`}).join('')}</ul>`:'';
+  const r=x.role||'';const parts=splitRole(r);
+  const fl=(D.flows||[]).filter(f=>f.from===id||f.to===id).sort(byDate);
+  const mon=fl.length?`<h3 style="margin-top:20px">Money (itemised, in date order)</h3><p class="muted" style="margin:2px 0 6px">In ${fmt$(MIN[id]||0)} · Out ${fmt$(MOUT[id]||0)}</p><ul class="conn">${fl.map(f=>{const o=f.from===id?f.to:f.from;return `<li><i style="background:${CAT[N[o].cat][1]}"></i><div><b>${fmt$(f.amt)}</b> ${f.from===id?'to':'from'} <button data-go="${esc(o)}">${esc(N[o].label)}</button> <span>— ${esc(flowWhen(f))}${f.t?'; '+esc(f.t):''}</span></div></li>`}).join('')}</ul>`:'';
+  $('panel').innerHTML=`<button class="pclose" data-close aria-label="Close and clear selection" title="Close (Esc)">×</button><h2>${esc(x.label)}</h2><span class="tag t-${esc(x.conf)}">${{court:'Court / record',news:'Major news',secondary:'Secondary only, verify'}[x.conf]}</span>
+   <dl><dt>Kind</dt><dd>${esc(CAT[x.cat][0])}</dd>${x.jur?`<dt>Jurisdiction</dt><dd>${esc(x.jur)}</dd>`:''}${x.formed?`<dt>Formed</dt><dd>${esc(x.formed)}</dd>`:''}${x.status?`<dt>Status</dt><dd>${esc(x.status)}</dd>`:''}<dt>Links</dt><dd>${DEG[id]}</dd></dl>
+   <div class="acts"><button class="chip" data-hop="1">Show its 1-hop network</button><button class="chip" data-hop="2">2 hops</button><button class="chip" data-hop="0">Whole map</button><button class="chip" data-pfrom>Find a path from here</button>${S.path?'<button class="chip" data-bp>Back to the route</button>':''}${(MIN[id]||MOUT[id])?`<button class="chip" data-mv>${S.money?'Exit money view':'Show its money'}</button>`:''}</div>
+   <h3>What the records show</h3>${parts.length>1?`<ul class="role">${parts.map(p=>`<li>${esc(p)}</li>`).join('')}</ul>`:`<p style="margin:4px 0">${esc(r)}</p>`}
+   ${strongest}
+   ${mon}
+   <h3 style="margin-top:20px">Connections</h3>${conn||'<p class="muted">None yet</p>'}
+   <h3>Sources</h3><ol class="srcl">${x.src.map(s=>D.sources[s]?`<li><a href="${esc(D.sources[s].u)}" target="_blank" rel="noopener">${esc(D.sources[s].t)}</a></li>`:'').join('')}</ol>`;
+  $('panel').scrollTop=0;
+  $('panel').querySelectorAll('[data-go]').forEach(a=>a.addEventListener('click',()=>pick(a.dataset.go,true)));
+  $('panel').querySelectorAll('[data-hop]').forEach(a=>a.addEventListener('click',()=>{if(S.story)dropStory();S.hops=+a.dataset.hop;S.path=null;pick(id,true)}));
+  $('panel').querySelectorAll('[data-pfrom]').forEach(a=>a.addEventListener('click',()=>{$('pa').value=x.label;$('pb').value='';$('pathrow').scrollIntoView({block:'nearest',behavior:'smooth'});$('pb').focus()}));
+  $('panel').querySelectorAll('[data-bp]').forEach(a=>a.addEventListener('click',()=>{S.sel=null;net&&net.unselectAll();render(true);pathPanel()}));
+  $('panel').querySelectorAll('[data-mv]').forEach(a=>a.addEventListener('click',()=>{if(S.story)dropStory();S.path=null;S.money=!S.money;$('money').checked=S.money;S.relayout=true;S.hops=S.money?1:0;pick(id,true)}));
+  try{history.replaceState(null,'','#'+encodeURIComponent(id))}catch(e){}
+}
+}
+</script>
+</body></html>

@@ -14685,6 +14685,271 @@
    "t": "Letter in Maxwell's name to JPMorgan, Apr 8, 2008 (EFTA01579936): $409,057 to Citibank London for an account named Albany Treasury; signed by Epstein's in-house accountant",
    "u": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01579936.pdf",
    "k": "court"
+  },
+  "S2941": {
+   "t": "Financial Trust's JPMorgan statement, January 2012 (EFTA01510426): credits from Valartis Bank AG, Zurich, of $3,845,975.00 on Jan 20 and $9,280.32 on Jan 24. Not linked because the page prints a full account number",
+   "u": "https://www.justice.gov/epstein",
+   "k": "court"
+  },
+  "S2942": {
+   "t": "US Treasury foreign-account reports for 2010, 2011 and 2012 (EFTA01654363, EFTA01654356, EFTA01654380): highest value of Financial Trust's Valartis account in each year: $5,165,119, $5,353,277 and $3,867,645. Not linked because the pages print account and tax numbers",
+   "u": "https://www.justice.gov/epstein",
+   "k": "court"
+  },
+  "S2943": {
+   "t": "Epstein to his in-house accountant, Jan 3, 2012 (EFTA00927609): 'lets cash out in the valartis acct.', with orders to sell carefully but be 'out by the end of the week'",
+   "u": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00927609.pdf",
+   "k": "court"
+  },
+  "S2944": {
+   "t": "Valartis Bank's progress report, Jan 5, 2012, subject 'Close Financial Trust Company account' (EFTA01845589): the share sales so far; below it, the order to close the account and wire all the money",
+   "u": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01845589.pdf",
+   "k": "court"
+  },
+  "S2945": {
+   "t": "Deutsche Bank's list of every payment in Epstein's personal euro account, Apr 2014 to Jul 2019, with dollar values (EFTA01252939): 11 payments to the Paris bank account of Cabinet Alberto Pinto. Not linked because the pages print full bank account numbers",
+   "u": "https://www.justice.gov/epstein",
+   "k": "court"
+  },
+  "S2946": {
+   "t": "Deutsche Bank to Epstein's accountant, Nov 25, 2015 (EFTA01207757): the bank's record of 432,000 euros paid from Epstein's account to Cabinet Alberto Pinto SARL",
+   "u": "https://www.justice.gov/epstein/files/DataSet%209/EFTA01207757.pdf",
+   "k": "court"
+  },
+  "S2947": {
+   "t": "Cabinet Alberto Pinto to Epstein, Jan 11, 2016 (EFTA02476653): receipt of 288,000 euros for Avenue Foch",
+   "u": "https://www.justice.gov/epstein/files/DataSet%2011/EFTA02476653.pdf",
+   "k": "court"
+  },
+  "S2948": {
+   "t": "Cabinet Alberto Pinto to Epstein, Mar 24, 2016 (EFTA01796761): receipt of 360,000 euros for Avenue Foch",
+   "u": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01796761.pdf",
+   "k": "court"
+  },
+  "S2949": {
+   "t": "Cabinet Alberto Pinto to Epstein, Jan 6, 2017 (EFTA02350463): receipt of 100,000 euros in fees for the New York project",
+   "u": "https://www.justice.gov/epstein/files/DataSet%2011/EFTA02350463.pdf",
+   "k": "court"
+  },
+  "S2950": {
+   "t": "Cabinet Alberto Pinto to Epstein, Mar 3, 2017 (EFTA00694565): asks for the first deposit on the New York project, 300,000 euros",
+   "u": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00694565.pdf",
+   "k": "court"
+  },
+  "S2951": {
+   "t": "Cabinet Alberto Pinto to Epstein, Apr 19, 2017 (EFTA01049172): reminder for 29,299.25 euros of travel costs on the New York project",
+   "u": "https://www.justice.gov/epstein/files/DataSet%209/EFTA01049172.pdf",
+   "k": "court"
+  },
+  "S2952": {
+   "t": "Cabinet Alberto Pinto to Epstein's accountant, Jun 6, 2017 (EFTA00711047): receipt of 327,916.87 euros",
+   "u": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00711047.pdf",
+   "k": "court"
+  },
+  "S2953": {
+   "t": "Cabinet Alberto Pinto to Epstein's accountant, Aug 2, 2017 (EFTA02406671): receipt of 400,000 euros, 300,000 for furniture and 100,000 in fees",
+   "u": "https://www.justice.gov/epstein/files/DataSet%2011/EFTA02406671.pdf",
+   "k": "court"
+  },
+  "S2954": {
+   "t": "Deutsche Bank transfer notice, Jun 14, 2018 (EFTA01367739): 200,000 euros from Epstein to Cabinet Alberto Pinto SARL",
+   "u": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01367739.pdf",
+   "k": "court"
+  },
+  "S2955": {
+   "t": "Deutsche Bank transfer notice, Sep 27, 2018 (EFTA01412033): 100,000 euros from Epstein to Cabinet Alberto Pinto SARL",
+   "u": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01412033.pdf",
+   "k": "court"
+  },
+  "S2956": {
+   "t": "Cabinet Alberto Pinto to Epstein's accountant, Dec 14, 2018, subject 'Epstein St Thomas - Advance and fees' (EFTA01013628): receipt of 46,564 euros",
+   "u": "https://www.justice.gov/epstein/files/DataSet%209/EFTA01013628.pdf",
+   "k": "court"
+  },
+  "S2957": {
+   "t": "Cabinet Alberto Pinto to Epstein, Dec 21, 2016 (EFTA01058996): budgets of 1,726,206 euros for Little St. James and 1,343,940 for Great St. James; asks for 1,700,000",
+   "u": "https://www.justice.gov/epstein/files/DataSet%209/EFTA01058996.pdf",
+   "k": "court"
+  },
+  "S2958": {
+   "t": "Cabinet Alberto Pinto to Epstein, Oct 31, 2017, subject 'St James - Credit Note' (EFTA00631676): cancels the 200,000-euro fee invoice for the islands",
+   "u": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00631676.pdf",
+   "k": "court"
+  },
+  "S2959": {
+   "t": "Epstein's JPMorgan checking statement, April 2009 (EFTA01483019): $163,388.10 credited on Apr 3, for 124,924 euros, naming Cabinet Alberto Pinto SARL",
+   "u": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01483019.pdf",
+   "k": "court"
+  },
+  "S2960": {
+   "t": "Epstein's JPMorgan checking statement, October 2003 (EFTA01482425): $769,210.00 on Oct 9 for 650,000 euros through the bank's currency desk, no recipient shown. Not linked because the page prints full account numbers",
+   "u": "https://www.justice.gov/epstein",
+   "k": "court"
+  },
+  "S2961": {
+   "t": "Epstein's JPMorgan checking statement, October 2005 (EFTA01482647): $1,088,751.34 to Timco Aviation Services on Oct 7, reference 'Timco-Lake City / Engine Center'",
+   "u": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01482647.pdf",
+   "k": "court"
+  },
+  "S2962": {
+   "t": "Epstein's JPMorgan checking statement, November 2006 (EFTA01482776): $500.00 to Timco Aviation Services on Nov 2",
+   "u": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01482776.pdf",
+   "k": "court"
+  },
+  "S2963": {
+   "t": "Wire order to JPMorgan dated Apr 22, 2008, faxed Apr 21 (EFTA01579546): $207,856.95 to Timco Aviation Services, 'Timco-Lake City, JEGE Inc., Inv No. 16085'",
+   "u": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01579546.pdf",
+   "k": "court"
+  },
+  "S2964": {
+   "t": "Epstein's JPMorgan checking statement, February 2009 (EFTA01483007): $27,223.76 to Timco Aviation Services on Feb 25, JEGE Inc. invoice 17304",
+   "u": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01483007.pdf",
+   "k": "court"
+  },
+  "S2965": {
+   "t": "Wire order to JPMorgan, Feb 27, 2009 (EFTA01579200): $12,136.88 to Timco Aviation Services, JEGE Inc. invoice 17304",
+   "u": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01579200.pdf",
+   "k": "court"
+  },
+  "S2966": {
+   "t": "Wire order to JPMorgan, Jan 27, 2012 (EFTA01580821): $188,573.00 to Timco Aviation Services, JEGE Inc. service order 569001",
+   "u": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01580821.pdf",
+   "k": "court"
+  },
+  "S2967": {
+   "t": "Epstein's JPMorgan checking statements, July and November 2007 (EFTA01482854, EFTA01482884): $267,179.59 on Jul 18 and $132,365.01 on Nov 14 to Worth Builders of Palm Beach. Not linked because the pages print a full account number",
+   "u": "https://www.justice.gov/epstein",
+   "k": "court"
+  },
+  "S2968": {
+   "t": "Epstein's JPMorgan checking statement (EFTA01482693): $100,000.00 to Worth Builders of Palm Beach on Mar 8, 2006",
+   "u": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01482693.pdf",
+   "k": "court"
+  },
+  "S2969": {
+   "t": "Epstein's JPMorgan checking statement (EFTA01482743): $113,431.06 to Worth Builders of Palm Beach on Jul 20, 2006",
+   "u": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01482743.pdf",
+   "k": "court"
+  },
+  "S2970": {
+   "t": "Epstein's JPMorgan checking statement (EFTA01482813): $54,180.69 to Worth Builders of Palm Beach on Mar 26, 2007",
+   "u": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01482813.pdf",
+   "k": "court"
+  },
+  "S2971": {
+   "t": "Epstein's JPMorgan checking statement (EFTA01482820): $329,585.06 to Worth Builders of Palm Beach on Apr 18, 2007",
+   "u": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01482820.pdf",
+   "k": "court"
+  },
+  "S2972": {
+   "t": "Epstein's JPMorgan checking statement (EFTA01482829): $30,306.97 to Worth Builders of Palm Beach on May 9, 2007",
+   "u": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01482829.pdf",
+   "k": "court"
+  },
+  "S2973": {
+   "t": "Epstein's JPMorgan checking statement (EFTA01482833): $286,607.07 to Worth Builders of Palm Beach on May 22, 2007",
+   "u": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01482833.pdf",
+   "k": "court"
+  },
+  "S2974": {
+   "t": "Epstein's JPMorgan checking statement (EFTA01482846): $382,889.35 to Worth Builders of Palm Beach on Jun 28, 2007",
+   "u": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01482846.pdf",
+   "k": "court"
+  },
+  "S2975": {
+   "t": "Epstein's JPMorgan checking statement (EFTA01482861): $366,819.02 to Worth Builders of Palm Beach on Aug 16, 2007",
+   "u": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01482861.pdf",
+   "k": "court"
+  },
+  "S2976": {
+   "t": "Epstein's JPMorgan checking statement (EFTA01482869): $227,158.57 to Worth Builders of Palm Beach on Sep 20, 2007",
+   "u": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01482869.pdf",
+   "k": "court"
+  },
+  "S2977": {
+   "t": "Epstein's JPMorgan checking statement (EFTA01482876): $196,022.92 to Worth Builders of Palm Beach on Oct 17, 2007",
+   "u": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01482876.pdf",
+   "k": "court"
+  },
+  "S2978": {
+   "t": "Wire order to JPMorgan (EFTA01579980): $34,338.27 to Worth Builders of Palm Beach, paid Jan 3, 2008",
+   "u": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01579980.pdf",
+   "k": "court"
+  },
+  "S2979": {
+   "t": "Wire order to JPMorgan (EFTA01579927): $46,311.13 to Worth Builders of Palm Beach, paid Jan 23, 2008",
+   "u": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01579927.pdf",
+   "k": "court"
+  },
+  "S2980": {
+   "t": "Wire order to JPMorgan (EFTA01579732): $298,647.50 to Worth Builders of Palm Beach, paid Feb 19, 2008",
+   "u": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01579732.pdf",
+   "k": "court"
+  },
+  "S2981": {
+   "t": "Epstein's JPMorgan checking statement (EFTA01482918): $134,724.60 to Worth Builders of Palm Beach on Mar 12, 2008",
+   "u": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01482918.pdf",
+   "k": "court"
+  },
+  "S2982": {
+   "t": "Wire order to JPMorgan (EFTA01579601): $72,726.64 to Worth Builders of Palm Beach, paid Apr 4, 2008",
+   "u": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01579601.pdf",
+   "k": "court"
+  },
+  "S2983": {
+   "t": "Wire order to JPMorgan (EFTA01579500): $111,672.08 to Worth Builders of Palm Beach, paid May 30, 2008",
+   "u": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01579500.pdf",
+   "k": "court"
+  },
+  "S2984": {
+   "t": "Wire order to JPMorgan (EFTA01579456): $3,514.86 to Worth Builders of Palm Beach, paid Jul 2, 2008",
+   "u": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01579456.pdf",
+   "k": "court"
+  },
+  "S2985": {
+   "t": "Wire order to JPMorgan (EFTA01579426): $775.59 to Worth Builders of Palm Beach, paid Jul 24, 2008",
+   "u": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01579426.pdf",
+   "k": "court"
+  },
+  "S2986": {
+   "t": "Wire order to JPMorgan (EFTA01579405): $330.86 to Worth Builders of Palm Beach, paid Aug 13, 2008",
+   "u": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01579405.pdf",
+   "k": "court"
+  },
+  "S2987": {
+   "t": "Wire order to JPMorgan (EFTA01579354): $5,015.47 to Worth Builders of Palm Beach, paid Oct 7, 2008",
+   "u": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01579354.pdf",
+   "k": "court"
+  },
+  "S2988": {
+   "t": "Wire order to JPMorgan (EFTA01579324): $27,828.05 to Worth Builders of Palm Beach, paid Oct 23, 2008",
+   "u": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01579324.pdf",
+   "k": "court"
+  },
+  "S2989": {
+   "t": "Wire order to JPMorgan (EFTA01579187): $25,000.00 to Worth Builders of Palm Beach, paid Mar 18, 2009",
+   "u": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01579187.pdf",
+   "k": "court"
+  },
+  "S2990": {
+   "t": "Wire order to JPMorgan (EFTA01579099): $6,054.71 to Worth Builders of Palm Beach, paid Jun 17, 2009",
+   "u": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01579099.pdf",
+   "k": "court"
+  },
+  "S2991": {
+   "t": "Wire order to JPMorgan (EFTA01578928): $12,264.58 to Worth Builders of Palm Beach, paid Oct 2, 2009",
+   "u": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01578928.pdf",
+   "k": "court"
+  },
+  "S2992": {
+   "t": "Epstein's accountant to Epstein, Oct 2, 2009 (EFTA02393635): the builder won't discount its bill and says it accepted $25,000 in March against a balance of $31,915.31",
+   "u": "https://www.justice.gov/epstein/files/DataSet%2011/EFTA02393635.pdf",
+   "k": "court"
+  },
+  "S2993": {
+   "t": "Worth Builders invoice, July 2009 (EFTA00770912): carpentry at Epstein's Palm Beach house. Not linked because it prints the home address",
+   "u": "https://www.justice.gov/epstein",
+   "k": "court"
   }
  },
  "nodes": [
@@ -18442,13 +18707,17 @@
    "jur": "Switzerland",
    "formed": "",
    "status": "",
-   "role": "Swiss bank; Financial Trust bank-account documents and W-9 certification, 2010; Epstein's in-house accountant dealt with the bank. A transfer-instruction sheet names Financial Trust Company as beneficiary of cash and safekeeping accounts at Valartis Bank AG in Zurich, with JPMorgan Chase New York as its dollar correspondent. Epstein's Feb 28, 2011 valuation carried a Valartis Bank account at $5.35M.",
+   "role": "Swiss bank; Financial Trust bank-account documents and W-9 certification, 2010; Epstein's in-house accountant dealt with the bank. A transfer-instruction sheet names Financial Trust Company as beneficiary of cash and safekeeping accounts at Valartis Bank AG in Zurich, with JPMorgan Chase New York as its dollar correspondent. Epstein's Feb 28, 2011 valuation carried a Valartis Bank account at $5.35M. THE ACCOUNT IS EMPTIED (added Dec 28, 2026). On Jan 3, 2012 Epstein told his accountant to cash out the Valartis account by the end of the week. The same day the accountant told the bank to close it and wire all the money. Two wires then reached Financial Trust's JPMorgan account: $3,845,975.00 on Jan 20 and $9,280.32 on Jan 24, $3,855,255.32 in all. The account was reported to the US Treasury, whose records give its highest value each year: $5,165,119 in 2010, $5,353,277 in 2011 and $3,867,645 in 2012. So the two wires account for nearly all that was left in 2012. The drop of about $1.5M during 2011 isn't explained. Losses on its shares, several of them small mining companies, could be part of it (my reading).",
    "conf": "court",
    "src": [
     "S117",
     "S106",
     "S545",
-    "S1487"
+    "S1487",
+    "S2941",
+    "S2942",
+    "S2943",
+    "S2944"
    ]
   },
   {
@@ -24505,18 +24774,24 @@
   },
   {
    "id": "acrepair",
-   "label": "Aircraft repair shops (Stambaugh Aviation, Turbine Power)",
+   "label": "Aircraft repair shops (Timco Aviation, Stambaugh Aviation, Turbine Power)",
    "cat": "aviation",
    "jur": "",
    "formed": "",
    "status": "",
    "conf": "court",
-   "role": "Two repair companies paid from Epstein's personal Deutsche Bank checking. Stambaugh Aviation got $862,296.01 in three wires: $325,000 on Oct 31, 2013, $207,296.01 on Mar 6 and $330,000 on Aug 18, 2014. His August 2014 asset report calls the last one 'Stambaugh (727 repairs)', his Boeing 727. Turbine Power, Inc. got $138,900 on Mar 20, 2014; the statement gives no purpose.",
+   "role": "Three repair companies paid from Epstein's personal checking. Two were paid from Deutsche Bank. Stambaugh Aviation got $862,296.01 in three wires: $325,000 on Oct 31, 2013, $207,296.01 on Mar 6 and $330,000 on Aug 18, 2014. His August 2014 asset report calls the last one 'Stambaugh (727 repairs)', his Boeing 727. Turbine Power, Inc. got $138,900 on Mar 20, 2014; the statement gives no purpose. TIMCO (added Dec 28, 2026). Timco Aviation Services got $1,525,041.93 in six wires from his JPMorgan checking: $1,088,751.34 on Oct 7, 2005 for its engine center, $500 on Nov 2, 2006, $207,856.95 on Apr 21, 2008, $27,223.76 on Feb 25 and $12,136.88 on Feb 27, 2009, and $188,573.00 on Jan 27, 2012. The last four name JEGE, Inc., the Epstein company that owned the Boeing 727.",
    "src": [
     "S2548",
     "S2553",
     "S2557",
-    "S2545"
+    "S2545",
+    "S2961",
+    "S2962",
+    "S2963",
+    "S2964",
+    "S2965",
+    "S2966"
    ]
   },
   {
@@ -24780,6 +25055,85 @@
     "S2935"
    ],
    "role": "Hong Kong company of the late Sir David Tang (my reading, from its name and from the share buyout it paid for). On Dec 9, 2010 it paid Ghislaine Maxwell $144,975, marked 'Buyout I Correct Shares'. ICorrect was a website where public figures could answer claims about themselves. In an email of May 25, 2010 Sir David Tang set out who owned it: Maxwell had put in $145,000 for 21.17%. So she got her money back, almost to the dollar."
+  },
+  {
+   "id": "pinto",
+   "label": "Cabinet Alberto Pinto (Paris design firm)",
+   "cat": "external",
+   "jur": "France",
+   "formed": "",
+   "status": "",
+   "conf": "court",
+   "src": [
+    "S2945",
+    "S2946",
+    "S2947",
+    "S2948",
+    "S2949",
+    "S2950",
+    "S2951",
+    "S2952",
+    "S2953",
+    "S2954",
+    "S2955",
+    "S2956",
+    "S2957",
+    "S2958",
+    "S2959"
+   ],
+   "role": "Paris interior design firm hired to furnish Epstein's homes. Epstein's personal euro account at Deutsche Bank paid it 11 times between Nov 25, 2015 and Dec 13, 2018: 2,583,780.12 euros, which the bank valued at $2,872,636.81. The Paris apartment took 1,080,000 euros, the New York townhouse 1,357,216.12, and a Virgin Islands project 146,564. The firm also quoted 3,070,146 euros in December 2016 to furnish Little and Great St. James and asked for 1,700,000 up front. No such payment is in the account, and in October 2017 the firm cancelled its 200,000-euro fee invoice for the islands. An older link: on Apr 3, 2009 Epstein's JPMorgan account was credited $163,388.10 (124,924 euros) with the firm's name on the entry. It was probably money returned (my reading), and the original payment wasn't found."
+  },
+  {
+   "id": "euro2003",
+   "label": "EUR 650,000 payment, recipient not shown (Oct 2003)",
+   "cat": "external",
+   "jur": "",
+   "formed": "",
+   "status": "",
+   "conf": "court",
+   "src": [
+    "S2960"
+   ],
+   "role": "On Oct 9, 2003 Epstein's personal JPMorgan checking paid $769,210.00 for 650,000 euros through the bank's currency desk. The statement doesn't say who received the euros. A search of the library for both amounts found no other page that names them."
+  },
+  {
+   "id": "worth",
+   "label": "Worth Builders of Palm Beach, Inc.",
+   "cat": "external",
+   "jur": "Florida",
+   "formed": "",
+   "status": "",
+   "conf": "court",
+   "src": [
+    "S2968",
+    "S2969",
+    "S2970",
+    "S2971",
+    "S2972",
+    "S2973",
+    "S2974",
+    "S2967",
+    "S2975",
+    "S2976",
+    "S2977",
+    "S2978",
+    "S2979",
+    "S2980",
+    "S2981",
+    "S2982",
+    "S2983",
+    "S2984",
+    "S2985",
+    "S2986",
+    "S2987",
+    "S2988",
+    "S2989",
+    "S2990",
+    "S2991",
+    "S2992",
+    "S2993"
+   ],
+   "role": "Building contractor. Its 2009 invoices are for work at Epstein's Palm Beach house. His personal JPMorgan checking sent it at least 26 wires between Mar 8, 2006 and Oct 2, 2009, $3,265,749.65 in all. Most of it, $2,787,135.75, went between March 2007 and March 2008. Most of the wires give an invoice number, but none says what the work was. By 2009 the bills were small and slow to be paid: his accountant wrote that the builder had accepted $25,000 against a balance of $31,915.31, and it refused more work until it was paid."
   }
  ],
  "edges": [
@@ -42082,6 +42436,145 @@
     "S2925"
    ],
    2014
+  ],
+  [
+   "valartis",
+   "ftc",
+   "account closed, $3,855,255.32 wired home (Jan 2012)",
+   "money",
+   [
+    "S2941",
+    "S2943",
+    "S2944"
+   ],
+   2012
+  ],
+  [
+   "JE",
+   "pinto",
+   "11 payments, EUR 2,583,780.12 / $2,872,636.81 (2015-18)",
+   "money",
+   [
+    "S2945",
+    "S2946"
+   ],
+   2015
+  ],
+  [
+   "pinto",
+   "paris",
+   "furniture and decoration (EUR 1,080,000, 2015-16)",
+   "other",
+   [
+    "S2946",
+    "S2947",
+    "S2948"
+   ],
+   2015
+  ],
+  [
+   "pinto",
+   "nyc",
+   "furniture and decoration (EUR 1,357,216.12, 2017-18)",
+   "other",
+   [
+    "S2949",
+    "S2952",
+    "S2953"
+   ],
+   2017
+  ],
+  [
+   "pinto",
+   "lsj",
+   "quoted EUR 1,726,206 to furnish it (Dec 2016); no payment found",
+   "other",
+   [
+    "S2957",
+    "S2958"
+   ],
+   2016
+  ],
+  [
+   "pinto",
+   "gsj",
+   "quoted EUR 1,343,940 to furnish it (Dec 2016); no payment found",
+   "other",
+   [
+    "S2957",
+    "S2958"
+   ],
+   2016
+  ],
+  [
+   "pinto",
+   "lsje",
+   "island project, EUR 146,564 (2018)",
+   "other",
+   [
+    "S2955",
+    "S2956"
+   ],
+   2018
+  ],
+  [
+   "JE",
+   "euro2003",
+   "$769,210 for EUR 650,000 (Oct 9, 2003)",
+   "money",
+   [
+    "S2960"
+   ],
+   2003
+  ],
+  [
+   "JE",
+   "acrepair",
+   "Timco Aviation: six wires, $1,525,041.93 (2005-12)",
+   "money",
+   [
+    "S2961",
+    "S2962",
+    "S2963",
+    "S2964",
+    "S2965",
+    "S2966"
+   ],
+   2005
+  ],
+  [
+   "acrepair",
+   "jege",
+   "Timco worked on its aircraft (2008-12)",
+   "other",
+   [
+    "S2963",
+    "S2966"
+   ],
+   2008
+  ],
+  [
+   "JE",
+   "worth",
+   "26 wires, $3,265,749.65 (Mar 2006-Oct 2009)",
+   "money",
+   [
+    "S2968",
+    "S2980",
+    "S2991"
+   ],
+   2006
+  ],
+  [
+   "worth",
+   "pb",
+   "building work at the house",
+   "other",
+   [
+    "S2993",
+    "S2992"
+   ],
+   2009
   ]
  ],
  "events": [
@@ -50854,6 +51347,65 @@
    ],
    "src": [
     "S2939"
+   ]
+  },
+  {
+   "date": "2003-10-09",
+   "year": 2003,
+   "t": "650,000 euros leave Epstein's checking, recipient not shown",
+   "d": "The statement shows $769,210.00 going out through JPMorgan's currency desk. It doesn't say who received the euros.",
+   "ids": [
+    "JE",
+    "euro2003"
+   ],
+   "src": [
+    "S2960"
+   ]
+  },
+  {
+   "date": "2005-10-07",
+   "year": 2005,
+   "t": "Epstein pays an aircraft engine shop $1.09 million",
+   "d": "Timco Aviation Services gets $1,088,751.34, marked for its engine center. Five more wires follow by January 2012, $1,525,041.93 in all.",
+   "ids": [
+    "JE",
+    "acrepair"
+   ],
+   "src": [
+    "S2961",
+    "S2966"
+   ]
+  },
+  {
+   "date": "2012-01-20",
+   "year": 2012,
+   "t": "Epstein empties his Swiss account",
+   "d": "On Jan 3 he told his accountant to cash out Financial Trust's account at Valartis Bank. On Jan 20 $3,845,975.00 reaches its JPMorgan account, and $9,280.32 follows on Jan 24. The account had been worth up to $5,353,277 in 2011.",
+   "ids": [
+    "ftc",
+    "valartis",
+    "JE"
+   ],
+   "src": [
+    "S2941",
+    "S2942",
+    "S2943",
+    "S2944"
+   ]
+  },
+  {
+   "date": "2015-11-25",
+   "year": 2015,
+   "t": "Epstein pays a Paris design firm to furnish his apartment",
+   "d": "Cabinet Alberto Pinto gets 432,000 euros, its first deposit and fees. By December 2018 it has 2,583,780.12 euros, about $2.87 million, for Paris, New York and the islands.",
+   "ids": [
+    "JE",
+    "pinto",
+    "paris"
+   ],
+   "src": [
+    "S2946",
+    "S2945"
    ]
   }
  ],
@@ -95870,6 +96422,490 @@
    "src": [
     "S2933",
     "S2935"
+   ]
+  },
+  {
+   "from": "valartis",
+   "to": "ftc",
+   "amt": 3845975,
+   "date": "2012-01-20",
+   "t": "Financial Trust's own Swiss account, cashed out on Epstein's order of Jan 3, 2012; checked on the page image",
+   "src": [
+    "S2941",
+    "S2943",
+    "S2944"
+   ]
+  },
+  {
+   "from": "valartis",
+   "to": "ftc",
+   "amt": 9280.32,
+   "date": "2012-01-24",
+   "t": "Last of the Swiss account; checked on the page image",
+   "src": [
+    "S2941",
+    "S2943"
+   ]
+  },
+  {
+   "from": "JE",
+   "to": "pinto",
+   "amt": 458697.51,
+   "date": "2015-11-25",
+   "t": "Paris apartment, Avenue Foch: first deposit and fees; EUR 432,000, dollar value from the bank's list; checked on the page image",
+   "src": [
+    "S2946",
+    "S2945"
+   ]
+  },
+  {
+   "from": "JE",
+   "to": "pinto",
+   "amt": 312537.64,
+   "date": "2016-01-11",
+   "t": "Paris apartment: second deposit and fees; EUR 288,000, dollar value from the bank's list; checked on the page image",
+   "src": [
+    "S2947",
+    "S2945"
+   ]
+  },
+  {
+   "from": "JE",
+   "to": "pinto",
+   "amt": 402390.2,
+   "date": "2016-03-24",
+   "t": "Paris apartment: third deposit and fees; EUR 360,000, dollar value from the bank's list; checked on the page image",
+   "src": [
+    "S2948",
+    "S2945"
+   ]
+  },
+  {
+   "from": "JE",
+   "to": "pinto",
+   "amt": 105990.03,
+   "date": "2017-01-05",
+   "t": "New York townhouse: fees; EUR 100,000, dollar value from the bank's list; checked on the page image",
+   "src": [
+    "S2949",
+    "S2945"
+   ]
+  },
+  {
+   "from": "JE",
+   "to": "pinto",
+   "amt": 317099.93,
+   "date": "2017-03-07",
+   "t": "New York townhouse: first furniture deposit; EUR 300,000, dollar value from the bank's list; checked on the page image",
+   "src": [
+    "S2950",
+    "S2945"
+   ]
+  },
+  {
+   "from": "JE",
+   "to": "pinto",
+   "amt": 31360.45,
+   "date": "2017-04-21",
+   "t": "New York townhouse: travel costs; EUR 29,299.25, dollar value from the bank's list; checked on the page image",
+   "src": [
+    "S2951",
+    "S2945"
+   ]
+  },
+  {
+   "from": "JE",
+   "to": "pinto",
+   "amt": 369955.67,
+   "date": "2017-06-02",
+   "t": "New York townhouse: second furniture deposit, travel and shipping; EUR 327,916.87, dollar value from the bank's list; checked on the page image",
+   "src": [
+    "S2952",
+    "S2945"
+   ]
+  },
+  {
+   "from": "JE",
+   "to": "pinto",
+   "amt": 473520.16,
+   "date": "2017-07-31",
+   "t": "New York townhouse: third furniture deposit and fees; EUR 400,000, dollar value from the bank's list; checked on the page image",
+   "src": [
+    "S2953",
+    "S2945"
+   ]
+  },
+  {
+   "from": "JE",
+   "to": "pinto",
+   "amt": 232126.0,
+   "date": "2018-06-15",
+   "t": "New York townhouse: fourth deposit and expenses; EUR 200,000, dollar value from the bank's list; checked on the page image",
+   "src": [
+    "S2954",
+    "S2945"
+   ]
+  },
+  {
+   "from": "JE",
+   "to": "pinto",
+   "amt": 116056.0,
+   "date": "2018-09-28",
+   "t": "Island project, wire marked 'LSJE LLC'; EUR 100,000, dollar value from the bank's list; checked on the page image",
+   "src": [
+    "S2955",
+    "S2945"
+   ]
+  },
+  {
+   "from": "JE",
+   "to": "pinto",
+   "amt": 52903.22,
+   "date": "2018-12-13",
+   "t": "Island project, wire marked 'LSJE LLC': the rest of the bill; EUR 46,564, dollar value from the bank's list; checked on the page image",
+   "src": [
+    "S2956",
+    "S2945"
+   ]
+  },
+  {
+   "from": "pinto",
+   "to": "JE",
+   "amt": 163388.1,
+   "date": "2009-04-03",
+   "t": "Credit of EUR 124,924 naming the firm; probably money returned (my reading)",
+   "src": [
+    "S2959"
+   ]
+  },
+  {
+   "from": "JE",
+   "to": "euro2003",
+   "amt": 769210,
+   "date": "2003-10-09",
+   "t": "EUR 650,000 through JPMorgan's currency desk; recipient not shown; checked on the page image",
+   "src": [
+    "S2960"
+   ]
+  },
+  {
+   "from": "JE",
+   "to": "acrepair",
+   "amt": 1088751.34,
+   "date": "2005-10-07",
+   "t": "Timco Aviation, marked 'Timco-Lake City / engine center'; checked on the page image",
+   "src": [
+    "S2961"
+   ]
+  },
+  {
+   "from": "JE",
+   "to": "acrepair",
+   "amt": 500,
+   "date": "2006-11-02",
+   "t": "Timco Aviation; checked on the page image",
+   "src": [
+    "S2962"
+   ]
+  },
+  {
+   "from": "JE",
+   "to": "acrepair",
+   "amt": 207856.95,
+   "date": "2008-04-21",
+   "t": "Timco Aviation, invoice 16085 for JEGE Inc.; checked on the page image",
+   "src": [
+    "S2963"
+   ]
+  },
+  {
+   "from": "JE",
+   "to": "acrepair",
+   "amt": 27223.76,
+   "date": "2009-02-25",
+   "t": "Timco Aviation, invoice 17304 for JEGE Inc.; checked on the page image",
+   "src": [
+    "S2964"
+   ]
+  },
+  {
+   "from": "JE",
+   "to": "acrepair",
+   "amt": 12136.88,
+   "date": "2009-02-27",
+   "t": "Timco Aviation, invoice 17304 for JEGE Inc.; checked on the page image",
+   "src": [
+    "S2965"
+   ]
+  },
+  {
+   "from": "JE",
+   "to": "acrepair",
+   "amt": 188573,
+   "date": "2012-01-27",
+   "t": "Timco Aviation, service order 569001 for JEGE Inc.; checked on the page image",
+   "src": [
+    "S2966"
+   ]
+  },
+  {
+   "from": "JE",
+   "to": "worth",
+   "amt": 100000,
+   "date": "2006-03-08",
+   "t": "Building work at the Palm Beach house (my reading for wires before 2009)",
+   "src": [
+    "S2968"
+   ]
+  },
+  {
+   "from": "JE",
+   "to": "worth",
+   "amt": 113431.06,
+   "date": "2006-07-20",
+   "t": "Building work at the Palm Beach house (my reading for wires before 2009)",
+   "src": [
+    "S2969"
+   ]
+  },
+  {
+   "from": "JE",
+   "to": "worth",
+   "amt": 54180.69,
+   "date": "2007-03-26",
+   "t": "Building work at the Palm Beach house (my reading for wires before 2009)",
+   "src": [
+    "S2970"
+   ]
+  },
+  {
+   "from": "JE",
+   "to": "worth",
+   "amt": 329585.06,
+   "date": "2007-04-18",
+   "t": "Building work at the Palm Beach house (my reading for wires before 2009)",
+   "src": [
+    "S2971"
+   ]
+  },
+  {
+   "from": "JE",
+   "to": "worth",
+   "amt": 30306.97,
+   "date": "2007-05-09",
+   "t": "Building work at the Palm Beach house (my reading for wires before 2009)",
+   "src": [
+    "S2972"
+   ]
+  },
+  {
+   "from": "JE",
+   "to": "worth",
+   "amt": 286607.07,
+   "date": "2007-05-22",
+   "t": "Building work at the Palm Beach house (my reading for wires before 2009)",
+   "src": [
+    "S2973"
+   ]
+  },
+  {
+   "from": "JE",
+   "to": "worth",
+   "amt": 382889.35,
+   "date": "2007-06-28",
+   "t": "Building work at the Palm Beach house (my reading for wires before 2009)",
+   "src": [
+    "S2974"
+   ]
+  },
+  {
+   "from": "JE",
+   "to": "worth",
+   "amt": 267179.59,
+   "date": "2007-07-18",
+   "t": "Building work at the Palm Beach house (my reading for wires before 2009)",
+   "src": [
+    "S2967"
+   ]
+  },
+  {
+   "from": "JE",
+   "to": "worth",
+   "amt": 366819.02,
+   "date": "2007-08-16",
+   "t": "Building work at the Palm Beach house (my reading for wires before 2009)",
+   "src": [
+    "S2975"
+   ]
+  },
+  {
+   "from": "JE",
+   "to": "worth",
+   "amt": 227158.57,
+   "date": "2007-09-20",
+   "t": "Building work at the Palm Beach house (my reading for wires before 2009)",
+   "src": [
+    "S2976"
+   ]
+  },
+  {
+   "from": "JE",
+   "to": "worth",
+   "amt": 196022.92,
+   "date": "2007-10-17",
+   "t": "Building work at the Palm Beach house (my reading for wires before 2009)",
+   "src": [
+    "S2977"
+   ]
+  },
+  {
+   "from": "JE",
+   "to": "worth",
+   "amt": 132365.01,
+   "date": "2007-11-14",
+   "t": "Building work at the Palm Beach house (my reading for wires before 2009)",
+   "src": [
+    "S2967"
+   ]
+  },
+  {
+   "from": "JE",
+   "to": "worth",
+   "amt": 34338.27,
+   "date": "2008-01-03",
+   "t": "Building work at the Palm Beach house (my reading for wires before 2009)",
+   "src": [
+    "S2978"
+   ]
+  },
+  {
+   "from": "JE",
+   "to": "worth",
+   "amt": 46311.13,
+   "date": "2008-01-23",
+   "t": "Building work at the Palm Beach house (my reading for wires before 2009)",
+   "src": [
+    "S2979"
+   ]
+  },
+  {
+   "from": "JE",
+   "to": "worth",
+   "amt": 298647.5,
+   "date": "2008-02-19",
+   "t": "Building work at the Palm Beach house (my reading for wires before 2009)",
+   "src": [
+    "S2980"
+   ]
+  },
+  {
+   "from": "JE",
+   "to": "worth",
+   "amt": 134724.6,
+   "date": "2008-03-12",
+   "t": "Building work at the Palm Beach house (my reading for wires before 2009)",
+   "src": [
+    "S2981"
+   ]
+  },
+  {
+   "from": "JE",
+   "to": "worth",
+   "amt": 72726.64,
+   "date": "2008-04-04",
+   "t": "Building work at the Palm Beach house (my reading for wires before 2009)",
+   "src": [
+    "S2982"
+   ]
+  },
+  {
+   "from": "JE",
+   "to": "worth",
+   "amt": 111672.08,
+   "date": "2008-05-30",
+   "t": "Building work at the Palm Beach house (my reading for wires before 2009)",
+   "src": [
+    "S2983"
+   ]
+  },
+  {
+   "from": "JE",
+   "to": "worth",
+   "amt": 3514.86,
+   "date": "2008-07-02",
+   "t": "Building work at the Palm Beach house (my reading for wires before 2009)",
+   "src": [
+    "S2984"
+   ]
+  },
+  {
+   "from": "JE",
+   "to": "worth",
+   "amt": 775.59,
+   "date": "2008-07-24",
+   "t": "Building work at the Palm Beach house (my reading for wires before 2009)",
+   "src": [
+    "S2985"
+   ]
+  },
+  {
+   "from": "JE",
+   "to": "worth",
+   "amt": 330.86,
+   "date": "2008-08-13",
+   "t": "Building work at the Palm Beach house (my reading for wires before 2009)",
+   "src": [
+    "S2986"
+   ]
+  },
+  {
+   "from": "JE",
+   "to": "worth",
+   "amt": 5015.47,
+   "date": "2008-10-07",
+   "t": "Building work at the Palm Beach house (my reading for wires before 2009)",
+   "src": [
+    "S2987"
+   ]
+  },
+  {
+   "from": "JE",
+   "to": "worth",
+   "amt": 27828.05,
+   "date": "2008-10-23",
+   "t": "Building work at the Palm Beach house (my reading for wires before 2009)",
+   "src": [
+    "S2988"
+   ]
+  },
+  {
+   "from": "JE",
+   "to": "worth",
+   "amt": 25000,
+   "date": "2009-03-18",
+   "t": "Building work at the Palm Beach house",
+   "src": [
+    "S2989"
+   ]
+  },
+  {
+   "from": "JE",
+   "to": "worth",
+   "amt": 6054.71,
+   "date": "2009-06-17",
+   "t": "Building work at the Palm Beach house",
+   "src": [
+    "S2990"
+   ]
+  },
+  {
+   "from": "JE",
+   "to": "worth",
+   "amt": 12264.58,
+   "date": "2009-10-02",
+   "t": "Building work at the Palm Beach house",
+   "src": [
+    "S2991"
    ]
   }
  ],

@@ -14,6 +14,6 @@ It is a plain static site: no build step and no server.
 
 A documented payment is not evidence of wrongdoing.
 
-Updated December 29, 2026. By Scott Chambers ([@ScottChambersJr](https://x.com/ScottChambersJr)).
+Updated December 30, 2026. By Scott Chambers ([@ScottChambersJr](https://x.com/ScottChambersJr)).
 
 `map/vis-network.min.js` is [vis-network](https://github.com/visjs/vis-network), used under its own licence (MIT or Apache 2.0). The typeface is Hanken Grotesk (SIL Open Font License, in `assets/fonts/OFL.txt`).

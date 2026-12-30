@@ -17585,6 +17585,141 @@
    "t": "Emails, Jan 2015 (EFTA00659038): the Guardian asks Epstein about HSBC records listing 'HSBC (Suisse) SA', 'Family Interest L.P.' and '22079 Bessie'; Epstein to his lawyer: 'crazy, lets talk'",
    "u": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00659038.pdf#page=2",
    "k": "court"
+  },
+  "S3521": {
+   "t": "JPMorgan signature card for Epstein's own checking account (EFTA01480251): the only signature on it is Ghislaine Maxwell's, able to sign alone ('Singly'). The card has no date. Checked on the page image",
+   "u": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01480251.pdf",
+   "k": "court"
+  },
+  "S3522": {
+   "t": "Durable power of attorney from Epstein to Ghislaine Maxwell for his JPMorgan accounts, signed Oct 12, 2004 (EFTA01480247 to 01480250): three powers are initialed, letting her get information on the accounts, move money between accounts in his name and receive his mail. Checked on the page images",
+   "u": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01480250.pdf",
+   "k": "court"
+  },
+  "S3523": {
+   "t": "Letter to JPMorgan, Feb 10, 2011, from Epstein's in-house accountant (EFTA01583654): 'Please remove Ghislaine Maxwell from the below accounts', naming Epstein's own account, Hyperion Air Inc and JEGE Inc",
+   "u": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01583654.pdf",
+   "k": "court"
+  },
+  "S3524": {
+   "t": "Epstein's letter to JPMorgan, Feb 10, 2011 (EFTA01583653): asks it to remove Ghislaine Maxwell from the NES, LLC account and end her online access",
+   "u": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01583653.pdf",
+   "k": "court"
+  },
+  "S3525": {
+   "t": "JPMorgan account resolution for JEGE, Inc., September 2006 (EFTA01583684): lists Ghislaine Maxwell as treasurer, able to sign alone",
+   "u": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01583684.pdf",
+   "k": "court"
+  },
+  "S3526": {
+   "t": "Email for prosecutors, Jun 23, 2021 (EFTA00021994): lists the JPMorgan account papers that name Ghislaine Maxwell as a signer - Hyperion Air (treasurer), Epstein's own account, Freedom Air / Air Ghislaine (president) and JEGE",
+   "u": "https://www.justice.gov/epstein/files/DataSet%208/EFTA00021994.pdf#page=1",
+   "k": "court"
+  },
+  "S3527": {
+   "t": "JPMorgan's list of Epstein-related accounts, Oct 18, 2007 (EFTA02811008, page 37): Ghislaine Maxwell 'is very close to' Epstein 'and has authority over his personal checking account with us'; she has power of attorney for NES, LLC and is secretary of The C.O.U.Q. Foundation",
+   "u": "https://www.justice.gov/epstein/files/Court%20Records/Government%20of%20the%20United%20States%20Virgin%20Islands%20v.%20JPMorgan%20Chase%20Bank%2C%20N.A.%2C%20No.%20122-cv-10904%20%28S.D.N.Y.%202022%29/EFTA02811008.pdf#page=37",
+   "k": "court"
+  },
+  "S3528": {
+   "t": "JPMorgan signature card for Air Ghislaine, Inc., Sep 18, 2006 (EFTA01480291): signed by Ghislaine Maxwell as president, able to sign alone",
+   "u": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01480291.pdf",
+   "k": "court"
+  },
+  "S3529": {
+   "t": "Check pictures in NES, LLC's JPMorgan statements, Sep 2003 to Jul 2007 (page shown: EFTA01497385, Dec 2005, with a $19,480.29 check to Con Edison). At least 405 checks, $387,559.44, carry a signature that matches Ghislaine Maxwell's on her bank cards. Matched by eye; every payee and amount read on the page images",
+   "u": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01497385.pdf",
+   "k": "court"
+  },
+  "S3530": {
+   "t": "NES, LLC's JPMorgan statement, Apr 2005 (EFTA01497193): check no. 21656 to N.A. Property, Inc., New Albany, Ohio, $8,139.63, paid Apr 22, marked 'April 2005', signed by Ghislaine Maxwell",
+   "u": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01497193.pdf",
+   "k": "court"
+  },
+  "S3531": {
+   "t": "NES, LLC's JPMorgan statement, May 2005 (EFTA01497220): check no. 21738 to N.A. Property, Inc., New Albany, Ohio, $8,139.63, paid May 31, marked 'May 2005', signed by Ghislaine Maxwell",
+   "u": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01497220.pdf",
+   "k": "court"
+  },
+  "S3532": {
+   "t": "NES, LLC's JPMorgan statement, Oct 2003 (EFTA01496710): check no. 20420, $2,800 to 301/66 Owners Corp for apartment rent, signed by Ghislaine Maxwell",
+   "u": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01496710.pdf",
+   "k": "court"
+  },
+  "S3533": {
+   "t": "NES, LLC's JPMorgan statement, Dec 2003 (EFTA01496756): check no. 20534, $2,000 to 301/66 Owners Corp for apartment rent, signed by Ghislaine Maxwell",
+   "u": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01496756.pdf",
+   "k": "court"
+  },
+  "S3534": {
+   "t": "NES, LLC's JPMorgan statement, Feb 2004 (EFTA01496806): check no. 20682, $2,000 and check no. 20683, $2,800 to 301/66 Owners Corp for apartment rent, signed by Ghislaine Maxwell",
+   "u": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01496806.pdf",
+   "k": "court"
+  },
+  "S3535": {
+   "t": "NES, LLC's JPMorgan statement, Feb 2005 (EFTA01497141): check no. 21512, $2,000 and check no. 21513, $2,800 to 301/66 Owners Corp for apartment rent, signed by Ghislaine Maxwell",
+   "u": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01497141.pdf",
+   "k": "court"
+  },
+  "S3536": {
+   "t": "NES, LLC's JPMorgan statement, Mar 2005 (EFTA01497165): check no. 21550, $2,000 and check no. 21551, $2,800 to 301/66 Owners Corp for apartment rent, signed by Ghislaine Maxwell",
+   "u": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01497165.pdf",
+   "k": "court"
+  },
+  "S3537": {
+   "t": "NES, LLC's JPMorgan statement, Jun 2005 (EFTA01497236): check no. 21758, $2,000 and check no. 21759, $2,800 to 301/66 Owners Corp for apartment rent, signed by Ghislaine Maxwell",
+   "u": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01497236.pdf",
+   "k": "court"
+  },
+  "S3538": {
+   "t": "NES, LLC's JPMorgan statement, Dec 2005 (EFTA01497387): check no. 22179, $2,000 and check no. 22180, $2,800 to 301/66 Owners Corp for apartment rent, signed by Ghislaine Maxwell",
+   "u": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01497387.pdf",
+   "k": "court"
+  },
+  "S3539": {
+   "t": "NES, LLC's JPMorgan statement, Dec 2006 (EFTA01497697): check no. 22948, $2,000 and check no. 22949, $2,800 to 301/66 Owners Corp for apartment rent, signed by Ghislaine Maxwell",
+   "u": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01497697.pdf",
+   "k": "court"
+  },
+  "S3540": {
+   "t": "NES, LLC's JPMorgan statement, Jan 2007 (EFTA01497723): check no. 23054, $5,320 and check no. 23055, $2,000 to 301/66 Owners Corp for apartment rent, signed by Ghislaine Maxwell",
+   "u": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01497723.pdf",
+   "k": "court"
+  },
+  "S3541": {
+   "t": "Check pictures from Epstein's own JPMorgan checking statement, Apr 2006 (EFTA01482710): two $40,000 checks made out to cash, both signed by his in-house accountant, not by Ghislaine Maxwell",
+   "u": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01482710.pdf",
+   "k": "court"
+  },
+  "S3542": {
+   "t": "Sentencing transcript, United States v. Maxwell, Jun 28, 2022 (EFTA02839358), pages 95 to 98: 240 months in prison, five years of supervised release and a $750,000 fine, the most the judge could give; her lawyer says she has received nothing from the $10 million Epstein left her",
+   "u": "https://www.justice.gov/epstein/files/Court%20Records/United%20States%20v.%20Maxwell%2C%20No.%20120-cr-00330%20%28S.D.N.Y.%202020%29/EFTA02839358.pdf#page=96",
+   "k": "court"
+  },
+  "S3543": {
+   "t": "Federal appeals court ruling, Sep 17, 2024 (in EFTA02822477, pages 5 to 7): upholds Ghislaine Maxwell's conviction and sentence; the jury found her guilty on all but one count on Dec 29, 2021",
+   "u": "https://www.justice.gov/epstein/files/Court%20Records/Maxwell%20v.%20United%20States%2C%20No.%2024-1073%20%28U.S.%202025%29%20%28petition%20for%20cert.%29/EFTA02822477.pdf#page=5",
+   "k": "court"
+  },
+  "S3544": {
+   "t": "Trial transcript, United States v. Maxwell (EFTA02840590), page 184: a JPMorgan banker agrees that checks from Maxwell's account appeared to be signed by Epstein's in-house accountant",
+   "u": "https://www.justice.gov/epstein/files/Court%20Records/United%20States%20v.%20Maxwell%2C%20No.%20120-cr-00330%20%28S.D.N.Y.%202020%29/EFTA02840590.pdf#page=184",
+   "k": "court"
+  },
+  "S3545": {
+   "t": "Maxwell v. Estate of Jeffrey Epstein, complaint, Mar 2020 (EFTA02821966): asks the estate and NES, LLC to pay her legal bills and security costs, says Epstein promised many times to support her, and names other companies of his she worked for",
+   "u": "https://www.justice.gov/epstein/files/Court%20Records/Maxwell%20v.%20Estate%20of%20Jeffrey%20Epstein%2C%20No.%20ST-20-CV-155%20%28V.I.%20Super.%20Ct.%202020%29/EFTA02821966.pdf#page=3",
+   "k": "court"
+  },
+  "S3546": {
+   "t": "Letter from Maxwell's lawyers to the executors, Nov 22, 2019 (in EFTA02821977, page 13): bases the claim on Epstein's 'oral promise'",
+   "u": "https://www.justice.gov/epstein/files/Court%20Records/Maxwell%20v.%20Estate%20of%20Jeffrey%20Epstein%2C%20No.%20ST-20-CV-155%20%28V.I.%20Super.%20Ct.%202020%29/EFTA02821977.pdf#page=13",
+   "k": "court"
+  },
+  "S3547": {
+   "t": "Justice Department interview of Ghislaine Maxwell, day two, Jul 25, 2025 (EFTA02847046), page 20: her lawyer says the company Air Ghislaine 'had nothing to do with her' and that there would be no signatures to show it did",
+   "u": "https://www.justice.gov/epstein/files/Prior%20DOJ%20Disclosures/Maxwell%20Proffer/EFTA02847046.pdf#page=20",
+   "k": "court"
   }
  },
  "nodes": [
@@ -18702,7 +18837,7 @@
    "id": "nes",
    "label": "NES, LLC",
    "cat": "property",
-   "role": "New York LLC; defendant in Doe 17 and in Maxwell's indemnification suit against the estate, where Maxwell alleges she worked for Epstein businesses including NES from about 1999 through at least 2006. Reported operating company for the NYC house. Active JPMorgan business checking sent attn Darren K. Indyke, 301 E. 66th St., Suite 10B: March 2011 opened $35,669, three deposits $213,256, ten checks $5,671, twelve payments/transfers $91,000, closed $152,254. A USVI v. Virgin Islands’ expert found NES credit card spending consistent with personal, not business, use. Amador Fig. 2: Epstein sole member. Paid Ghislaine Maxwell 107 times in 2005-2010 ($631,820; JPMorgan entries marked payroll) and her 116 East 65th Street LLC $4,635 in 2010. Carried at $22,393,688 on Epstein's Dec 31, 2004 balance sheet. Buyer under the Nov 11, 1998 agreement with Leslie Wexner for Nine East 71st Street Corporation and the house: $20,000,000, half at closing and half by a note due Dec 31, 1999 that Epstein guaranteed. After Epstein's death HBRK Associates' NES account at TD Bank kept paying the New York house's staff through ADP, their health premiums and the utilities, about $160,000 in August-September 2019. It held $3.15 million on Sep 30 and returned $1,657,830 to Southern Country International (check dated Nov 25) and $1,345,169.03 to Southern Trust (Dec 12, 2019). Listed one by one from Epstein's JPMorgan personal checking statements, most also found on NES's own statements: 247 transfers, $23,600,000, Feb 3, 2003 to Sep 20, 2013, usually $50,000 or $100,000 at a time. The rest of the Virgin Islands’ expert count (2 transfers, $20,000) stays as one total. One more $100,000 went out twice on Sep 2, 2003 and NES sent one back the next day; the returned transfer is not counted here, and the totals now suggest the expert did not count it either (my reading). A later check of the page images removed an entry dated Sep 15, 2003 that repeated the Sep 9 transfer. 100 of those listed were found by matching each transfer on NES's own statements, where the receiving account his statements hide is plain. JEGE, Inc.'s JPMorgan statements show it sending NES's account (#1472) 16 transfers, $3,083,267.55, between Dec 2006 and Mar 2013, 14 of them on the day of, or within a week after, a transfer into JEGE from Epstein's personal account. Ten of those listed are book transfers that name NES on Epstein's statement, found in a later check of the page images: eight between Feb 3 and Apr 1, 2003 ($550,000), before the internal transfers begin, and one each on Sep 19, 2005 ($75,000) and May 21, 2007 ($150,000). Eighteen of those listed ($1,750,000) were found in a later check of NES's own statements from May 2003 to Nov 2013: each month's deposits were set against the transfers already listed, and every transfer that turned up was read on the page images of both statements. They run from Aug 5, 2003 to Sep 20, 2013; the last three, in Jul-Sep 2013, appear on his statement as 'Letter From Client' lines, a label earlier searches did not look for. One of the eighteen, $50,000 on Jun 13, 2005, left his account as a book transfer to an unnamed bank account and reached NES as 'fed funds received from Jeffrey E Epstein' (matched by date and amount; my reading). After that check no month from May 2003 to Sep 2013 has a round-number gap between NES's deposits and the transfers listed, except five months whose summary could not be read (May and Oct 2007, Aug and Dec 2008, Sep 2009); February to April 2003 can't be checked this way because NES's statements in the library start in May 2003. An internal transfer of $100,000 on Apr 30, 2003, whose receiving account is blacked out, is not listed: adding it would put the total above the expert's. NES's statements also show money from two other places. Two wires came from an Epstein account at Deutsche Bank, $100,000 on Oct 24 and $50,000 on Nov 6, 2013. And before JEGE, Inc. had a JPMorgan account it wired NES from Colonial Bank: $100,757.58 on Dec 22, 2004, the day after Epstein wired JEGE $100,000, has been read on the page image, and the scanned text shows about eleven more wires of that kind between Jul 2003 and Aug 2006, not yet read on the images. Its Deutsche Bank account paid 301/66 Owners Corp, the co-op company of the East 66th Street building, $1,226,845 in six payments between Mar 27, 2015 and Feb 15, 2019, by the bank's table. In 2010 it had 7 people on its payroll, at $717,374, about 55% of the $1,300,000 Epstein sent it that year.",
+   "role": "New York LLC; defendant in Doe 17 and in Maxwell's indemnification suit against the estate, where Maxwell alleges she worked for Epstein businesses including NES from about 1999 through at least 2006. Reported operating company for the NYC house. Active JPMorgan business checking sent attn Darren K. Indyke, 301 E. 66th St., Suite 10B: March 2011 opened $35,669, three deposits $213,256, ten checks $5,671, twelve payments/transfers $91,000, closed $152,254. A USVI v. Virgin Islands’ expert found NES credit card spending consistent with personal, not business, use. Amador Fig. 2: Epstein sole member. Paid Ghislaine Maxwell 107 times in 2005-2010 ($631,820; JPMorgan entries marked payroll) and her 116 East 65th Street LLC $4,635 in 2010. Carried at $22,393,688 on Epstein's Dec 31, 2004 balance sheet. Buyer under the Nov 11, 1998 agreement with Leslie Wexner for Nine East 71st Street Corporation and the house: $20,000,000, half at closing and half by a note due Dec 31, 1999 that Epstein guaranteed. After Epstein's death HBRK Associates' NES account at TD Bank kept paying the New York house's staff through ADP, their health premiums and the utilities, about $160,000 in August-September 2019. It held $3.15 million on Sep 30 and returned $1,657,830 to Southern Country International (check dated Nov 25) and $1,345,169.03 to Southern Trust (Dec 12, 2019). Listed one by one from Epstein's JPMorgan personal checking statements, most also found on NES's own statements: 247 transfers, $23,600,000, Feb 3, 2003 to Sep 20, 2013, usually $50,000 or $100,000 at a time. The rest of the Virgin Islands’ expert count (2 transfers, $20,000) stays as one total. One more $100,000 went out twice on Sep 2, 2003 and NES sent one back the next day; the returned transfer is not counted here, and the totals now suggest the expert did not count it either (my reading). A later check of the page images removed an entry dated Sep 15, 2003 that repeated the Sep 9 transfer. 100 of those listed were found by matching each transfer on NES's own statements, where the receiving account his statements hide is plain. JEGE, Inc.'s JPMorgan statements show it sending NES's account (#1472) 16 transfers, $3,083,267.55, between Dec 2006 and Mar 2013, 14 of them on the day of, or within a week after, a transfer into JEGE from Epstein's personal account. Ten of those listed are book transfers that name NES on Epstein's statement, found in a later check of the page images: eight between Feb 3 and Apr 1, 2003 ($550,000), before the internal transfers begin, and one each on Sep 19, 2005 ($75,000) and May 21, 2007 ($150,000). Eighteen of those listed ($1,750,000) were found in a later check of NES's own statements from May 2003 to Nov 2013: each month's deposits were set against the transfers already listed, and every transfer that turned up was read on the page images of both statements. They run from Aug 5, 2003 to Sep 20, 2013; the last three, in Jul-Sep 2013, appear on his statement as 'Letter From Client' lines, a label earlier searches did not look for. One of the eighteen, $50,000 on Jun 13, 2005, left his account as a book transfer to an unnamed bank account and reached NES as 'fed funds received from Jeffrey E Epstein' (matched by date and amount; my reading). After that check no month from May 2003 to Sep 2013 has a round-number gap between NES's deposits and the transfers listed, except five months whose summary could not be read (May and Oct 2007, Aug and Dec 2008, Sep 2009); February to April 2003 can't be checked this way because NES's statements in the library start in May 2003. An internal transfer of $100,000 on Apr 30, 2003, whose receiving account is blacked out, is not listed: adding it would put the total above the expert's. NES's statements also show money from two other places. Two wires came from an Epstein account at Deutsche Bank, $100,000 on Oct 24 and $50,000 on Nov 6, 2013. And before JEGE, Inc. had a JPMorgan account it wired NES from Colonial Bank: $100,757.58 on Dec 22, 2004, the day after Epstein wired JEGE $100,000, has been read on the page image, and the scanned text shows about eleven more wires of that kind between Jul 2003 and Aug 2006, not yet read on the images. Its Deutsche Bank account paid 301/66 Owners Corp, the co-op company of the East 66th Street building, $1,226,845 in six payments between Mar 27, 2015 and Feb 15, 2019, by the bank's table. In 2010 it had 7 people on its payroll, at $717,374, about 55% of the $1,300,000 Epstein sent it that year. THE CHECKS (added Dec 29, 2026). JPMorgan's statements for NES print pictures of its checks from September 2003 to July 2007. At least 405 of them, $387,559.44, have Ghislaine Maxwell's signature (matched by eye). They paid 61 payees, mostly for bills: $132,992 for electricity and water, $49,712 for building systems and repairs, $40,920 for rent at 301 East 66th Street, $39,954 for security and fire safety, $28,968 for car service and parking, and $22,420 for phones and internet. Epstein's accountant signed most of the rest. JPMorgan listed her as having power of attorney over the account, and Epstein took her off it on Feb 10, 2011.",
    "conf": "court",
    "src": [
     "S65",
@@ -18753,7 +18888,10 @@
     "S2319",
     "S2320",
     "S497",
-    "S2766"
+    "S2766",
+    "S3529",
+    "S3527",
+    "S3524"
    ],
    "jur": "New York"
   },
@@ -19044,7 +19182,7 @@
    "id": "jege",
    "label": "JEGE, Inc.",
    "cat": "aviation",
-   "role": "Defendant in Doe 17. Reported as an aircraft-owning entity. Amador Fig. 2: JEGE Inc and JEGE LLC (LLC account application Feb 11, 2013). Larry Visoski was chief pilot for JEGE, Hyperion Air Inc and Freedom Air International. Owed Epstein $5,615,510 on his Dec 31, 2004 balance sheet. Formed Sep 7, 2000, Epstein sole owner, to pay an airplane's costs; JEGE, LLC was formed in 2012 to replace it (DB KYC). From December 2017 the valuation reports show two $475,000 loans in its column, one to Darren Indyke and one to Richard Kahn, $950,000 together. Listed one by one from Epstein's JPMorgan personal checking statements: 102 transfers, $11,932,315.62, Mar 11, 2003 to Apr 12, 2013. Until Nov 2006 they were wires to its account at Colonial Bank (53 wires, mostly $50,000 to $200,000); from Dec 2006 they moved inside JPMorgan to its account #4340. The Virgin Islands’ expert counted 101 transfers, $11,750,315.62 (Figure 42). The map now lists one transfer and $182,000 more than that; where the two counts differ is not known. Three were added after a month-by-month check of JEGE's own JPMorgan statements, each read on the page images of both statements: $50,000 on Nov 14, 2006, the first money into the new account; $50,000 on Jul 27, 2007; and $155,000 on Jan 24, 2012. All 49 transfers listed since Dec 2006 are on JEGE's own statements. The 16 added last were transfers inside JPMorgan in 2007-2010 whose receiving account his statements hide; JEGE, Inc.'s own statements show each one arriving. Those statements also show JEGE passing money straight on to NES, LLC's account (#1472): 16 transfers, $3,083,267.55, between Dec 2006 and Mar 2013, 14 of them on the day of, or within a week after, a transfer in from Epstein. NES's own statements show the same pattern earlier, by wire from JEGE's Colonial Bank account: $100,757.58 on Dec 22, 2004, the day after Epstein wired JEGE $100,000; about eleven more such wires between Jul 2003 and Aug 2006 show in the scanned text and are not yet listed. It bought its Boeing 727 on Jan 19, 2001 from Real Estate Exchange, Inc., an Oregon company holding title to a plane that had been The Limited's. What it paid is not in the files, but there is a likely ceiling: its draft 2015 return carries $15,404,775 of depreciable assets at cost, which should include the plane and every improvement to it. The money came from Epstein, its only owner: it owed him $5,807,914 at the end of 2015 against $1,000 of share capital.",
+   "role": "Defendant in Doe 17. Reported as an aircraft-owning entity. Amador Fig. 2: JEGE Inc and JEGE LLC (LLC account application Feb 11, 2013). Larry Visoski was chief pilot for JEGE, Hyperion Air Inc and Freedom Air International. Owed Epstein $5,615,510 on his Dec 31, 2004 balance sheet. Formed Sep 7, 2000, Epstein sole owner, to pay an airplane's costs; JEGE, LLC was formed in 2012 to replace it (DB KYC). From December 2017 the valuation reports show two $475,000 loans in its column, one to Darren Indyke and one to Richard Kahn, $950,000 together. Listed one by one from Epstein's JPMorgan personal checking statements: 102 transfers, $11,932,315.62, Mar 11, 2003 to Apr 12, 2013. Until Nov 2006 they were wires to its account at Colonial Bank (53 wires, mostly $50,000 to $200,000); from Dec 2006 they moved inside JPMorgan to its account #4340. The Virgin Islands’ expert counted 101 transfers, $11,750,315.62 (Figure 42). The map now lists one transfer and $182,000 more than that; where the two counts differ is not known. Three were added after a month-by-month check of JEGE's own JPMorgan statements, each read on the page images of both statements: $50,000 on Nov 14, 2006, the first money into the new account; $50,000 on Jul 27, 2007; and $155,000 on Jan 24, 2012. All 49 transfers listed since Dec 2006 are on JEGE's own statements. The 16 added last were transfers inside JPMorgan in 2007-2010 whose receiving account his statements hide; JEGE, Inc.'s own statements show each one arriving. Those statements also show JEGE passing money straight on to NES, LLC's account (#1472): 16 transfers, $3,083,267.55, between Dec 2006 and Mar 2013, 14 of them on the day of, or within a week after, a transfer in from Epstein. NES's own statements show the same pattern earlier, by wire from JEGE's Colonial Bank account: $100,757.58 on Dec 22, 2004, the day after Epstein wired JEGE $100,000; about eleven more such wires between Jul 2003 and Aug 2006 show in the scanned text and are not yet listed. It bought its Boeing 727 on Jan 19, 2001 from Real Estate Exchange, Inc., an Oregon company holding title to a plane that had been The Limited's. What it paid is not in the files, but there is a likely ceiling: its draft 2015 return carries $15,404,775 of depreciable assets at cost, which should include the plane and every improvement to it. The money came from Epstein, its only owner: it owed him $5,807,914 at the end of 2015 against $1,000 of share capital. Ghislaine Maxwell was its treasurer and could sign alone on its JPMorgan account as of September 2006. Epstein's accountant had her removed on Feb 10, 2011.",
    "conf": "court",
    "src": [
     "S3",
@@ -19079,7 +19217,9 @@
     "S1926",
     "S2505",
     "S2506",
-    "S2512"
+    "S2512",
+    "S3525",
+    "S3523"
    ]
   },
   {
@@ -19134,7 +19274,7 @@
    "id": "couq",
    "label": "C.O.U.Q. Foundation, Inc.",
    "cat": "charity",
-   "role": "Reported as Epstein's main giving vehicle; Indyke listed with Epstein. Amador Fig. 2: Epstein president (JPM account). d/b/a Florida Science Foundation (West Palm Beach office lease, Wachovia account, FSF LLC); grants to Biosocial Research Foundation 2008–2010; later dissolved. Its 2003 Form 990-PF lists one contributor: The Leslie H. Wexner Charitable Fund, $10,000,000. The Wexner Foundation's 2020 review (news) says COUQ's endowment came almost entirely from Wexner family money. On Jan 1, 2008 it moved fund interests worth $14.27M (review: $12.38M book value) to YLK. The House Oversight report (Nov 2026) puts the Wexner-charity money that reached Epstein's charities at about $20M, and found no legitimate activity shown for its Florida Science Foundation name; it also gave $2.5M to Ohio State's Wexner Center for the Arts in 2007 (pp. 71, 92-97). Its return for the year to Feb 28, 2007 shows $22.8M of assets, $18.0M of it in Bear Stearns Asset Backed Securities Partners ($11.87M) and Second City Capital Partners I ($6.14M), and 26 contributions totalling $1,186,000, among them $100,000 to Harvard College, $75,000 to the Stockholm School of Economics and $25,000 to the Institute for Music & Brain Science. Gifts by year, from its returns in the DOJ files: $3,000 (year to Feb 2000), $100,000 (2001), $845,000 (2002), $1,245,000 (2003), $1,008,203 (2004), $844,227 (2005), $1,125,133 (2006) and $1,186,000 (2007), about $6.36M in all (my arithmetic). The only public bodies among the recipients are the Town of Palm Beach ($36,000, October 2003) and the Palm Beach Police Department ($90,000, December 2004). A December 2008 email in a federal prosecutor's chain says the Florida Science Foundation, which Epstein's work-release papers gave as his employer at $250,000 a year, was really the C.O.U.Q. Foundation, and that the foundation's IRS filings showed Epstein earning nothing from it. Bank records, 2008-2011: its J.P. Morgan checking account was kept topped up by Epstein's other charities: $100,000 from Epstein Interests (Feb 29, 2008) and $340,000 in five transfers from Enhanced Education (July 2008 to April 2010), plus $200,000 in two credits in October 2008, one an international wire, whose senders are not on the released pages. Most of the money went to the West Palm Beach office it ran as the Florida Science Foundation: $91,371.69 in rent and invoices to One Clearlake Centre (July 2008 to August 2009), $20,107.49 to Phoenix Realty Homes, and $130,000 into the Florida Science Foundation's Wachovia account. Gifts in these years: the Singularity Institute $50,000 (Sep 2009), the Biosocial Research Foundation $25,000 (Apr 2010) and YIVO $50,000 (Mar 2011). By March 2010 the bookkeeper described it as the account that paid the foundation's credit card. No wire to police, prosecutors or other officials appears; several checks of $25,000-$30,000 (2008-2010) show no payee on the released pages. Its own file index lists an expenditure-responsibility grant from Enhanced Education and grant agreements to the Biosocial Research Foundation dated Oct 1, 2008, Mar 16, 2009, Jun 1, 2009 and Mar 15, 2010. My reading: those dates match Enhanced Education's transfers into C.O.U.Q. (October 2008, Mar 16, 2009, Jun 3, 2009, Mar 16, 2010), so at least part of that money was meant for Robert Trivers's foundation; only one $25,000 wire to it (Apr 8, 2010) shows in the statements. Epstein's personal JPMorgan account moved $100,000 to its JPMorgan account on Oct 23, 2008. The Virgin Islands’ expert counted 2 transfers, $138,000, from that account; the other is a $38,000 book transfer on Jan 17, 2006, so both are listed. Its stake in Second City Capital Partners I seems to have started as Financial Trust's: the company paid the fund $2,886,389 in September 2004 and got $2,886,388 back in December, and by Feb 28, 2005 the foundation held the stake (my reading).",
+   "role": "Reported as Epstein's main giving vehicle; Indyke listed with Epstein. Amador Fig. 2: Epstein president (JPM account). d/b/a Florida Science Foundation (West Palm Beach office lease, Wachovia account, FSF LLC); grants to Biosocial Research Foundation 2008–2010; later dissolved. Its 2003 Form 990-PF lists one contributor: The Leslie H. Wexner Charitable Fund, $10,000,000. The Wexner Foundation's 2020 review (news) says COUQ's endowment came almost entirely from Wexner family money. On Jan 1, 2008 it moved fund interests worth $14.27M (review: $12.38M book value) to YLK. The House Oversight report (Nov 2026) puts the Wexner-charity money that reached Epstein's charities at about $20M, and found no legitimate activity shown for its Florida Science Foundation name; it also gave $2.5M to Ohio State's Wexner Center for the Arts in 2007 (pp. 71, 92-97). Its return for the year to Feb 28, 2007 shows $22.8M of assets, $18.0M of it in Bear Stearns Asset Backed Securities Partners ($11.87M) and Second City Capital Partners I ($6.14M), and 26 contributions totalling $1,186,000, among them $100,000 to Harvard College, $75,000 to the Stockholm School of Economics and $25,000 to the Institute for Music & Brain Science. Gifts by year, from its returns in the DOJ files: $3,000 (year to Feb 2000), $100,000 (2001), $845,000 (2002), $1,245,000 (2003), $1,008,203 (2004), $844,227 (2005), $1,125,133 (2006) and $1,186,000 (2007), about $6.36M in all (my arithmetic). The only public bodies among the recipients are the Town of Palm Beach ($36,000, October 2003) and the Palm Beach Police Department ($90,000, December 2004). A December 2008 email in a federal prosecutor's chain says the Florida Science Foundation, which Epstein's work-release papers gave as his employer at $250,000 a year, was really the C.O.U.Q. Foundation, and that the foundation's IRS filings showed Epstein earning nothing from it. Bank records, 2008-2011: its J.P. Morgan checking account was kept topped up by Epstein's other charities: $100,000 from Epstein Interests (Feb 29, 2008) and $340,000 in five transfers from Enhanced Education (July 2008 to April 2010), plus $200,000 in two credits in October 2008, one an international wire, whose senders are not on the released pages. Most of the money went to the West Palm Beach office it ran as the Florida Science Foundation: $91,371.69 in rent and invoices to One Clearlake Centre (July 2008 to August 2009), $20,107.49 to Phoenix Realty Homes, and $130,000 into the Florida Science Foundation's Wachovia account. Gifts in these years: the Singularity Institute $50,000 (Sep 2009), the Biosocial Research Foundation $25,000 (Apr 2010) and YIVO $50,000 (Mar 2011). By March 2010 the bookkeeper described it as the account that paid the foundation's credit card. No wire to police, prosecutors or other officials appears; several checks of $25,000-$30,000 (2008-2010) show no payee on the released pages. Its own file index lists an expenditure-responsibility grant from Enhanced Education and grant agreements to the Biosocial Research Foundation dated Oct 1, 2008, Mar 16, 2009, Jun 1, 2009 and Mar 15, 2010. My reading: those dates match Enhanced Education's transfers into C.O.U.Q. (October 2008, Mar 16, 2009, Jun 3, 2009, Mar 16, 2010), so at least part of that money was meant for Robert Trivers's foundation; only one $25,000 wire to it (Apr 8, 2010) shows in the statements. Epstein's personal JPMorgan account moved $100,000 to its JPMorgan account on Oct 23, 2008. The Virgin Islands’ expert counted 2 transfers, $138,000, from that account; the other is a $38,000 book transfer on Jan 17, 2006, so both are listed. Its stake in Second City Capital Partners I seems to have started as Financial Trust's: the company paid the fund $2,886,389 in September 2004 and got $2,886,388 back in December, and by Feb 28, 2005 the foundation held the stake (my reading). JPMorgan's 2007 account list names Ghislaine Maxwell as its secretary, with Epstein as president and Darren Indyke as vice president.",
    "conf": "court",
    "src": [
     "S19",
@@ -19169,7 +19309,8 @@
     "S1733",
     "S1619",
     "S2475",
-    "S2424"
+    "S2424",
+    "S3527"
    ]
   },
   {
@@ -19751,7 +19892,7 @@
    "jur": "Delaware (Wilmington address)",
    "formed": "by 2003",
    "status": "Renamed Shmitka Air Inc., Feb 11, 2010",
-   "role": "Held a JPMorgan Private Bank business checking account in Sep 2007, mailed c/o New York Strategy Group LLC, 457 Madison Ave. Statement shows ~$205K opening balance and two checks of $5,487.59. Bought Sikorsky S-76C helicopter Dec 2008. Amador Exh. E: Maxwell listed as sole owner in 2009. FBI analysis: Maxwell funded it with about $10.0M in 2003-2009 (yearly transfers from $100K to $8.07M); on June 18, 2007 it paid Sikorsky Aircraft $7,352,825. As Freedom Air International it paid Maxwell $3M on Jan 4, 2011, which she sent on to Epstein the same day. JPMorgan's 2009 due-diligence file lists Ghislaine Maxwell as 100% owner, notes that 'Jeffrey Epstein introduced Ghislaine Maxwell to the firm', and describes the company as holding a private aircraft.",
+   "role": "Held a JPMorgan Private Bank business checking account in Sep 2007, mailed c/o New York Strategy Group LLC, 457 Madison Ave. Statement shows ~$205K opening balance and two checks of $5,487.59. Bought Sikorsky S-76C helicopter Dec 2008. Amador Exh. E: Maxwell listed as sole owner in 2009. FBI analysis: Maxwell funded it with about $10.0M in 2003-2009 (yearly transfers from $100K to $8.07M); on June 18, 2007 it paid Sikorsky Aircraft $7,352,825. As Freedom Air International it paid Maxwell $3M on Jan 4, 2011, which she sent on to Epstein the same day. JPMorgan's 2009 due-diligence file lists Ghislaine Maxwell as 100% owner, notes that 'Jeffrey Epstein introduced Ghislaine Maxwell to the firm', and describes the company as holding a private aircraft. JPMorgan's signature card for it, dated Sep 18, 2006, is signed by Maxwell as president, able to sign alone. In 2025 her lawyer told the Justice Department the company 'had nothing to do with her'.",
    "conf": "court",
    "src": [
     "S26",
@@ -19760,7 +19901,9 @@
     "S96",
     "S209",
     "S217",
-    "S1378"
+    "S1378",
+    "S3528",
+    "S3547"
    ]
   },
   {
@@ -19798,7 +19941,7 @@
    "id": "hyperioninc",
    "label": "Hyperion Air, Inc.",
    "cat": "aviation",
-   "role": "Delaware corporation incorporated Jul 18, 1991 (DE file 2268758). Operator named on aircraft trips in a Florida investigators' 2004-2005 flight list. Sold the S-76C helicopter to Hyperion Air, LLC Aug 12, 2013; JPMorgan account mailed to 301 E. 66th St. (Indyke's suite). Amador Fig. 2: 100% Epstein. Owed Epstein $223,464 on his Dec 31, 2004 balance sheet. JPMorgan's wire search shows it paying Insured Aircraft Title Service $1,727,870 for a Bell 430 helicopter in Feb-Jul 2012 (the last marked 'Aero Toy Store final payment'), plus a $1,000 1031-exchange payment referencing the Gulfstream N909JE (Feb 2012). Between Oct 2011 and Nov 2013 its JPMorgan account wrote 16 checks payable to 'Cash', $548,751.87 in all, signed and endorsed by Epstein's accountant (Virgin Islands’ expert). The Virgin Islands’ expert counted 29 transfers, $2,870,000, to it from Epstein's personal account. 28 are listed one by one, $2,820,000: wires to its Citizens Bank account from Feb 20, 2003 to Nov 20, 2006, usually $50,000 or $100,000 and once $500,000 (Nov 5, 2003). One $50,000 transfer is not found. Closed down at the end of 2013: on Nov 22 Epstein, its only director and shareholder, approved a plan to pay its debts and hand him whatever was left by Dec 31. The tax form, signed by Darren Indyke on Dec 20, puts the closing under section 331, which treats it as if he had sold his shares, so he could book a gain or a loss. No amount is given.",
+   "role": "Delaware corporation incorporated Jul 18, 1991 (DE file 2268758). Operator named on aircraft trips in a Florida investigators' 2004-2005 flight list. Sold the S-76C helicopter to Hyperion Air, LLC Aug 12, 2013; JPMorgan account mailed to 301 E. 66th St. (Indyke's suite). Amador Fig. 2: 100% Epstein. Owed Epstein $223,464 on his Dec 31, 2004 balance sheet. JPMorgan's wire search shows it paying Insured Aircraft Title Service $1,727,870 for a Bell 430 helicopter in Feb-Jul 2012 (the last marked 'Aero Toy Store final payment'), plus a $1,000 1031-exchange payment referencing the Gulfstream N909JE (Feb 2012). Between Oct 2011 and Nov 2013 its JPMorgan account wrote 16 checks payable to 'Cash', $548,751.87 in all, signed and endorsed by Epstein's accountant (Virgin Islands’ expert). The Virgin Islands’ expert counted 29 transfers, $2,870,000, to it from Epstein's personal account. 28 are listed one by one, $2,820,000: wires to its Citizens Bank account from Feb 20, 2003 to Nov 20, 2006, usually $50,000 or $100,000 and once $500,000 (Nov 5, 2003). One $50,000 transfer is not found. Closed down at the end of 2013: on Nov 22 Epstein, its only director and shareholder, approved a plan to pay its debts and hand him whatever was left by Dec 31. The tax form, signed by Darren Indyke on Dec 20, puts the closing under section 331, which treats it as if he had sold his shares, so he could book a gain or a loss. No amount is given. Ghislaine Maxwell was its treasurer and a signer on its JPMorgan account until Feb 10, 2011, when Epstein's accountant had her removed.",
    "conf": "court",
    "src": [
     "S103",
@@ -19815,7 +19958,9 @@
     "S2135",
     "S1520",
     "S1524",
-    "S2790"
+    "S2790",
+    "S3526",
+    "S3523"
    ],
    "jur": "Delaware",
    "formed": "Jul 18, 1991"
@@ -19871,7 +20016,7 @@
    "id": "maxwell",
    "label": "Ghislaine Maxwell",
    "cat": "person",
-   "role": "Namesake of Air Ghislaine Inc. DOJ records list her private pilot certificate (Oct 2007) next to the helicopter nicknamed 'Air Ghislaine 2'. Listed as Director and Treasurer of Financial Trust Company on its FY2003 and FY2004 USVI annual reports, and as a Director on the FY2006 report (dated June 27, 2007). Lived 2000-2016 in the townhouse at 116 E. 65th St., whose holding LLC banked at JPMorgan. Held a JPMorgan Private Bank 'Private Access Checking' account in her own name, mailed c/o New York Strategy Group, 457 Madison Ave., 4th fl. Oct 2007: opened $181,417, deposits $18,929, checks $58,524, electronic withdrawals $62,064, closed $79,758 — same private-bank team and mail drop as the Air Ghislaine account. Ran Ellmax, LLC (see that entry). Amador: $18.3M from FTC account Oct 1999; $5M from Epstein personal account Sept 2002. The 1953 Trust (Aug 8, 2019) left her $10,000,000. FBI forensic accountants' JPMorgan analysis (May 2020, revised June 2021): Epstein entities paid her $25,246,955.30 in 12 transfers from Oct 1999 to Apr 2009 with no repayment identified — $18.3M from Financial Trust (Oct 1999), $5M from Epstein (Sept 2002) and ten smaller transfers. NES LLC paid her 107 times in 2005-2010 ($631,820, marked payroll). She put about $10.0M into Air Ghislaine in 2003-2009, including $7.4M Epstein sent her in June 2007 that went straight to Sikorsky. Round trips: $3M from Freedom Air back to Epstein on Jan 4, 2011, and $10.9M from FSF, LLC on July 28, 2011, almost all returned the same day. The 2021 draft nets everything to $23,179,359.47 in her favour. In Feb 2014 she moved her entities' accounts from JPMorgan to UBS. Epstein's Dec 31, 2004 balance sheet lists 'Due from GM' at $23,707 under 'Loans & Exchanges' (GM being the initials his records use for her, as in a 'JE-GM Cash' petty-cash line). JPMorgan's file of her transfer letters (Dec 2007-Sep 2010) shows Epstein's office handling her banking: several were faxed from New York Strategy Group's line and signed by its accountant. They moved $3.5M to her own Bank of America account in Miami ($500,000 in Mar 2009, $1M in Sep 2009, $2M in Sep 2010; her statement shows another $1M on Sep 27, 2010, so $4.5M in all), $40,000 to her own account at Credit Lyonnais in Paris (2008), $50,000 to Air Ghislaine (Aug 2008) and $255,000 to 116 East 65th St LLC in five transfers (2008-2010). Of the letters read, only one paid a private individual ($500). Her UBS records (Data Set 9) add: $1.8M from Pot & Kettle to Scott Borgerson's GlobalFlows Inc. (Dec 2014), $1M into his CargoMetrics Compass Fund and $2.5M to him (2016), $14.2M plus three account balances into the Angara Trust (Nov 2016), and payments to her lawyers - $247,000 to Haddon, Morgan and Foreman (May 2017) and $100,000 each to that firm and Cohen & Gresser on Aug 2, 2019. Deutsche Bank's 2019 review says Epstein, through Indyke PLLC, paid about $87,000 of her Haddon, Morgan and Foreman bills in 2017-18 (the bank's summary says $87,902; its six lines add up to $87,254). The New Hampshire house where she was arrested was bought for $1,070,750 cash in Dec 2019 by Granite Reality LLC. JPMorgan does not dispute that Epstein introduced and referred her to its Private Bank. In July 2020 the co-executors told federal prosecutors that no distribution had been made to her from Epstein's estate and agreed to give advance notice of any during her criminal case. Her Jun 2007 statement shows the $7.4M of Jun 15, 2007 arrived via Mellon Bank from 'Jeffrey Epstein, St Thomas VI'. Bear Stearns statements show where it began: Financial Trust's account there, then Epstein's own account there, then out by wire, all on the same day. On Jul 28, 2011 she received $10,900,773.48 from FSF LLC via FirstBank Puerto Rico, labelled 'Loan Repayment In Full', and the same day sent $10,491,594.29 of it to Epstein from her money-market account, on her written instruction. She owned 100% of Air Ghislaine / Shmitka Air / Freedom Air International from Dec 15, 1999 until Jul 21, 2011, when she sold the shares to Epstein's FSF, LLC. The Virgin Islands’ expert lists two more payments to her, $139,050 on May 20, 2005 and $200,000 on Jul 22, 2005, from an account other than his personal one. Together they come to $339,050, the same figure Epstein's Feb 28, 2011 valuation carried as a receivable under her name (my reading: the two payments were booked as a loan). The FBI's $25.2M does not include the $7.4M of June 2007 or the $10.9M of July 2011: its table covers only transfers with no onward payment or repayment identified. The $18,300,000 of Oct 19, 1999 came out of $25,000,000 that had reached Financial Trust's account at the start of that month, which had been empty. All of it came from ASW Holdings, a Wexner-affiliated company with Epstein as president. Prosecutors asked JPMorgan about the sending account days before her 2021 trial opened, and the bank named ASW the next day. No file found shows whether the Wexners knew. THE BEAR STEARNS STOCK (Dec 24, 2026). On Oct 24, 2005 Epstein had Financial Trust move 100,000 Bear Stearns shares, worth $10,450,000 that day, into her account at Bear Stearns. His accountants' memos call her 'GM'. Her own statement for August 2006 confirms who that is: it shows 100,000 Bear Stearns shares worth $13,035,000, most of an account worth $14,810,349. She took $272,000 of dividends and sold the shares on Mar 14, 2008, as the bank was failing, for $3,199,974.73. The confirmation is in her name, sent care of Epstein's in-house accountant. The books told two stories. The company recorded a loan to Epstein; she reported the dividends as her own. A memo of September 2008 set out three ways to fix that and noted that he had always treated gifts to her as made 'in contemplation of marriage', so he wouldn't have to amend a gift tax return. They kept it as a loan to him and a gift to her. The FBI's $25.2M comes from JPMorgan records, so it doesn't include this. A TAX LOSS ON BOTH SIDES (my reading). The accountants' 2008 memo put her loss on the sale at $6,906,303 or about $7.25M, depending on how the gift was treated. Her 2015 tax return still carried $6,208,137 of unused long-term losses from earlier years, and $6,119,108 went on to 2016. Her 2017 return shows none left. The return doesn't say where the loss came from, and the 2016 return isn't in the files. Epstein's company meanwhile kept the old stock's cost on the shares that replaced it, and sold them in 2014 for a loss of about $9.4M of its own. The memo itself asked whether a person can give away borrowed stock, and what that does to the other person's loss. No page found shows a tax authority questioning either loss. WHAT SHE TOLD THE JUSTICE DEPARTMENT, AGAINST THE RECORDS (added Dec 26, 2026). In July 2025 she was asked about $30M of transfers. $18.3M, 1999: she said she didn't know what it was. Financial Trust's statement shows it wired to Bear Stearns for her account. $5M, 2002: she didn't remember. The records show Epstein paid it to her. $7.4M, 2007: she said it was probably a helicopter and didn't believe it came into her account. It did reach her JPMorgan account, and $7,352,825 went to Sikorsky within three days. She said she didn't believe any of the money was hers and that his accountants controlled the accounts. Asked what else he had given her, she described Palm Beach houses and two rare Mercedes cars he lent her the money to buy and resell, with 25% to 50% of the profit going back to him. No record of those deals was found. The $10.45M of Bear Stearns stock she received in October 2005 does not come up in either day's transcript. She put her salary at about $25,000 a year at first and about $250,000 at the end; NES's payroll deposits of about $155,000 to $166,000 a year in 2006-2008 fit that as take-home pay (my reading). She also said she wasn't part of his business; Financial Trust's filings listed her as a director and treasurer in its 2003 and 2004 reports. THE HELICOPTER LOANS (added Dec 26, 2026). Epstein's Feb 28, 2011 valuation lists two loans due from her for Sikorsky helicopters, $7,438,791 and $2,330,000. Together they come to $9,768,791. On Jul 28, 2011 she sent him $9,768,791.41, out of the $10.9M his own company FSF had paid her that day. So on his books the helicopter money was a loan, and it was closed out with his money. That mostly supports her answer that the $7.4M was not hers. UNDER OATH IN 2016. In a deposition on Apr 22, 2016 she said the helicopter was his, and that her New York townhouse had been bought with a loan from him that she had paid back. No loan papers or repayment were found; the townhouse cost $4,950,000 in July 2000, less than nine months after the $18.3M, and his balance sheet at the end of 2004 shows only $23,707 due from 'GM'. Asked about gifts over $50,000 since 1999, she could not recollect any. The $10,450,000 of Bear Stearns stock had come in October 2005; she was not asked about it by name. WHERE THE $18.3M WENT is not traced. The only full statement found for her at Bear Stearns, August 2006, shows about $1.8M apart from that stock (see also the March 2008 wires below). WHERE THE $5M WENT (added Dec 26, 2026). Epstein wired it on Sep 18, 2002, by letter of instruction, to her account at Palm Beach National Bank, which Colonial Bank's parent bought that month (public record). On Mar 20, 2003, $3,500,000 went from her Colonial account to a new JPMorgan checking account in her name that had started at zero. No page ties the two sums together, so calling it the same money is my reading. With top-ups from Epstein, the account held $3,419,230.59 at the end of 2004 and $2,756,996.77 a year later. On Jan 3, 2006 a $2,250,000 check to Countrywide Bank cleared, marked 'To open new account'. No Countrywide statements were found, but some of the money came back. Between Nov 9, 2006 and Sep 28, 2007 twelve transfers marked 'CWB', which I read as Countrywide Bank, brought $1,041,594.77 into the same JPMorgan account. With a $100,000 wire and $1,000 added in October 2006, she had sent Countrywide $2,351,000. So about $1.31M, before interest, didn't come back to that account (added Dec 27, 2026). WHO RAN THE ACCOUNT. It was in her name, and the signature on the big check looks like the one on her 2011 letter to JPMorgan (my reading). But her statements went to Epstein's New York office and his in-house accountant signed her tax checks. A JPMorgan form from 2005 says Epstein referred her, that its bankers had met with him many times but not yet with her, and that her net worth was $3 million, confirmed by the money already at the bank. HER BEAR STEARNS ACCOUNT AT THE END. In March 2008, as Bear Stearns was collapsing, $3,000,000 (Mar 14) and $3,278,618.74 (Mar 19) came to that JPMorgan account through Mellon Bank from an account in her name. That was her Bear Stearns account being emptied. Her investment statement for March 2008 shows five companies' shares arriving from Bear Stearns Securities Corp. on Mar 26, and another $11,594.87 on Mar 28 sent by the same firm through Mellon Bank for Ghislaine Maxwell (confirmed Dec 28, 2026; it had been my reading). About $3.2M of it was the gifted stock being sold, which leaves about $3M. That wasn't quite the end. In July 2011 $243,242.70 in cash and securities that had cost $439,212.42 reached her JPMorgan investment account from J.P. Morgan Clearing Corp., the name Bear Stearns' clearing firm took in October 2008 (public record). One of the securities was issued in April 2008, so an account there was still in use after the collapse (my reading). WHERE THE $6.28M OF MARCH 2008 WENT (added Dec 26, 2026). On Mar 25, 2008 $6,278,000 went to her own JPMorgan investment account; that account's statement shows it coming in the same day. The account held $6,879,328 at the end of April 2009, most of it in a New York money-market fund. On Aug 13, 2009 $5,226,695.81 moved to a new money-market account in her name, which still held $3,748,973 on Aug 31, 2010. The two biggest withdrawals went through her checking account to places where she kept or invested money: $1M to her own Bank of America account (Sep 2009) and $1M to Sanford C. Bernstein, an investment firm (May 2010). None of that account's statements from September 2009 to August 2010 shows a payment to Epstein. On Sep 24, 2010 Ted Waitt wired $7,211,238 into it, and after that the sums can't be told apart. The account's statements for March to December 2008 were found on Dec 28, 2026, inside a 7,778-page file. They show $200,000 wired to her own Wells Fargo account on Oct 23, 2008. A HEDGE FUND PAYOUT. Buckingham RAF Partners, LP wired her $823,589.82 on Jan 13, 2009 and $91,509.98 on Mar 30, 2009, a 90/10 split that looks like a fund paying out an investor who has left (my reading). When she put money in isn't shown. HER MONEY AFTER 2010 (added Dec 27, 2026). The $2M that went to JPMorgan's Brussels bank in March 2011 and the $1M that went to Sanford C. Bernstein the same month were for accounts in her own name, by her letters to the bank and the statements. Money came back from both. Some cash and shares came back from Brussels in November 2011, and $4,971,970.54 came back from Bernstein in January 2012. $2,556,631.90 had come back from Bank of America in July 2011. On Dec 31, 2012 five accounts in her name at JPMorgan held about $14.5M (this map's sum). The $6.28M of March 2008 and Ted Waitt's $7.2M come to $13.5M, so those two sums could explain most of it (my reading). In March and April 2014 the balances moved to UBS. Her accountants put her net worth at about $20.2M on Jan 1, 2015. In April 2016 she sold the townhouse, and in November 2016 $14.25M went to the Angara Trust. The accountants say that trust was controlled by her husband and her sister. They put the couple's net worth at about $22.5M on Oct 31, 2020, about a third of it already paid to lawyers in advance. Their report was written for her defense lawyers and relied on what she and her husband supplied. It says nothing about where the money first came from. THE EXTRA MONEY AT BERNSTEIN (added Dec 27, 2026). JPMorgan sent Sanford C. Bernstein $3,000,000 for her: $1M each on May 4, 2010, Oct 25, 2010 and Mar 31, 2011. Epstein's in-house accountant sent the bank the October instruction. In January and February 2012 $4,972,118.20 came back, which is $1,972,118.20 more. Her JPMorgan checking statements for every month from December 2005 to February 2012 name no other payment to Bernstein (they don't show who most checks were paid to). It came back as cash; no shares or bonds were transferred. Gains can explain only part of the extra. Even if all $3,000,000 had gone in on the first day, the US stock market's rise to Jan 26, 2012 would have added less than $500,000 (public market data, my sum). So roughly $1.5M or more was paid in from somewhere else, and no released page says where. Her own money at other banks could cover it, with one catch (my reading). By January 2012 about $2.7M she had moved out of JPMorgan hadn't visibly come back: $1,479,719.06 of the $4,500,000 she sent to Bank of America in 2009 and 2010, about $1.06M from Countrywide Bank (after counting $250,000 that came in from her Bank of America and Wells Fargo accounts in January 2008), and $200,000 sent to Wells Fargo in October 2008. Some of it could be in two deposits whose source isn't shown: $833,113.00 on Apr 4, 2008 and $950,097.54 on Feb 4, 2010. Take off only the second and $1,789,026.75 is left, which is enough. Take off both and $955,913.75 is left, about $528,000 too little. An earlier version of this entry missed the first one. RULED OUT: American Express. On Oct 18, 2010 $1,000,000 left in four transfers of $250,000, after American Express test payments. On Apr 5, 2011 $1,004,274.32 came back when a personal savings account at American Express Bank was closed. No payment from Epstein or his companies to Bernstein was found. Statements from Bernstein, Bank of America or Wells Fargo would settle it, and none were found in the release (updated Dec 28, 2026). WHAT JPMORGAN'S FORMS SAY ABOUT HER (added Dec 28, 2026). They don't agree. The 2005 form says she was referred by Epstein, gives her source of wealth as 'Earned' and her work as real estate. A form written after she left says she was 'originally referred to the PB by Jes Staley' and that her wealth was 'inherited from her late father', from trusts Robert Maxwell left. It says she left the bank 'on request of risk committee', that her last accounts closed on Jun 8, 2014, and that the bank therefore couldn't ask her for more information. TWO PAYMENTS THAT WENT STRAIGHT ON (added Dec 28, 2026). Both 2005 payments from Financial Trust left her account within days, in the same amounts. The $139,050 of May 20 went to the United Kingdom on May 23 as 75,000 pounds. The $200,000 of Jul 22 went to Gnat and Company Limited in Hong Kong on Jul 27 (see that entry). TWO BIG DEPOSITS WITH NO NAME (added Dec 28, 2026). Her checking statements list $833,113.00 on Apr 4, 2008 and $950,097.54 on Feb 4, 2010 only as 'Deposit'. Wires on her other statements name the sending bank, so these were probably checks (my reading). Neither amount turns up on any other page in a search of the library, including the released statements of Epstein's own accounts. The second looks like a round $950,000 plus $97.54 of interest, which would fit her own money coming back from another bank. The first is in whole dollars, which fits that less well. Four days after it came in, $409,057 went to a London account in the name of Albany Treasury, which hasn't been identified. In her July 2025 Justice Department interview she called her role that of 'a general manager' of Epstein's homes and said 'I ran all the properties', with the staff and the construction. She said Epstein asked her to stay on and manage them when he went to jail in 2008. In July 1994 she swore a New Mexico State Land Office form that put state grazing land leased for the ranch at $300 an acre. The form had to be filled in by 'a disinterested person', and she gave the address of Epstein's office. By her own account she was paid by him from the early 1990s. The form only had her swear that she had no interest in leasing or buying the land.",
+   "role": "Ran Epstein's homes. On Dec 29, 2021 a federal jury found her guilty of sex trafficking a minor and four related crimes, and on Jun 28, 2022 she was sentenced to 20 years. Namesake of Air Ghislaine Inc. DOJ records list her private pilot certificate (Oct 2007) next to the helicopter nicknamed 'Air Ghislaine 2'. Listed as Director and Treasurer of Financial Trust Company on its FY2003 and FY2004 USVI annual reports, and as a Director on the FY2006 report (dated June 27, 2007). Lived 2000-2016 in the townhouse at 116 E. 65th St., whose holding LLC banked at JPMorgan. Held a JPMorgan Private Bank 'Private Access Checking' account in her own name, mailed c/o New York Strategy Group, 457 Madison Ave., 4th fl. Oct 2007: opened $181,417, deposits $18,929, checks $58,524, electronic withdrawals $62,064, closed $79,758 — same private-bank team and mail drop as the Air Ghislaine account. Ran Ellmax, LLC (see that entry). Amador: $18.3M from FTC account Oct 1999; $5M from Epstein personal account Sept 2002. The 1953 Trust (Aug 8, 2019) left her $10,000,000. FBI forensic accountants' JPMorgan analysis (May 2020, revised June 2021): Epstein entities paid her $25,246,955.30 in 12 transfers from Oct 1999 to Apr 2009 with no repayment identified — $18.3M from Financial Trust (Oct 1999), $5M from Epstein (Sept 2002) and ten smaller transfers. NES LLC paid her 107 times in 2005-2010 ($631,820, marked payroll). She put about $10.0M into Air Ghislaine in 2003-2009, including $7.4M Epstein sent her in June 2007 that went straight to Sikorsky. Round trips: $3M from Freedom Air back to Epstein on Jan 4, 2011, and $10.9M from FSF, LLC on July 28, 2011, almost all returned the same day. The 2021 draft nets everything to $23,179,359.47 in her favour. In Feb 2014 she moved her entities' accounts from JPMorgan to UBS. Epstein's Dec 31, 2004 balance sheet lists 'Due from GM' at $23,707 under 'Loans & Exchanges' (GM being the initials his records use for her, as in a 'JE-GM Cash' petty-cash line). JPMorgan's file of her transfer letters (Dec 2007-Sep 2010) shows Epstein's office handling her banking: several were faxed from New York Strategy Group's line and signed by its accountant. They moved $3.5M to her own Bank of America account in Miami ($500,000 in Mar 2009, $1M in Sep 2009, $2M in Sep 2010; her statement shows another $1M on Sep 27, 2010, so $4.5M in all), $40,000 to her own account at Credit Lyonnais in Paris (2008), $50,000 to Air Ghislaine (Aug 2008) and $255,000 to 116 East 65th St LLC in five transfers (2008-2010). Of the letters read, only one paid a private individual ($500). Her UBS records (Data Set 9) add: $1.8M from Pot & Kettle to Scott Borgerson's GlobalFlows Inc. (Dec 2014), $1M into his CargoMetrics Compass Fund and $2.5M to him (2016), $14.2M plus three account balances into the Angara Trust (Nov 2016), and payments to her lawyers - $247,000 to Haddon, Morgan and Foreman (May 2017) and $100,000 each to that firm and Cohen & Gresser on Aug 2, 2019. Deutsche Bank's 2019 review says Epstein, through Indyke PLLC, paid about $87,000 of her Haddon, Morgan and Foreman bills in 2017-18 (the bank's summary says $87,902; its six lines add up to $87,254). The New Hampshire house where she was arrested was bought for $1,070,750 cash in Dec 2019 by Granite Reality LLC. JPMorgan does not dispute that Epstein introduced and referred her to its Private Bank. In July 2020 the co-executors told federal prosecutors that no distribution had been made to her from Epstein's estate and agreed to give advance notice of any during her criminal case. Her Jun 2007 statement shows the $7.4M of Jun 15, 2007 arrived via Mellon Bank from 'Jeffrey Epstein, St Thomas VI'. Bear Stearns statements show where it began: Financial Trust's account there, then Epstein's own account there, then out by wire, all on the same day. On Jul 28, 2011 she received $10,900,773.48 from FSF LLC via FirstBank Puerto Rico, labelled 'Loan Repayment In Full', and the same day sent $10,491,594.29 of it to Epstein from her money-market account, on her written instruction. She owned 100% of Air Ghislaine / Shmitka Air / Freedom Air International from Dec 15, 1999 until Jul 21, 2011, when she sold the shares to Epstein's FSF, LLC. The Virgin Islands’ expert lists two more payments to her, $139,050 on May 20, 2005 and $200,000 on Jul 22, 2005, from an account other than his personal one. Together they come to $339,050, the same figure Epstein's Feb 28, 2011 valuation carried as a receivable under her name (my reading: the two payments were booked as a loan). The FBI's $25.2M does not include the $7.4M of June 2007 or the $10.9M of July 2011: its table covers only transfers with no onward payment or repayment identified. The $18,300,000 of Oct 19, 1999 came out of $25,000,000 that had reached Financial Trust's account at the start of that month, which had been empty. All of it came from ASW Holdings, a Wexner-affiliated company with Epstein as president. Prosecutors asked JPMorgan about the sending account days before her 2021 trial opened, and the bank named ASW the next day. No file found shows whether the Wexners knew. THE BEAR STEARNS STOCK (Dec 24, 2026). On Oct 24, 2005 Epstein had Financial Trust move 100,000 Bear Stearns shares, worth $10,450,000 that day, into her account at Bear Stearns. His accountants' memos call her 'GM'. Her own statement for August 2006 confirms who that is: it shows 100,000 Bear Stearns shares worth $13,035,000, most of an account worth $14,810,349. She took $272,000 of dividends and sold the shares on Mar 14, 2008, as the bank was failing, for $3,199,974.73. The confirmation is in her name, sent care of Epstein's in-house accountant. The books told two stories. The company recorded a loan to Epstein; she reported the dividends as her own. A memo of September 2008 set out three ways to fix that and noted that he had always treated gifts to her as made 'in contemplation of marriage', so he wouldn't have to amend a gift tax return. They kept it as a loan to him and a gift to her. The FBI's $25.2M comes from JPMorgan records, so it doesn't include this. A TAX LOSS ON BOTH SIDES (my reading). The accountants' 2008 memo put her loss on the sale at $6,906,303 or about $7.25M, depending on how the gift was treated. Her 2015 tax return still carried $6,208,137 of unused long-term losses from earlier years, and $6,119,108 went on to 2016. Her 2017 return shows none left. The return doesn't say where the loss came from, and the 2016 return isn't in the files. Epstein's company meanwhile kept the old stock's cost on the shares that replaced it, and sold them in 2014 for a loss of about $9.4M of its own. The memo itself asked whether a person can give away borrowed stock, and what that does to the other person's loss. No page found shows a tax authority questioning either loss. WHAT SHE TOLD THE JUSTICE DEPARTMENT, AGAINST THE RECORDS (added Dec 26, 2026). In July 2025 she was asked about $30M of transfers. $18.3M, 1999: she said she didn't know what it was. Financial Trust's statement shows it wired to Bear Stearns for her account. $5M, 2002: she didn't remember. The records show Epstein paid it to her. $7.4M, 2007: she said it was probably a helicopter and didn't believe it came into her account. It did reach her JPMorgan account, and $7,352,825 went to Sikorsky within three days. She said she didn't believe any of the money was hers and that his accountants controlled the accounts. Asked what else he had given her, she described Palm Beach houses and two rare Mercedes cars he lent her the money to buy and resell, with 25% to 50% of the profit going back to him. No record of those deals was found. The $10.45M of Bear Stearns stock she received in October 2005 does not come up in either day's transcript. She put her salary at about $25,000 a year at first and about $250,000 at the end; NES's payroll deposits of about $155,000 to $166,000 a year in 2006-2008 fit that as take-home pay (my reading). She also said she wasn't part of his business; Financial Trust's filings listed her as a director and treasurer in its 2003 and 2004 reports. THE HELICOPTER LOANS (added Dec 26, 2026). Epstein's Feb 28, 2011 valuation lists two loans due from her for Sikorsky helicopters, $7,438,791 and $2,330,000. Together they come to $9,768,791. On Jul 28, 2011 she sent him $9,768,791.41, out of the $10.9M his own company FSF had paid her that day. So on his books the helicopter money was a loan, and it was closed out with his money. That mostly supports her answer that the $7.4M was not hers. UNDER OATH IN 2016. In a deposition on Apr 22, 2016 she said the helicopter was his, and that her New York townhouse had been bought with a loan from him that she had paid back. No loan papers or repayment were found; the townhouse cost $4,950,000 in July 2000, less than nine months after the $18.3M, and his balance sheet at the end of 2004 shows only $23,707 due from 'GM'. Asked about gifts over $50,000 since 1999, she could not recollect any. The $10,450,000 of Bear Stearns stock had come in October 2005; she was not asked about it by name. WHERE THE $18.3M WENT is not traced. The only full statement found for her at Bear Stearns, August 2006, shows about $1.8M apart from that stock (see also the March 2008 wires below). WHERE THE $5M WENT (added Dec 26, 2026). Epstein wired it on Sep 18, 2002, by letter of instruction, to her account at Palm Beach National Bank, which Colonial Bank's parent bought that month (public record). On Mar 20, 2003, $3,500,000 went from her Colonial account to a new JPMorgan checking account in her name that had started at zero. No page ties the two sums together, so calling it the same money is my reading. With top-ups from Epstein, the account held $3,419,230.59 at the end of 2004 and $2,756,996.77 a year later. On Jan 3, 2006 a $2,250,000 check to Countrywide Bank cleared, marked 'To open new account'. No Countrywide statements were found, but some of the money came back. Between Nov 9, 2006 and Sep 28, 2007 twelve transfers marked 'CWB', which I read as Countrywide Bank, brought $1,041,594.77 into the same JPMorgan account. With a $100,000 wire and $1,000 added in October 2006, she had sent Countrywide $2,351,000. So about $1.31M, before interest, didn't come back to that account (added Dec 27, 2026). WHO RAN THE ACCOUNT. It was in her name, and the signature on the big check looks like the one on her 2011 letter to JPMorgan (my reading). But her statements went to Epstein's New York office and his in-house accountant signed her tax checks. A JPMorgan form from 2005 says Epstein referred her, that its bankers had met with him many times but not yet with her, and that her net worth was $3 million, confirmed by the money already at the bank. HER BEAR STEARNS ACCOUNT AT THE END. In March 2008, as Bear Stearns was collapsing, $3,000,000 (Mar 14) and $3,278,618.74 (Mar 19) came to that JPMorgan account through Mellon Bank from an account in her name. That was her Bear Stearns account being emptied. Her investment statement for March 2008 shows five companies' shares arriving from Bear Stearns Securities Corp. on Mar 26, and another $11,594.87 on Mar 28 sent by the same firm through Mellon Bank for Ghislaine Maxwell (confirmed Dec 28, 2026; it had been my reading). About $3.2M of it was the gifted stock being sold, which leaves about $3M. That wasn't quite the end. In July 2011 $243,242.70 in cash and securities that had cost $439,212.42 reached her JPMorgan investment account from J.P. Morgan Clearing Corp., the name Bear Stearns' clearing firm took in October 2008 (public record). One of the securities was issued in April 2008, so an account there was still in use after the collapse (my reading). WHERE THE $6.28M OF MARCH 2008 WENT (added Dec 26, 2026). On Mar 25, 2008 $6,278,000 went to her own JPMorgan investment account; that account's statement shows it coming in the same day. The account held $6,879,328 at the end of April 2009, most of it in a New York money-market fund. On Aug 13, 2009 $5,226,695.81 moved to a new money-market account in her name, which still held $3,748,973 on Aug 31, 2010. The two biggest withdrawals went through her checking account to places where she kept or invested money: $1M to her own Bank of America account (Sep 2009) and $1M to Sanford C. Bernstein, an investment firm (May 2010). None of that account's statements from September 2009 to August 2010 shows a payment to Epstein. On Sep 24, 2010 Ted Waitt wired $7,211,238 into it, and after that the sums can't be told apart. The account's statements for March to December 2008 were found on Dec 28, 2026, inside a 7,778-page file. They show $200,000 wired to her own Wells Fargo account on Oct 23, 2008. A HEDGE FUND PAYOUT. Buckingham RAF Partners, LP wired her $823,589.82 on Jan 13, 2009 and $91,509.98 on Mar 30, 2009, a 90/10 split that looks like a fund paying out an investor who has left (my reading). When she put money in isn't shown. HER MONEY AFTER 2010 (added Dec 27, 2026). The $2M that went to JPMorgan's Brussels bank in March 2011 and the $1M that went to Sanford C. Bernstein the same month were for accounts in her own name, by her letters to the bank and the statements. Money came back from both. Some cash and shares came back from Brussels in November 2011, and $4,971,970.54 came back from Bernstein in January 2012. $2,556,631.90 had come back from Bank of America in July 2011. On Dec 31, 2012 five accounts in her name at JPMorgan held about $14.5M (this map's sum). The $6.28M of March 2008 and Ted Waitt's $7.2M come to $13.5M, so those two sums could explain most of it (my reading). In March and April 2014 the balances moved to UBS. Her accountants put her net worth at about $20.2M on Jan 1, 2015. In April 2016 she sold the townhouse, and in November 2016 $14.25M went to the Angara Trust. The accountants say that trust was controlled by her husband and her sister. They put the couple's net worth at about $22.5M on Oct 31, 2020, about a third of it already paid to lawyers in advance. Their report was written for her defense lawyers and relied on what she and her husband supplied. It says nothing about where the money first came from. THE EXTRA MONEY AT BERNSTEIN (added Dec 27, 2026). JPMorgan sent Sanford C. Bernstein $3,000,000 for her: $1M each on May 4, 2010, Oct 25, 2010 and Mar 31, 2011. Epstein's in-house accountant sent the bank the October instruction. In January and February 2012 $4,972,118.20 came back, which is $1,972,118.20 more. Her JPMorgan checking statements for every month from December 2005 to February 2012 name no other payment to Bernstein (they don't show who most checks were paid to). It came back as cash; no shares or bonds were transferred. Gains can explain only part of the extra. Even if all $3,000,000 had gone in on the first day, the US stock market's rise to Jan 26, 2012 would have added less than $500,000 (public market data, my sum). So roughly $1.5M or more was paid in from somewhere else, and no released page says where. Her own money at other banks could cover it, with one catch (my reading). By January 2012 about $2.7M she had moved out of JPMorgan hadn't visibly come back: $1,479,719.06 of the $4,500,000 she sent to Bank of America in 2009 and 2010, about $1.06M from Countrywide Bank (after counting $250,000 that came in from her Bank of America and Wells Fargo accounts in January 2008), and $200,000 sent to Wells Fargo in October 2008. Some of it could be in two deposits whose source isn't shown: $833,113.00 on Apr 4, 2008 and $950,097.54 on Feb 4, 2010. Take off only the second and $1,789,026.75 is left, which is enough. Take off both and $955,913.75 is left, about $528,000 too little. An earlier version of this entry missed the first one. RULED OUT: American Express. On Oct 18, 2010 $1,000,000 left in four transfers of $250,000, after American Express test payments. On Apr 5, 2011 $1,004,274.32 came back when a personal savings account at American Express Bank was closed. No payment from Epstein or his companies to Bernstein was found. Statements from Bernstein, Bank of America or Wells Fargo would settle it, and none were found in the release (updated Dec 28, 2026). WHAT JPMORGAN'S FORMS SAY ABOUT HER (added Dec 28, 2026). They don't agree. The 2005 form says she was referred by Epstein, gives her source of wealth as 'Earned' and her work as real estate. A form written after she left says she was 'originally referred to the PB by Jes Staley' and that her wealth was 'inherited from her late father', from trusts Robert Maxwell left. It says she left the bank 'on request of risk committee', that her last accounts closed on Jun 8, 2014, and that the bank therefore couldn't ask her for more information. TWO PAYMENTS THAT WENT STRAIGHT ON (added Dec 28, 2026). Both 2005 payments from Financial Trust left her account within days, in the same amounts. The $139,050 of May 20 went to the United Kingdom on May 23 as 75,000 pounds. The $200,000 of Jul 22 went to Gnat and Company Limited in Hong Kong on Jul 27 (see that entry). TWO BIG DEPOSITS WITH NO NAME (added Dec 28, 2026). Her checking statements list $833,113.00 on Apr 4, 2008 and $950,097.54 on Feb 4, 2010 only as 'Deposit'. Wires on her other statements name the sending bank, so these were probably checks (my reading). Neither amount turns up on any other page in a search of the library, including the released statements of Epstein's own accounts. The second looks like a round $950,000 plus $97.54 of interest, which would fit her own money coming back from another bank. The first is in whole dollars, which fits that less well. Four days after it came in, $409,057 went to a London account in the name of Albany Treasury, which hasn't been identified. In her July 2025 Justice Department interview she called her role that of 'a general manager' of Epstein's homes and said 'I ran all the properties', with the staff and the construction. She said Epstein asked her to stay on and manage them when he went to jail in 2008. In July 1994 she swore a New Mexico State Land Office form that put state grazing land leased for the ranch at $300 an acre. The form had to be filled in by 'a disinterested person', and she gave the address of Epstein's office. By her own account she was paid by him from the early 1990s. The form only had her swear that she had no interest in leasing or buying the land. HER ACCESS TO HIS ACCOUNTS (added Dec 29, 2026). She could sign alone on Epstein's own JPMorgan checking account: hers is the only signature on one of its cards, which has no date. In October 2004 he gave her a power of attorney to see his balances, get his mail and move money between accounts in his name. She was treasurer and a signer for JEGE, Inc. and Hyperion Air, Inc., two of his aircraft companies, had power of attorney for NES, LLC and was secretary of the C.O.U.Q. Foundation. It ended on Feb 10, 2011, when his accountant and Epstein himself told JPMorgan to take her off the accounts. Neither letter says why. THE CHECKS SHE SIGNED. At least 405 of NES, LLC's checks from September 2003 to July 2007 have her signature, matched by eye to her bank cards. They add up to $387,559.44 and were mostly bills: $130,986.85 to Con Edison, $40,920 of rent on two apartments at 301 East 66th Street, and phone, cable, car service, repair and security companies. Two of $8,139.63 went to N.A. Property, Leslie Wexner's real estate company, and don't say what for. The four checks found from Epstein's own account in 2005 and 2006, $40,000 each in cash, were signed by his accountant, not by her. No wire she ordered from one of his accounts has been found. WHO SIGNED FOR HER. At her trial a JPMorgan banker agreed that checks from her own account appeared to be signed by Epstein's accountant. In her 2025 interview her lawyer said the company Air Ghislaine 'had nothing to do with her' and that no signatures would show it did; JPMorgan's file has a signature card for it that she signed as president. THE LAWSUIT. In March 2020 she sued the estate and NES to make them pay her legal bills. She says Epstein promised many times to support her. Her lawyers' first letter mentioned only an 'oral promise'.",
    "conf": "court",
    "src": [
     "S45",
@@ -19967,7 +20112,23 @@
     "S2929",
     "S2939",
     "S2940",
-    "S3499"
+    "S3499",
+    "S3542",
+    "S3543",
+    "S3521",
+    "S3522",
+    "S3523",
+    "S3524",
+    "S3525",
+    "S3526",
+    "S3527",
+    "S3528",
+    "S3529",
+    "S3541",
+    "S3544",
+    "S3545",
+    "S3546",
+    "S3547"
    ]
   },
   {
@@ -20282,7 +20443,7 @@
    "label": "301 E. 66th St., New York",
    "cat": "asset",
    "jur": "New York",
-   "role": "Manhattan building used as Darren Indyke's office address (Suite 10B): mailing address for New York Strategy Group LLC (2011) and the 2007 Insurance Trust #3 (2012). Epstein's personal account paid 301 66 Owners Corp $168,607 in April 2010 (monthly charges, taxes and electric) and $50,000 in April 2013 (rent for two apartments). Deutsche Bank's 2019 timeline lists ten payments to 301/66 Owners Corp, $1,546,124 in all: four from Epstein's own account ($319,279, Apr 2014 to Jan 2015) and six from NES, LLC ($1,226,845, Mar 2015 to Feb 2019). Corrected Dec 23, 2026: this entry used to say eleven payments and $1,561,424, all from Epstein; the eleventh, $15,300, went to a different payee. The bank describes the corporation, citing Crain's, as an affiliate of Ossa Properties, owned by Epstein's brother. Rent-portal emails from the corporation (2017-18) confirm these were rent payments for apartments on Epstein's side. City housing data lists Ossa Properties as the building's corporate owner (secondary).",
+   "role": "Manhattan building used as Darren Indyke's office address (Suite 10B): mailing address for New York Strategy Group LLC (2011) and the 2007 Insurance Trust #3 (2012). Epstein's personal account paid 301 66 Owners Corp $168,607 in April 2010 (monthly charges, taxes and electric) and $50,000 in April 2013 (rent for two apartments). Deutsche Bank's 2019 timeline lists ten payments to 301/66 Owners Corp, $1,546,124 in all: four from Epstein's own account ($319,279, Apr 2014 to Jan 2015) and six from NES, LLC ($1,226,845, Mar 2015 to Feb 2019). Corrected Dec 23, 2026: this entry used to say eleven payments and $1,561,424, all from Epstein; the eleventh, $15,300, went to a different payee. The bank describes the corporation, citing Crain's, as an affiliate of Ossa Properties, owned by Epstein's brother. Rent-portal emails from the corporation (2017-18) confirm these were rent payments for apartments on Epstein's side. City housing data lists Ossa Properties as the building's corporate owner (secondary). Earlier rent: 16 NES checks that Ghislaine Maxwell signed between October 2003 and January 2007 paid 301/66 Owners Corp $40,920 for two apartments. NES paid more than that, since Epstein's accountant signed other checks (added Dec 29, 2026).",
    "conf": "court",
    "src": [
     "S32",
@@ -20292,7 +20453,9 @@
     "S268",
     "S497",
     "S520",
-    "S525"
+    "S525",
+    "S3538",
+    "S3529"
    ]
   },
   {
@@ -20607,7 +20770,7 @@
    "label": "N A Property Inc (The New Albany Co.)",
    "cat": "external",
    "jur": "Ohio",
-   "role": "Doing business as 'The New Albany' company, New Albany, OH 43054 (6525 West Campus Oval) — Les Wexner's real-estate company, of which Epstein signed the 1998 incorporation papers as president. Paid New York Strategy Group $150,000 'fees' repeatedly in 2004-2007+; also had its own JPMorgan account screened in the Epstein relationship. JPMorgan's wire search of New York Strategy Group's account shows nine of these $150,000 'FEE' transfers in 2007 alone - $1.35M from Jan 2 to Nov 13, 2007. Two of them (Oct 4 and Nov 13) came after Epstein left N.A. Property and his other Wexner roles in September 2007, and the Nov 13 payment arrived while Financial Trust was already sending 'returned fees' to Wexner trusts. NYSG's own statements show the payments went on after that: $150,000 on Dec 7, 2007, on Jan 14, 2008 and on Apr 8, 2008 (labelled 'March Fee'), plus an earlier $300,000 'partial fee' on Jan 30, 2006. No later fee is visible, though the pages for May and June 2008 are incomplete. Epstein's personal account also paid N A Property: six small book transfers, $23,195.50 in all, from Feb 28 to Sep 24, 2007, each marked as reimbursement for Sprint data services (Sept 2006 to Sept 2007). The Virgin Islands’ expert counted five, $22,327.91; the sixth is $867.59 on Sep 24, 2007.",
+   "role": "Doing business as 'The New Albany' company, New Albany, OH 43054 (6525 West Campus Oval) — Les Wexner's real-estate company, of which Epstein signed the 1998 incorporation papers as president. Paid New York Strategy Group $150,000 'fees' repeatedly in 2004-2007+; also had its own JPMorgan account screened in the Epstein relationship. JPMorgan's wire search of New York Strategy Group's account shows nine of these $150,000 'FEE' transfers in 2007 alone - $1.35M from Jan 2 to Nov 13, 2007. Two of them (Oct 4 and Nov 13) came after Epstein left N.A. Property and his other Wexner roles in September 2007, and the Nov 13 payment arrived while Financial Trust was already sending 'returned fees' to Wexner trusts. NYSG's own statements show the payments went on after that: $150,000 on Dec 7, 2007, on Jan 14, 2008 and on Apr 8, 2008 (labelled 'March Fee'), plus an earlier $300,000 'partial fee' on Jan 30, 2006. No later fee is visible, though the pages for May and June 2008 are incomplete. Epstein's personal account also paid N A Property: six small book transfers, $23,195.50 in all, from Feb 28 to Sep 24, 2007, each marked as reimbursement for Sprint data services (Sept 2006 to Sept 2007). The Virgin Islands’ expert counted five, $22,327.91; the sixth is $867.59 on Sep 24, 2007. NES, LLC, one of Epstein's companies, sent it two checks of $8,139.63, paid Apr 22 and May 31, 2005 and marked 'April 2005' and 'May 2005'. Ghislaine Maxwell signed both. They don't say what they were for (added Dec 29, 2026).",
    "conf": "court",
    "src": [
     "S93",
@@ -20625,7 +20788,9 @@
     "S1678",
     "S2213",
     "S1307",
-    "S1311"
+    "S1311",
+    "S3530",
+    "S3531"
    ]
   },
   {
@@ -46529,6 +46694,112 @@
     "S2942"
    ],
    2010
+  ],
+  [
+   "maxwell",
+   "JE",
+   "'a general manager' of his homes, by her own account",
+   "officer",
+   [
+    "S2872"
+   ]
+  ],
+  [
+   "maxwell",
+   "JE",
+   "could sign alone on his JPMorgan checking until Feb 2011; power of attorney (Oct 2004)",
+   "bank",
+   [
+    "S3521",
+    "S3522",
+    "S3523",
+    "S3527"
+   ],
+   2004
+  ],
+  [
+   "maxwell",
+   "jege",
+   "treasurer; could sign alone on its account (Sep 2006 to Feb 2011)",
+   "officer",
+   [
+    "S3525",
+    "S3523"
+   ],
+   2006
+  ],
+  [
+   "maxwell",
+   "hyperioninc",
+   "treasurer; signer on its account until Feb 2011",
+   "officer",
+   [
+    "S3526",
+    "S3523"
+   ],
+   2011
+  ],
+  [
+   "maxwell",
+   "couq",
+   "secretary, on JPMorgan's 2007 account list",
+   "officer",
+   [
+    "S3527"
+   ],
+   2007
+  ],
+  [
+   "maxwell",
+   "nes",
+   "signed at least 405 of its checks, $387,559 (2003-07); power of attorney until Feb 2011",
+   "bank",
+   [
+    "S3529",
+    "S3527",
+    "S3524"
+   ],
+   2003
+  ],
+  [
+   "nes",
+   "e66",
+   "$40,920 of rent in 16 checks Maxwell signed (2003-07)",
+   "money",
+   [
+    "S3532",
+    "S3533",
+    "S3534",
+    "S3535",
+    "S3536",
+    "S3537",
+    "S3538",
+    "S3539",
+    "S3540"
+   ],
+   2003
+  ],
+  [
+   "nes",
+   "naprop",
+   "two checks of $8,139.63 (Apr and May 2005); purpose not shown",
+   "money",
+   [
+    "S3530",
+    "S3531"
+   ],
+   2005
+  ],
+  [
+   "maxwell",
+   "estate",
+   "suing it to pay her legal bills (filed Mar 2020)",
+   "legal",
+   [
+    "S3545",
+    "S3546"
+   ],
+   2020
   ]
  ],
  "events": [
@@ -55945,6 +56216,82 @@
    "src": [
     "S3518",
     "S3519"
+   ]
+  },
+  {
+   "date": "2004-10-12",
+   "year": 2004,
+   "t": "Epstein gives Maxwell a power of attorney over his bank accounts",
+   "d": "The JPMorgan form lets her get information on his accounts, move money between accounts in his name and receive his mail. By then she was already signing checks for his company NES. No wire she ordered from one of his accounts has been found.",
+   "ids": [
+    "maxwell",
+    "JE",
+    "jpm"
+   ],
+   "src": [
+    "S3522"
+   ]
+  },
+  {
+   "date": "2011-02-10",
+   "year": 2011,
+   "t": "Maxwell is taken off Epstein's accounts",
+   "d": "Epstein's accountant asks JPMorgan to remove her from his own account, Hyperion Air and JEGE. Epstein removes her from NES himself. Neither letter gives a reason. By her account her pay had stopped in 2009.",
+   "ids": [
+    "maxwell",
+    "JE",
+    "nes",
+    "jege",
+    "hyperioninc",
+    "jpm"
+   ],
+   "src": [
+    "S3523",
+    "S3524",
+    "S2872"
+   ]
+  },
+  {
+   "date": "2020-03",
+   "year": 2020,
+   "t": "Maxwell sues Epstein's estate",
+   "d": "She asks a Virgin Islands court to make the estate and NES, LLC pay her legal bills and security costs, saying Epstein promised many times to support her. In November 2019 her lawyers had written to the executors of an 'oral promise'.",
+   "ids": [
+    "maxwell",
+    "estate",
+    "nes",
+    "indyke",
+    "kahn"
+   ],
+   "src": [
+    "S3545",
+    "S3546"
+   ]
+  },
+  {
+   "date": "2021-12-29",
+   "year": 2021,
+   "t": "A jury convicts Maxwell",
+   "d": "A federal jury in New York finds her guilty of sex trafficking a minor and four related crimes, and clears her of a sixth count.",
+   "ids": [
+    "maxwell"
+   ],
+   "src": [
+    "S3543"
+   ]
+  },
+  {
+   "date": "2022-06-28",
+   "year": 2022,
+   "t": "Maxwell is sentenced to 20 years",
+   "d": "The judge adds a $750,000 fine, the most she could give, and counts the $10 million Epstein left Maxwell in his last trust. Maxwell's lawyer says she has received none of it. An appeals court upheld the conviction and sentence on Sep 17, 2024.",
+   "ids": [
+    "maxwell",
+    "t1953"
+   ],
+   "src": [
+    "S3542",
+    "S3543"
    ]
   }
  ],
@@ -106088,6 +106435,186 @@
    "src": [
     "S817",
     "S847"
+   ]
+  },
+  {
+   "from": "nes",
+   "to": "e66",
+   "amt": 2800,
+   "date": "2003-10-20",
+   "t": "Check no. 20420 from NES, LLC to 301/66 Owners Corp for apartment rent, signed by Ghislaine Maxwell; the date is when the bank paid it. Read on the page image.",
+   "src": [
+    "S3532"
+   ]
+  },
+  {
+   "from": "nes",
+   "to": "e66",
+   "amt": 2000,
+   "date": "2003-12-08",
+   "t": "Check no. 20534 from NES, LLC to 301/66 Owners Corp for apartment rent, signed by Ghislaine Maxwell; the date is when the bank paid it. Read on the page image.",
+   "src": [
+    "S3533"
+   ]
+  },
+  {
+   "from": "nes",
+   "to": "e66",
+   "amt": 2000,
+   "date": "2004-02-17",
+   "t": "Check no. 20682 from NES, LLC to 301/66 Owners Corp for apartment rent, signed by Ghislaine Maxwell; the date is when the bank paid it. Read on the page image.",
+   "src": [
+    "S3534"
+   ]
+  },
+  {
+   "from": "nes",
+   "to": "e66",
+   "amt": 2800,
+   "date": "2004-02-17",
+   "t": "Check no. 20683 from NES, LLC to 301/66 Owners Corp for apartment rent, signed by Ghislaine Maxwell; the date is when the bank paid it. Read on the page image.",
+   "src": [
+    "S3534"
+   ]
+  },
+  {
+   "from": "nes",
+   "to": "e66",
+   "amt": 2000,
+   "date": "2005-02-23",
+   "t": "Check no. 21512 from NES, LLC to 301/66 Owners Corp for apartment rent, signed by Ghislaine Maxwell; the date is when the bank paid it. Read on the page image.",
+   "src": [
+    "S3535"
+   ]
+  },
+  {
+   "from": "nes",
+   "to": "e66",
+   "amt": 2800,
+   "date": "2005-02-23",
+   "t": "Check no. 21513 from NES, LLC to 301/66 Owners Corp for apartment rent, signed by Ghislaine Maxwell; the date is when the bank paid it. Read on the page image.",
+   "src": [
+    "S3535"
+   ]
+  },
+  {
+   "from": "nes",
+   "to": "e66",
+   "amt": 2000,
+   "date": "2005-03-21",
+   "t": "Check no. 21550 from NES, LLC to 301/66 Owners Corp for apartment rent, signed by Ghislaine Maxwell; the date is when the bank paid it. Read on the page image.",
+   "src": [
+    "S3536"
+   ]
+  },
+  {
+   "from": "nes",
+   "to": "e66",
+   "amt": 2800,
+   "date": "2005-03-21",
+   "t": "Check no. 21551 from NES, LLC to 301/66 Owners Corp for apartment rent, signed by Ghislaine Maxwell; the date is when the bank paid it. Read on the page image.",
+   "src": [
+    "S3536"
+   ]
+  },
+  {
+   "from": "nes",
+   "to": "e66",
+   "amt": 2000,
+   "date": "2005-06-15",
+   "t": "Check no. 21758 from NES, LLC to 301/66 Owners Corp for apartment rent, signed by Ghislaine Maxwell; the date is when the bank paid it. Read on the page image.",
+   "src": [
+    "S3537"
+   ]
+  },
+  {
+   "from": "nes",
+   "to": "e66",
+   "amt": 2800,
+   "date": "2005-06-15",
+   "t": "Check no. 21759 from NES, LLC to 301/66 Owners Corp for apartment rent, signed by Ghislaine Maxwell; the date is when the bank paid it. Read on the page image.",
+   "src": [
+    "S3537"
+   ]
+  },
+  {
+   "from": "nes",
+   "to": "e66",
+   "amt": 2000,
+   "date": "2005-12-19",
+   "t": "Check no. 22179 from NES, LLC to 301/66 Owners Corp for apartment rent, signed by Ghislaine Maxwell; the date is when the bank paid it. Read on the page image.",
+   "src": [
+    "S3538"
+   ]
+  },
+  {
+   "from": "nes",
+   "to": "e66",
+   "amt": 2800,
+   "date": "2005-12-19",
+   "t": "Check no. 22180 from NES, LLC to 301/66 Owners Corp for apartment rent, signed by Ghislaine Maxwell; the date is when the bank paid it. Read on the page image.",
+   "src": [
+    "S3538"
+   ]
+  },
+  {
+   "from": "nes",
+   "to": "e66",
+   "amt": 2000,
+   "date": "2006-12-15",
+   "t": "Check no. 22948 from NES, LLC to 301/66 Owners Corp for apartment rent, signed by Ghislaine Maxwell; the date is when the bank paid it. Read on the page image.",
+   "src": [
+    "S3539"
+   ]
+  },
+  {
+   "from": "nes",
+   "to": "e66",
+   "amt": 2800,
+   "date": "2006-12-18",
+   "t": "Check no. 22949 from NES, LLC to 301/66 Owners Corp for apartment rent, signed by Ghislaine Maxwell; the date is when the bank paid it. Read on the page image.",
+   "src": [
+    "S3539"
+   ]
+  },
+  {
+   "from": "nes",
+   "to": "e66",
+   "amt": 5320,
+   "date": "2007-01-16",
+   "t": "Check no. 23054 from NES, LLC to 301/66 Owners Corp for apartment rent, signed by Ghislaine Maxwell; the date is when the bank paid it. Read on the page image.",
+   "src": [
+    "S3540"
+   ]
+  },
+  {
+   "from": "nes",
+   "to": "e66",
+   "amt": 2000,
+   "date": "2007-01-16",
+   "t": "Check no. 23055 from NES, LLC to 301/66 Owners Corp for apartment rent, signed by Ghislaine Maxwell; the date is when the bank paid it. Read on the page image.",
+   "src": [
+    "S3540"
+   ]
+  },
+  {
+   "from": "nes",
+   "to": "naprop",
+   "amt": 8139.63,
+   "date": "2005-04-22",
+   "t": "Check no. 21656 from NES, LLC to N.A. Property, Inc., marked 'April 2005' and signed by Ghislaine Maxwell; it doesn't say what for. Read on the page image.",
+   "src": [
+    "S3530"
+   ]
+  },
+  {
+   "from": "nes",
+   "to": "naprop",
+   "amt": 8139.63,
+   "date": "2005-05-31",
+   "t": "Check no. 21738 from NES, LLC to N.A. Property, Inc., marked 'May 2005' and signed by Ghislaine Maxwell; it doesn't say what for. Read on the page image.",
+   "src": [
+    "S3531"
    ]
   }
  ],

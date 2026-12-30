@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "sources": {
   "S1": {
    "t": "USVI v. Estate of Epstein, Second Amended Complaint (ST-20-CV-014)",
@@ -2027,7 +2027,7 @@
    "k": "news"
   },
   "S406": {
-   "t": "JPMorgan wire search (request Feb 14, 2020, period Jan 2007-Nov 2019) for a New York Strategy Group LLC account: nine $150,000 book transfers labelled 'FEE' (one 'MARCH FEE') from N A Property Inc, doing business as The New Albany Investment Co., New Albany, Ohio, on Jan 2, Apr 3, May 1, Jun 4, Jul 6, Aug 1, Sep 4, Oct 4 and Nov 13, 2007; then $150,000 moved to NYSG's own Commerce Bank account on Dec 4, 2007 (EFTA01577509)",
+   "t": "JPMorgan wire search (request Feb 14, 2020, period Jan 2007-Nov 2019) for New York Strategy Group LLC's accounts: fifteen $150,000 book transfers from N A Property Inc, doing business as The New Albany Investment Co., New Albany, Ohio, $2,250,000 in all. Twelve in 2007: Jan 2, Feb 1, Mar 1, Apr 3, May 1, Jun 4, Jul 6, Aug 1, Sep 4, Oct 4, Nov 13 and Dec 7; three in 2008: Jan 14, Feb 7 and Apr 8. All but the Feb 1, 2007 one ('REIMB FOR SERVICES') are marked as a fee. Also $150,000 moved to NYSG's own Commerce Bank account on Dec 4, 2007 (EFTA01577509)",
    "u": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01577509.pdf",
    "k": "court"
   },
@@ -17720,6 +17720,91 @@
    "t": "Justice Department interview of Ghislaine Maxwell, day two, Jul 25, 2025 (EFTA02847046), page 20: her lawyer says the company Air Ghislaine 'had nothing to do with her' and that there would be no signatures to show it did",
    "u": "https://www.justice.gov/epstein/files/Prior%20DOJ%20Disclosures/Maxwell%20Proffer/EFTA02847046.pdf#page=20",
    "k": "court"
+  },
+  "S3548": {
+   "t": "The same JPMorgan wire search, page 3 (EFTA01577509): the $150,000 fee of Jan 14, 2008 is marked 'APP: ASW'; those of Feb 7 and Apr 8, 2008 are marked 'APP: DH'",
+   "u": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01577509.pdf#page=3",
+   "k": "court"
+  },
+  "S3549": {
+   "t": "JPMorgan file note on Epstein (EFTA01480926): 'Mr. Wexner terminated his relationship with Epstein in 02/2008'",
+   "u": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01480926.pdf",
+   "k": "court"
+  },
+  "S3550": {
+   "t": "Last page of the Nov 11, 1998 agreement selling the 9 East 71st Street house to NES, LLC (in EFTA00313015, page 2): a signature over each man's name, and nothing saying anyone signed for Leslie Wexner. Checked on the page image",
+   "u": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00313015.pdf#page=2",
+   "k": "court"
+  },
+  "S3551": {
+   "t": "Aug 23, 1989 nominee agreement for the 9 East 71st Street house (in EFTA00313015, page 9): two other men sign for Leslie Wexner, each as 'attorney in fact'",
+   "u": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00313015.pdf#page=9",
+   "k": "court"
+  },
+  "S3552": {
+   "t": "Signature page of the Wexner Children's Trust agreement of Feb 25, 1998 (EFTA01480437): Epstein signs on Wexner's line, 'By: Jeffrey E. Epstein, as attorney-in-fact'",
+   "u": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01480437.pdf",
+   "k": "court"
+  },
+  "S3553": {
+   "t": "Check pictures in NES, LLC's JPMorgan statements (page shown: EFTA01496698, Sep 2003): eighteen checks to N.A. Property, Inc., Sep 2003 to Oct 2005, $133,020.51 in all, the first for $6,558.36 paid Sep 26, 2003 and marked 'September 2003'. Read on the page images",
+   "u": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01496698.pdf",
+   "k": "court"
+  },
+  "S3554": {
+   "t": "NES, LLC's JPMorgan statement (EFTA01497367): check no. 22129 to N.A. Property, Inc., New Albany, Ohio, $10,681.87, paid 2005-11-21, marked 'November 2005'. Read on the page image",
+   "u": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01497367.pdf",
+   "k": "court"
+  },
+  "S3555": {
+   "t": "NES, LLC's JPMorgan statement (EFTA01497389): check no. 22187 to N.A. Property, Inc., New Albany, Ohio, $10,957.64, paid 2005-12-19, marked 'December 2005'. Read on the page image",
+   "u": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01497389.pdf",
+   "k": "court"
+  },
+  "S3556": {
+   "t": "NES, LLC's JPMorgan statement (EFTA01497440): check no. 22314 to N.A. Property, Inc., New Albany, Ohio, $12,041.51, paid 2006-02-17, marked 'February 2006'. Read on the page image",
+   "u": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01497440.pdf",
+   "k": "court"
+  },
+  "S3557": {
+   "t": "NES, LLC's JPMorgan statement (EFTA01497473): check no. 22376 to N.A. Property, Inc., New Albany, Ohio, $10,839.06, paid 2006-03-13, marked 'March 2006'. Read on the page image",
+   "u": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01497473.pdf",
+   "k": "court"
+  },
+  "S3558": {
+   "t": "NES, LLC's JPMorgan statement (EFTA01497498): check no. 22463 to N.A. Property, Inc., New Albany, Ohio, $11,041.74, paid 2006-04-24, marked 'April 2006'. Read on the page image",
+   "u": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01497498.pdf",
+   "k": "court"
+  },
+  "S3559": {
+   "t": "NES, LLC's JPMorgan statement (EFTA01497528): check no. 22511 to N.A. Property, Inc., New Albany, Ohio, $12,885.22, paid 2006-05-16, marked 'May 2006'. Read on the page image",
+   "u": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01497528.pdf",
+   "k": "court"
+  },
+  "S3560": {
+   "t": "NES, LLC's JPMorgan statement (EFTA01497553): check no. 22571 to N.A. Property, Inc., New Albany, Ohio, $11,467.05, paid 2006-06-16, marked 'June 2006'. Read on the page image",
+   "u": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01497553.pdf",
+   "k": "court"
+  },
+  "S3561": {
+   "t": "NES, LLC's JPMorgan statement (EFTA01497580): check no. 22654 to N.A. Property, Inc., New Albany, Ohio, $11,034.95, paid 2006-07-21, marked 'July 2006'. Read on the page image",
+   "u": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01497580.pdf",
+   "k": "court"
+  },
+  "S3562": {
+   "t": "NES, LLC's JPMorgan statement (EFTA01497629): check no. 22819 to N.A. Property, Inc., New Albany, Ohio, $14,120.36, paid 2006-09-26, marked 'September 2006'. Read on the page image",
+   "u": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01497629.pdf",
+   "k": "court"
+  },
+  "S3563": {
+   "t": "NES, LLC's JPMorgan statement (EFTA01497846): a check, number blacked out, to N.A. Property, Inc., New Albany, Ohio, $9,652.54, paid 2007-07-11, the memo line blacked out. Read on the page image",
+   "u": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01497846.pdf",
+   "k": "court"
+  },
+  "S3564": {
+   "t": "Check pictures in NES, LLC's JPMorgan statements, Oct 2006 to Jun 2007 (seven more checks to N.A. Property, Inc.; the page shown is EFTA01497846, Jul 2007, because the other pages also name a private person). Read on the page images",
+   "u": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01497846.pdf",
+   "k": "court"
   }
  },
  "nodes": [
@@ -18900,7 +18985,7 @@
    "label": "Nine East 71st Street Corp.",
    "cat": "property",
    "jur": "New York",
-   "role": "Defendant in Doe 17. Reported as a no-activity entity sitting under NES. Epstein's files hold 'Leslie H. Wexner sale of Nine East 71st Street Corporation to NES, LLC'. Sale binder: nominee agreement, promissory note, guaranty, stock power, assignment and assumption agreement, NES articles, Wexner's resignation as director, general ledger as of 9/30/98. The purchase agreement in the library is dated Nov 11, 1998: Wexner sells NES, LLC the corporation's shares, his beneficial interest in the house and its contents for $20,000,000, half at closing and half by a note due Dec 31, 1999 at 4.5% interest, guaranteed by Epstein personally. An affiliate of NES was already the tenant. Wexner's notices go to a Vorys partner and NES's to Darren Indyke. The copy stops before the signature page. WAS IT TRADED FOR FEES? (added Dec 26, 2026). In July 2025 Ghislaine Maxwell guessed that Wexner gave up the house against fees he owed Epstein, and said she wasn't sure. The sale papers point the other way: the $10,000,000 note was due on Dec 31, 1999 and had a 'No Off-Set' clause, so nothing owed the other way could be taken off it. No record of the closing payment or of the note being paid was found. Financial Trust's JPMorgan account paid out $24,100,000 in 1999, all of it to Maxwell or to its own Bear Stearns account, and $3,085,000 in the first five months of 2000. Epstein's own account there made no transfers out in 1999. By Dec 31, 2004 his balance sheet listed no debt to Wexner and carried NES at $22,393,688. That fits a note that was paid or cancelled, and does not show which. His Bear Stearns, Citibank and Palm Beach statements for that winter were not found.",
+   "role": "Defendant in Doe 17. Reported as a no-activity entity sitting under NES. Epstein's files hold 'Leslie H. Wexner sale of Nine East 71st Street Corporation to NES, LLC'. Sale binder: nominee agreement, promissory note, guaranty, stock power, assignment and assumption agreement, NES articles, Wexner's resignation as director, general ledger as of 9/30/98. The purchase agreement in the library is dated Nov 11, 1998: Wexner sells NES, LLC the corporation's shares, his beneficial interest in the house and its contents for $20,000,000, half at closing and half by a note due Dec 31, 1999 at 4.5% interest, guaranteed by Epstein personally. An affiliate of NES was already the tenant. Wexner's notices go to a Vorys partner and NES's to Darren Indyke. That copy stops before the signature page. Another copy has it, with a signature over each man's name and nothing saying anyone signed for Wexner (added Dec 30, 2026). In 1989 two other men had signed for him, as attorneys-in-fact, on a paper about the house. WAS IT TRADED FOR FEES? (added Dec 26, 2026). In July 2025 Ghislaine Maxwell guessed that Wexner gave up the house against fees he owed Epstein, and said she wasn't sure. The sale papers point the other way: the $10,000,000 note was due on Dec 31, 1999 and had a 'No Off-Set' clause, so nothing owed the other way could be taken off it. No record of the closing payment or of the note being paid was found. Financial Trust's JPMorgan account paid out $24,100,000 in 1999, all of it to Maxwell or to its own Bear Stearns account, and $3,085,000 in the first five months of 2000. Epstein's own account there made no transfers out in 1999. By Dec 31, 2004 his balance sheet listed no debt to Wexner and carried NES at $22,393,688. That fits a note that was paid or cancelled, and does not show which. His Bear Stearns, Citibank and Palm Beach statements for that winter were not found.",
    "conf": "court",
    "src": [
     "S3",
@@ -18913,7 +18998,9 @@
     "S2341",
     "S2877",
     "S2878",
-    "S258"
+    "S258",
+    "S3550",
+    "S3551"
    ]
   },
   {
@@ -19971,7 +20058,7 @@
    "cat": "finance",
    "jur": "New York",
    "formed": "by 2001",
-   "role": "Mailing address (c/o) for Air Ghislaine. JPMorgan Private Bank checking and money-market accounts 2004-2011 at 457 Madison Ave, 4th fl. A May 2006 statement shows a transfer involving a Jeffrey E Epstein account; statements addressed attn Darren K. Indyke from at least May 2009 (business checking plus a business money market account) through 2011. Also the 'care of' mailing address for Ghislaine Maxwell's personal JPMorgan checking account (2007). Its statements 2004-2007+ show repeated $150,000 book transfers labelled 'FEE', 'MARCH FEE' or 'REIMB FOR SERVICES' from N A Property Inc of New Albany, Ohio (plus a $275,000 Fedwire in Dec 2004), and ADP payroll — i.e. NYSG ran payroll and was paid fees by a Wexner-linked company; FedEx logs show NYSG LLC at 457 Madison shipping to N A Property at 6525 West Campus Oval, New Albany. Amador Exh. E: possibly linked to Epstein's in-house accountant. Sold by Epstein to Darren K. Indyke — sale agreement, pledge agreement and secured non-recourse promissory note (filed under 'WCTII'). Funding schedule: Indyke bought the majority with a non-recourse loan from the Wexner Children's Trust II; on Nov 6, 2007 FTC sent $3,458,416.55 to Indyke's attorney trust account to pay that note off (booked as a loan receivable from Indyke); Epstein advanced $4.27M to run NYSG Apr 2006–Oct 2008; a $1.135M officer's loan from NYSG to Indyke. Epstein's 2004 balance sheet lists $723,125 due from it. A second checking account in Epstein's own name was mailed care of NYSG at 457 Madison (the Virgin Islands expert’s '#0663', titled Jeffrey E. Epstein/New York Strategy Group LLC); it is Epstein's account, not NYSG's. Its May 2007 statement shows about $500,000 in and $525,000 out in one month, almost all of it numbered checks (the statement doesn't show payees) plus ADP payroll fees and payroll taxes, topped up by internal transfers of $100,000 and $250,000 from another account. Deutsche Bank's Oct 2013 KYC records it as a single-member LLC owned by Darren K. Indyke, formed Jan 13, 2000 and based at 575 Lexington Ave., described as a private LLC for Indyke's personal investments. JPMorgan's 2020 wire searches of its two accounts show nine $150,000 'FEE' transfers from N A Property in 2007 ($1.35M, Jan 2-Nov 13), a $75,000 transfer labelled 'CONSULTANT' from Leslie H. Wexner's personal asset account (Jul 18, 2007), $76,495 from Ethos Capital Management Inc. (Feb 17, 2010, no purpose stated), and $150,000 moved to its own Commerce Bank account on Dec 4, 2007. A Highbridge-side check register shows a $5,000,000 check to it on Jan 3, 2005, memo 'M & A advice', a week after Highbridge's $15,000,000 'merger & acquisition' fee to Financial Trust. Transfers from Epstein, one by one: his statements and NYSG's own show 22 transfers, $9,730,000. Five came in 2003-04: a $2,400,000 book transfer on Mar 18, 2003, then $500,000 (May 28, 2003), $500,000 (Jul 14, 2003; my reading), $1,000,000 (Oct 16, 2003) and $680,000 (Jun 24, 2004) into its money market account. Then 17 operating transfers, $4,650,000, ran from Apr 10, 2006 to Oct 15, 2008, the same first and last dates as the funding schedule. The schedule's $4,273,011.29 is a balance and is $376,988.71 lower; repayments would explain the gap (my reading). The Virgin Islands’ expert counted 26 transfers, $10,830,000, so 4 transfers, $1,100,000, are not found. Money also came back: NYSG's money market account sent $2,011,817.01 to Epstein's account on Oct 6, 2004 and $723,125 on Jan 20, 2005, the amount his 2004 balance sheet lists as due from it. On the day the $1,000,000 arrived (Oct 16, 2003), NYSG paid $200,000 to Darren Indyke and $500,000 to the man the funding schedule names as the seller of its majority interest. N A Property's $150,000 fees went on into 2008 (Dec 7, 2007, Jan 14 and Apr 8, 2008). Epstein's last transfer came on Oct 15, 2008; HBRK Associates' first came on Nov 17, 2008. The $2,011,817.01 that NYSG sent Epstein in October 2004 had reached it five weeks earlier: on Aug 30, 2004 its money market account took in $1,656,773.01 by book transfer from an account titled '04-10846 EMMC Inc Debtor' and $600,000 by wire through Citibank. The statement doesn't say what the money was for. In May 2014 it was a stop on the way back for the Indyke house gift: $600,000 came in from Darren Indyke and his wife on May 21 (a 'loan repayment' in Deutsche Bank's file), and $760,000 went to Epstein on May 22.",
+   "role": "Mailing address (c/o) for Air Ghislaine. JPMorgan Private Bank checking and money-market accounts 2004-2011 at 457 Madison Ave, 4th fl. A May 2006 statement shows a transfer involving a Jeffrey E Epstein account; statements addressed attn Darren K. Indyke from at least May 2009 (business checking plus a business money market account) through 2011. Also the 'care of' mailing address for Ghislaine Maxwell's personal JPMorgan checking account (2007). Its statements 2004-2007+ show repeated $150,000 book transfers labelled 'FEE', 'MARCH FEE' or 'REIMB FOR SERVICES' from N A Property Inc of New Albany, Ohio (plus a $275,000 Fedwire in Dec 2004), and ADP payroll — i.e. NYSG ran payroll and was paid fees by a Wexner-linked company; FedEx logs show NYSG LLC at 457 Madison shipping to N A Property at 6525 West Campus Oval, New Albany. Amador Exh. E: possibly linked to Epstein's in-house accountant. Sold by Epstein to Darren K. Indyke — sale agreement, pledge agreement and secured non-recourse promissory note (filed under 'WCTII'). Funding schedule: Indyke bought the majority with a non-recourse loan from the Wexner Children's Trust II; on Nov 6, 2007 FTC sent $3,458,416.55 to Indyke's attorney trust account to pay that note off (booked as a loan receivable from Indyke); Epstein advanced $4.27M to run NYSG Apr 2006–Oct 2008; a $1.135M officer's loan from NYSG to Indyke. Epstein's 2004 balance sheet lists $723,125 due from it. A second checking account in Epstein's own name was mailed care of NYSG at 457 Madison (the Virgin Islands expert’s '#0663', titled Jeffrey E. Epstein/New York Strategy Group LLC); it is Epstein's account, not NYSG's. Its May 2007 statement shows about $500,000 in and $525,000 out in one month, almost all of it numbered checks (the statement doesn't show payees) plus ADP payroll fees and payroll taxes, topped up by internal transfers of $100,000 and $250,000 from another account. Deutsche Bank's Oct 2013 KYC records it as a single-member LLC owned by Darren K. Indyke, formed Jan 13, 2000 and based at 575 Lexington Ave., described as a private LLC for Indyke's personal investments. JPMorgan's 2020 wire searches of its two accounts show fifteen $150,000 fees from N A Property ($2.25M, Jan 2, 2007 to Apr 8, 2008), a $75,000 transfer labelled 'CONSULTANT' from Leslie H. Wexner's personal asset account (Jul 18, 2007), $76,495 from Ethos Capital Management Inc. (Feb 17, 2010, no purpose stated), and $150,000 moved to its own Commerce Bank account on Dec 4, 2007. A Highbridge-side check register shows a $5,000,000 check to it on Jan 3, 2005, memo 'M & A advice', a week after Highbridge's $15,000,000 'merger & acquisition' fee to Financial Trust. Transfers from Epstein, one by one: his statements and NYSG's own show 22 transfers, $9,730,000. Five came in 2003-04: a $2,400,000 book transfer on Mar 18, 2003, then $500,000 (May 28, 2003), $500,000 (Jul 14, 2003; my reading), $1,000,000 (Oct 16, 2003) and $680,000 (Jun 24, 2004) into its money market account. Then 17 operating transfers, $4,650,000, ran from Apr 10, 2006 to Oct 15, 2008, the same first and last dates as the funding schedule. The schedule's $4,273,011.29 is a balance and is $376,988.71 lower; repayments would explain the gap (my reading). The Virgin Islands’ expert counted 26 transfers, $10,830,000, so 4 transfers, $1,100,000, are not found. Money also came back: NYSG's money market account sent $2,011,817.01 to Epstein's account on Oct 6, 2004 and $723,125 on Jan 20, 2005, the amount his 2004 balance sheet lists as due from it. On the day the $1,000,000 arrived (Oct 16, 2003), NYSG paid $200,000 to Darren Indyke and $500,000 to the man the funding schedule names as the seller of its majority interest. N A Property's $150,000 fees went on into 2008 (Dec 7, 2007, Jan 14 and Apr 8, 2008). Epstein's last transfer came on Oct 15, 2008; HBRK Associates' first came on Nov 17, 2008. The $2,011,817.01 that NYSG sent Epstein in October 2004 had reached it five weeks earlier: on Aug 30, 2004 its money market account took in $1,656,773.01 by book transfer from an account titled '04-10846 EMMC Inc Debtor' and $600,000 by wire through Citibank. The statement doesn't say what the money was for. In May 2014 it was a stop on the way back for the Indyke house gift: $600,000 came in from Darren Indyke and his wife on May 21 (a 'loan repayment' in Deutsche Bank's file), and $760,000 went to Epstein on May 22.",
    "conf": "court",
    "src": [
     "S62",
@@ -20009,7 +20096,8 @@
     "S2216",
     "S2601",
     "S2555",
-    "S3484"
+    "S3484",
+    "S3548"
    ]
   },
   {
@@ -20770,7 +20858,7 @@
    "label": "N A Property Inc (The New Albany Co.)",
    "cat": "external",
    "jur": "Ohio",
-   "role": "Doing business as 'The New Albany' company, New Albany, OH 43054 (6525 West Campus Oval) — Les Wexner's real-estate company, of which Epstein signed the 1998 incorporation papers as president. Paid New York Strategy Group $150,000 'fees' repeatedly in 2004-2007+; also had its own JPMorgan account screened in the Epstein relationship. JPMorgan's wire search of New York Strategy Group's account shows nine of these $150,000 'FEE' transfers in 2007 alone - $1.35M from Jan 2 to Nov 13, 2007. Two of them (Oct 4 and Nov 13) came after Epstein left N.A. Property and his other Wexner roles in September 2007, and the Nov 13 payment arrived while Financial Trust was already sending 'returned fees' to Wexner trusts. NYSG's own statements show the payments went on after that: $150,000 on Dec 7, 2007, on Jan 14, 2008 and on Apr 8, 2008 (labelled 'March Fee'), plus an earlier $300,000 'partial fee' on Jan 30, 2006. No later fee is visible, though the pages for May and June 2008 are incomplete. Epstein's personal account also paid N A Property: six small book transfers, $23,195.50 in all, from Feb 28 to Sep 24, 2007, each marked as reimbursement for Sprint data services (Sept 2006 to Sept 2007). The Virgin Islands’ expert counted five, $22,327.91; the sixth is $867.59 on Sep 24, 2007. NES, LLC, one of Epstein's companies, sent it two checks of $8,139.63, paid Apr 22 and May 31, 2005 and marked 'April 2005' and 'May 2005'. Ghislaine Maxwell signed both. They don't say what they were for (added Dec 29, 2026).",
+   "role": "Doing business as 'The New Albany' company, New Albany, OH 43054 (6525 West Campus Oval) — Les Wexner's real-estate company, of which Epstein signed the 1998 incorporation papers as president. Paid New York Strategy Group $150,000 'fees' repeatedly in 2004-2007+; also had its own JPMorgan account screened in the Epstein relationship. JPMorgan's wire search of New York Strategy Group's accounts shows fifteen $150,000 payments, $2.25M: twelve in 2007 and three in 2008, the last on Apr 8, 2008 (labelled 'March Fee'). This entry used to count twelve (corrected Dec 30, 2026). Six came after Epstein left N.A. Property and his other Wexner roles in September 2007, some of them while Financial Trust was sending 'returned fees' to Wexner trusts. The Jan 14, 2008 payment is marked 'APP: ASW' and the next two 'APP: DH'. My reading is that Abigail S. Wexner and Dennis Hersch approved them. An earlier $300,000 'partial fee' came on Jan 30, 2006. No later fee is visible, though the pages for May and June 2008 are incomplete. Epstein's personal account also paid N A Property: six small book transfers, $23,195.50 in all, from Feb 28 to Sep 24, 2007, each marked as reimbursement for Sprint data services (Sept 2006 to Sept 2007). The Virgin Islands’ expert counted five, $22,327.91; the sixth is $867.59 on Sep 24, 2007. MONTHLY CHECKS FROM EPSTEIN'S SIDE (added Dec 30, 2026). NES, LLC, one of Epstein's companies, sent it a check most months. At least 35 were paid from September 2003 to July 2007, where the check pictures end: $316,279.77 in all. Nearly every one names the month, and none says what it was for. My reading is that it was a regular bill. Ghislaine Maxwell signed two of them, for April and May 2005. One likely check, from August 2006, is blacked out and not counted.",
    "conf": "court",
    "src": [
     "S93",
@@ -20790,14 +20878,27 @@
     "S1307",
     "S1311",
     "S3530",
-    "S3531"
+    "S3531",
+    "S3548",
+    "S3553",
+    "S3554",
+    "S3555",
+    "S3556",
+    "S3557",
+    "S3558",
+    "S3559",
+    "S3560",
+    "S3561",
+    "S3562",
+    "S3563",
+    "S3564"
    ]
   },
   {
    "id": "wexner",
    "label": "Leslie Wexner",
    "cat": "person",
-   "role": "Founder of L Brands and The New Albany Company. JPMorgan's Epstein account table lists a trust relating to Wexner and YHS LLC as a 'Wexner entity'. His New Albany company paid Epstein's New York Strategy Group fees; Epstein signed its 1998 incorporation papers as president. Amador: JPM 2007 review said Epstein was Wexner's 'advisor and friend'; Wexner listed as an 'apparent client'; JPM emails May 20, 2008 ('Epstein - Wexner Relationship') and Oct 28, 2008 (Wexner no longer working with Epstein). Epstein's office kept superseded wills for 'ASW & LHW' and a 'Schantz/Wexner executed agreement'. Grantor of the Wexner Children's Trust (Feb 25, 1998) naming Epstein as trustee. Epstein's Dec 31, 2004 balance sheet lists 'Wexner' at $20,150 under 'Loans & Exchanges'. Richard Kahn named him to the House Oversight Committee (March 2026) as one of Epstein's five paying clients. Aug 7, 2019 letter (news): Epstein had 'misappropriated vast sums'; some funds were recovered, and the YLK payments were 'a portion of the returned monies'. Epstein's own office schedule puts what was sent back in Oct 2007-Jan 2008 at $158.3M: $48.9M to YLK (the only part publicly itemised), $63.6M straight to Wexner trusts and $45.8M to an unidentified 'Labrador'. Per the Wexner Foundation's 2020 review (news), Epstein left the Foundation board on Sept 4, 2007 and that month resigned as President of N.A. Property and from all Wexner roles. A December 2019 prosecutors' memo records what his lawyers told them on Jul 25, 2019: Epstein took several hundred million dollars, which with 'fees that Epstein paid himself for his services to Wexner' accounts for virtually all of his wealth; he had told Wexner in the 1990s that he did not need to be paid and they would settle up later; he held Wexner's power of attorney from 1991; and after a private settlement he returned $100 million in January 2008. That is Wexner's side's account, not a finding. In his Feb 18, 2026 House Oversight deposition statement Wexner said Epstein agreed to, and did, return 'a substantial amount of money' (news). Under oath at the Feb 18, 2026 House Oversight deposition: he later learned Epstein had taken at least $100M and doesn't expect ever to know the total; he didn't press charges on his advisers' advice (85:5-20). Told his lawyers had informed DOJ in 2019 that Epstein repaid about $100M in 2008, he said he had no knowledge of how much came back or how; he said he had never heard their claim that Epstein bought the townhouse and plane from him at deep discounts, and put the townhouse price at about $20M (87:15, 100:13-21). Indyke testified in 2026 that Wexner paid Epstein 'a lot' for work including streamlining his office, insuring and appraising his assets, tax and estate planning and greater liquidity (46:2-47:13). On the break, Epstein told him at the time that Wexner's Victoria's Secret role made the relationship inappropriate and there would be 'an unwinding'; he later understood Abigail Wexner thought Epstein's tax planning for properties Wexner was acquiring was improper, and Epstein had said everything was done with Wexner's knowledge and consent (127:11-128:6). Kahn testified in 2026 that he never worked on the Wexner account and did not know what Wexner paid; the relationship ended around Epstein's 2008 incarceration (44:4-9, 46:2-12). The House Oversight majority report (Nov 2026) says about $20M of stock and cash moved from Wexner's charities into Epstein's charities, citing the DOJ co-conspirators memo; asked about it, Wexner said he had never heard of it (p. 71). JPMorgan's wire search shows a $75,000 transfer labelled 'CONSULTANT' from his personal asset account to New York Strategy Group on Jul 18, 2007, alongside New Albany's $150,000 monthly fees that year. The library's copy of his Nov 11, 1998 agreement to sell the 9 East 71st Street house to Epstein's NES, LLC sets the price at $20,000,000, half of it on a one-year note guaranteed by Epstein, and names Vorys, Sater, Seymour and Pease as his counsel for notices. The same firm had signed the formation papers for Epstein's island company seven months earlier. Financial Trust's JPMorgan statements for 2000-2002 show $28,418,930 arriving from the Wexner side: $16,625,805 from six 'Interests' trusts, $8,000,000 from ASW Holdings, and two wires in his own name through Bank One, $2,887,500 on Dec 27, 2000 and $905,625 on Apr 20, 2001. That is one account over three years, not the total he paid. Its 2003-2004 statements show a further $3,995,166 from three of the trusts, the last batch on Apr 1, 2004, which with a $400,000 payment of April 2001 found on a second copy of that statement, brought the itemised Wexner-side total to $32,814,096 for 2000-2004. Bear Stearns statements add 17 trust payments, $4,316,898, from the missing months and from July 2004 to July 2007: $37,130,994, and $10,000,000 from ASW Holdings (May 2000) makes it $47,130,994 for 2000-2007. ASW had sent $25,000,000 more in October 1999. Epstein was ASW's president, and its owner is not named in the files. Another $4,413,537 probably came from a Wexner trust too, but the statements do not name the payer. That account held $4.38 at the end of 2006. Separate from the payments itemised above: $380,165,013 left five Wexner trust accounts at Bear Stearns in 2002-03 for one account, whose number the J. Epstein Virgin Islands Foundation's 2010 books list as the foundation's own. It is not counted as a payment to Epstein, because the owner in 2002 is not named and where the money went next is not in the files found. Epstein's Boeing 727 had belonged to his company, The Limited. JEGE bought it on Jan 19, 2001, after Financial Trust had wired The Limited's service company $1,000,000 in two payments. THE COLORADO RANCH. In July 2006 Epstein's Ranch Lake companies bought part of Crystal Island Ranch, near Carbondale. Wexner's representative later acknowledged that the ranch was his (news reports). In October 2007 Epstein's part, valued at $30,621,000, went to the Wexner Children's Trust II as returned fees. My reading: the ranch was bought for Wexner in Epstein's company names, probably with Wexner's money. The files don't show whether he knew how it was paid for. WHAT HE PAID EPSTEIN FOR (added Dec 26, 2026). Under oath in February 2026 he said he had hired Epstein to manage his personal affairs, 'a family office person', and wasn't looking for investment or accounting help; he didn't recall how Epstein was paid or how much. His lawyers had told prosecutors in 2019 that Epstein was brought on 'to help with his investments'. Ghislaine Maxwell told the Justice Department in 2025 that Epstein handled his investment strategy and took a percentage of what he saved a client, though she said she was not part of the business. No contract or invoice between the two was found. Asked under oath in October 2009 whether Wexner had been his only client as a financial advisor, Epstein declined to answer, citing his constitutional rights.",
+   "role": "Founder of L Brands and The New Albany Company. JPMorgan's Epstein account table lists a trust relating to Wexner and YHS LLC as a 'Wexner entity'. His New Albany company paid Epstein's New York Strategy Group fees; Epstein signed its 1998 incorporation papers as president. Amador: JPM 2007 review said Epstein was Wexner's 'advisor and friend'; Wexner listed as an 'apparent client'; JPM emails May 20, 2008 ('Epstein - Wexner Relationship') and Oct 28, 2008 (Wexner no longer working with Epstein). Epstein's office kept superseded wills for 'ASW & LHW' and a 'Schantz/Wexner executed agreement'. Grantor of the Wexner Children's Trust (Feb 25, 1998) naming Epstein as trustee. Epstein's Dec 31, 2004 balance sheet lists 'Wexner' at $20,150 under 'Loans & Exchanges'. Richard Kahn named him to the House Oversight Committee (March 2026) as one of Epstein's five paying clients. Aug 7, 2019 letter (news): Epstein had 'misappropriated vast sums'; some funds were recovered, and the YLK payments were 'a portion of the returned monies'. Epstein's own office schedule puts what was sent back in Oct 2007-Jan 2008 at $158.3M: $48.9M to YLK (the only part publicly itemised), $63.6M straight to Wexner trusts and $45.8M to an unidentified 'Labrador'. Per the Wexner Foundation's 2020 review (news), Epstein left the Foundation board on Sept 4, 2007 and that month resigned as President of N.A. Property and from all Wexner roles. A December 2019 prosecutors' memo records what his lawyers told them on Jul 25, 2019: Epstein took several hundred million dollars, which with 'fees that Epstein paid himself for his services to Wexner' accounts for virtually all of his wealth; he had told Wexner in the 1990s that he did not need to be paid and they would settle up later; he held Wexner's power of attorney from 1991; and after a private settlement he returned $100 million in January 2008. That is Wexner's side's account, not a finding. In his Feb 18, 2026 House Oversight deposition statement Wexner said Epstein agreed to, and did, return 'a substantial amount of money' (news). Under oath at the Feb 18, 2026 House Oversight deposition: he later learned Epstein had taken at least $100M and doesn't expect ever to know the total; he didn't press charges on his advisers' advice (85:5-20). Told his lawyers had informed DOJ in 2019 that Epstein repaid about $100M in 2008, he said he had no knowledge of how much came back or how; he said he had never heard their claim that Epstein bought the townhouse and plane from him at deep discounts, and put the townhouse price at about $20M (87:15, 100:13-21). Indyke testified in 2026 that Wexner paid Epstein 'a lot' for work including streamlining his office, insuring and appraising his assets, tax and estate planning and greater liquidity (46:2-47:13). On the break, Epstein told him at the time that Wexner's Victoria's Secret role made the relationship inappropriate and there would be 'an unwinding'; he later understood Abigail Wexner thought Epstein's tax planning for properties Wexner was acquiring was improper, and Epstein had said everything was done with Wexner's knowledge and consent (127:11-128:6). Kahn testified in 2026 that he never worked on the Wexner account and did not know what Wexner paid; the relationship ended around Epstein's 2008 incarceration (44:4-9, 46:2-12). The House Oversight majority report (Nov 2026) says about $20M of stock and cash moved from Wexner's charities into Epstein's charities, citing the DOJ co-conspirators memo; asked about it, Wexner said he had never heard of it (p. 71). JPMorgan's wire search shows a $75,000 transfer labelled 'CONSULTANT' from his personal asset account to New York Strategy Group on Jul 18, 2007, alongside New Albany's $150,000 monthly fees that year. The library's copy of his Nov 11, 1998 agreement to sell the 9 East 71st Street house to Epstein's NES, LLC sets the price at $20,000,000, half of it on a one-year note guaranteed by Epstein, and names Vorys, Sater, Seymour and Pease as his counsel for notices. The same firm had signed the formation papers for Epstein's island company seven months earlier. Financial Trust's JPMorgan statements for 2000-2002 show $28,418,930 arriving from the Wexner side: $16,625,805 from six 'Interests' trusts, $8,000,000 from ASW Holdings, and two wires in his own name through Bank One, $2,887,500 on Dec 27, 2000 and $905,625 on Apr 20, 2001. That is one account over three years, not the total he paid. Its 2003-2004 statements show a further $3,995,166 from three of the trusts, the last batch on Apr 1, 2004, which with a $400,000 payment of April 2001 found on a second copy of that statement, brought the itemised Wexner-side total to $32,814,096 for 2000-2004. Bear Stearns statements add 17 trust payments, $4,316,898, from the missing months and from July 2004 to July 2007: $37,130,994, and $10,000,000 from ASW Holdings (May 2000) makes it $47,130,994 for 2000-2007. ASW had sent $25,000,000 more in October 1999. Epstein was ASW's president, and its owner is not named in the files. Another $4,413,537 probably came from a Wexner trust too, but the statements do not name the payer. That account held $4.38 at the end of 2006. Separate from the payments itemised above: $380,165,013 left five Wexner trust accounts at Bear Stearns in 2002-03 for one account, whose number the J. Epstein Virgin Islands Foundation's 2010 books list as the foundation's own. It is not counted as a payment to Epstein, because the owner in 2002 is not named and where the money went next is not in the files found. Epstein's Boeing 727 had belonged to his company, The Limited. JEGE bought it on Jan 19, 2001, after Financial Trust had wired The Limited's service company $1,000,000 in two payments. THE COLORADO RANCH. In July 2006 Epstein's Ranch Lake companies bought part of Crystal Island Ranch, near Carbondale. Wexner's representative later acknowledged that the ranch was his (news reports). In October 2007 Epstein's part, valued at $30,621,000, went to the Wexner Children's Trust II as returned fees. My reading: the ranch was bought for Wexner in Epstein's company names, probably with Wexner's money. The files don't show whether he knew how it was paid for. WHAT HE PAID EPSTEIN FOR (added Dec 26, 2026). Under oath in February 2026 he said he had hired Epstein to manage his personal affairs, 'a family office person', and wasn't looking for investment or accounting help; he didn't recall how Epstein was paid or how much. His lawyers had told prosecutors in 2019 that Epstein was brought on 'to help with his investments'. Ghislaine Maxwell told the Justice Department in 2025 that Epstein handled his investment strategy and took a percentage of what he saved a client, though she said she was not part of the business. No contract or invoice between the two was found. Asked under oath in October 2009 whether Wexner had been his only client as a financial advisor, Epstein declined to answer, citing his constitutional rights. JPMorgan's file says he ended the relationship in February 2008. Two stock filings from 2002 (public record) name him, with Epstein's company, as a trustee of Health and Science Interests II, which sold 10,750,000 shares of The Limited in seven days that June, for about $219M by my math. One is signed in his name as trustee; the copies have typed names, so they don't show who signed. In February 2026, asked if he had any recollection of the trusts that included it, he told Congress 'None'. He was 88. He has not been charged with a crime (added Dec 30, 2026).",
    "conf": "court",
    "src": [
     "S96",
@@ -20853,7 +20954,8 @@
     "S2459",
     "S124",
     "S2868",
-    "S186"
+    "S186",
+    "S3549"
    ]
   },
   {
@@ -21654,7 +21756,7 @@
    "jur": "",
    "formed": "1998-02-25",
    "status": "",
-   "role": "Trust agreement Feb 25, 1998: Leslie H. Wexner grantor, Jeffrey Epstein trustee. Epstein signed for Wexner too: the grantor's signature line reads 'By: Jeffrey E. Epstein, as attorney-in-fact', and the notary records only Epstein appearing. It was funded with 2,500,000 shares of The Limited. Wexner kept the right to revoke it. The library copy skips several pages. As trustee Epstein put $20M into the Bear Stearns ABS Fund (about January 2004; that fund was later forced to wind down, and how the trust came out was not found) and $10M into the Bear Stearns Europe Long/Short Fund (2007); FTC, as trustee for WCTII, held a Citigroup swap. Lent money non-recourse to Darren Indyke to buy the majority of New York Strategy Group. In Oct–Nov 2007 received $48.6M from FTC (a 'Ranch Lake' asset worth $30.6M plus $18M cash), booked as returned fees. The schedule splits the $18M cash of Nov 6, 2007: $14.54M as reversed fees and $3,458,416.55 as a loan receivable from Indyke, i.e. the payoff of his NYSG note to this trust. A Sept 18, 2009 schedule in Epstein's files shows the trust holding $3.36M in Seed Media Group. The Wexner Foundation's review (news) says it gave COUQ over $11M of stock in 2001, a transfer the Wexners said they never authorized. At his Feb 2026 House deposition Wexner said he learned only that day that Epstein was involved with the children's trust, and didn't recall who helped set it up (81:17-22), although the 1998 agreement names him as grantor and Epstein as trustee. The signature line, where Epstein signs for him, fits that account (my reading). JPMorgan opened the trust's account on Jan 21, 1999. The $60,000,000 that reached Financial Trust on Dec 12, 2002 is matched to that account by its number (my reading). The page prints the sending account but not its holder. The Virgin Islands' expert lists the trust's account with the same last four digits, and the number falls where an account opened in January 1999 would, which is when the trust's was opened. Epstein, as trustee, controlled one side and owned the other. In October and November 2007 Financial Trust sent the trust $48.6M of assets booked as returned fees, and this is the first large payment from the trust that could account for them (my reading). It is a candidate for the unnamed Bear Stearns account that sent Financial Trust $35,500,000 on Dec 8, 2004 and $2,000,000 on Apr 2, 2007, because it was investing through Bear Stearns around both dates. No page names that account's holder (my reading). THE RANCH (Dec 24, 2026). The $30.6M 'Ranch Lake' asset was probably Epstein's part of Crystal Island Ranch in Colorado, bought in July 2006 (my reading). The books hand it to this trust as fees given back, which suggests this trust had paid the fee. The likeliest one is the $53,000,000 of Jul 5, 2006, which arrived the day before the ranch was apparently paid for. No page names that payer. WHAT HAPPENED TO THE $20M (added Dec 26, 2026; not resolved). Bear Stearns said the fund was up about 43% by the end of May 2007, which would make the stake about $28.6M. It froze withdrawals on Jul 31, 2007 and was then wound down. By about December 2009 Financial Trust had nearly $3M back of the $10M it put in during November 2006, and the C.O.U.Q. Foundation's stake, about $11.6M in February 2007 after a $3M withdrawal, had paid just over $3M. On that footing a trust that stayed to the end would have had roughly $7.5M to $8M back by then (my estimate). No file found shows whether it left before the freeze. Epstein's lawyers drafted a promise in May 2010 to hand over its papers in the arbitration, so they existed. Maxwell also told the Justice Department that Epstein set up a trust, holding company stock, for each Wexner child.",
+   "role": "Trust agreement Feb 25, 1998: Leslie H. Wexner grantor, Jeffrey Epstein trustee. Epstein signed for Wexner too: the grantor's signature line reads 'By: Jeffrey E. Epstein, as attorney-in-fact', and the notary records only Epstein appearing. It was funded with 2,500,000 shares of The Limited. Wexner kept the right to revoke it. The library copy skips several pages. As trustee Epstein put $20M into the Bear Stearns ABS Fund (about January 2004; that fund was later forced to wind down, and how the trust came out was not found) and $10M into the Bear Stearns Europe Long/Short Fund (2007); FTC, as trustee for WCTII, held a Citigroup swap. Lent money non-recourse to Darren Indyke to buy the majority of New York Strategy Group. In Oct–Nov 2007 received $48.6M from FTC (a 'Ranch Lake' asset worth $30.6M plus $18M cash), booked as returned fees. The schedule splits the $18M cash of Nov 6, 2007: $14.54M as reversed fees and $3,458,416.55 as a loan receivable from Indyke, i.e. the payoff of his NYSG note to this trust. A Sept 18, 2009 schedule in Epstein's files shows the trust holding $3.36M in Seed Media Group. The Wexner Foundation's review (news) says it gave COUQ over $11M of stock in 2001, a transfer the Wexners said they never authorized. At his Feb 2026 House deposition Wexner said he learned only that day that Epstein was involved with the children's trust, and didn't recall who helped set it up (81:17-22), although the 1998 agreement names him as grantor and Epstein as trustee. The signature line, where Epstein signs for him, fits that account (my reading). JPMorgan opened the trust's account on Jan 21, 1999. The $60,000,000 that reached Financial Trust on Dec 12, 2002 is matched to that account by its number (my reading). The page prints the sending account but not its holder. The Virgin Islands' expert lists the trust's account with the same last four digits, and the number falls where an account opened in January 1999 would, which is when the trust's was opened. Epstein, as trustee, controlled one side and owned the other. In October and November 2007 Financial Trust sent the trust $48.6M of assets booked as returned fees, and this is the first large payment from the trust that could account for them (my reading). It is a candidate for the unnamed Bear Stearns account that sent Financial Trust $35,500,000 on Dec 8, 2004 and $2,000,000 on Apr 2, 2007, because it was investing through Bear Stearns around both dates. No page names that account's holder (my reading). THE RANCH (Dec 24, 2026). The $30.6M 'Ranch Lake' asset was probably Epstein's part of Crystal Island Ranch in Colorado, bought in July 2006 (my reading). The books hand it to this trust as fees given back, which suggests this trust had paid the fee. The likeliest one is the $53,000,000 of Jul 5, 2006, which arrived the day before the ranch was apparently paid for. No page names that payer. WHAT HAPPENED TO THE $20M (added Dec 26, 2026; not resolved). Bear Stearns said the fund was up about 43% by the end of May 2007, which would make the stake about $28.6M. It froze withdrawals on Jul 31, 2007 and was then wound down. By about December 2009 Financial Trust had nearly $3M back of the $10M it put in during November 2006, and the C.O.U.Q. Foundation's stake, about $11.6M in February 2007 after a $3M withdrawal, had paid just over $3M. On that footing a trust that stayed to the end would have had roughly $7.5M to $8M back by then (my estimate). No file found shows whether it left before the freeze. Epstein's lawyers drafted a promise in May 2010 to hand over its papers in the arbitration, so they existed. Maxwell also told the Justice Department that Epstein set up a trust, holding company stock, for each Wexner child. The signature page is also in the files on its own: Epstein signed on Wexner's line, as his attorney-in-fact.",
    "conf": "court",
    "src": [
     "S120",
@@ -21674,7 +21776,8 @@
     "S1464",
     "S2874",
     "S2871",
-    "S2812"
+    "S2812",
+    "S3552"
    ]
   },
   {
@@ -36220,16 +36323,6 @@
    2015
   ],
   [
-   "naprop",
-   "nysg",
-   "nine $150K 'FEE' transfers, $1.35M (2007)",
-   "money",
-   [
-    "S406"
-   ],
-   2007
-  ],
-  [
    "wexner",
    "nysg",
    "$75,000 'CONSULTANT' (Jul 2007)",
@@ -43838,18 +43931,6 @@
    2004
   ],
   [
-   "naprop",
-   "nysg",
-   "$150,000 fees went on after 2007: Dec 7, 2007, Jan 14 and Apr 8, 2008",
-   "money",
-   [
-    "S2188",
-    "S2196",
-    "S2189"
-   ],
-   2008
-  ],
-  [
    "JE",
    "zorrotrust",
    "20 transfers, $1,097,000, each April/May and November (2003-12)",
@@ -46780,17 +46861,6 @@
    2003
   ],
   [
-   "nes",
-   "naprop",
-   "two checks of $8,139.63 (Apr and May 2005); purpose not shown",
-   "money",
-   [
-    "S3530",
-    "S3531"
-   ],
-   2005
-  ],
-  [
    "maxwell",
    "estate",
    "suing it to pay her legal bills (filed Mar 2020)",
@@ -46800,6 +46870,43 @@
     "S3546"
    ],
    2020
+  ],
+  [
+   "naprop",
+   "nysg",
+   "fifteen $150,000 fees, $2.25M (Jan 2007 to Apr 2008)",
+   "money",
+   [
+    "S406",
+    "S3548",
+    "S2188",
+    "S2196",
+    "S2189"
+   ],
+   2007
+  ],
+  [
+   "nes",
+   "naprop",
+   "at least 35 checks, $316,279.77 (Sep 2003 to Jul 2007); purpose not shown",
+   "money",
+   [
+    "S3553",
+    "S3530",
+    "S3531",
+    "S3554",
+    "S3555",
+    "S3556",
+    "S3557",
+    "S3558",
+    "S3559",
+    "S3560",
+    "S3561",
+    "S3562",
+    "S3563",
+    "S3564"
+   ],
+   2003
   ]
  ],
  "events": [
@@ -47363,8 +47470,8 @@
   {
    "date": "2007-11-13",
    "year": 2007,
-   "t": "Ninth New Albany 'fee' of 2007 to New York Strategy Group",
-   "d": "N A Property sends NYSG its ninth $150,000 'FEE' of 2007 ($1.35M for the year), two months after Epstein left his Wexner roles and while Financial Trust was already returning fees to Wexner trusts. NYSG's own statements show three more after it, on Dec 7, 2007, Jan 14, 2008 and Apr 8, 2008.",
+   "t": "New Albany keeps paying New York Strategy Group",
+   "d": "N A Property sends another $150,000, its eleventh of 2007, two months after Epstein left his Wexner roles and while Financial Trust was already returning fees to Wexner trusts. Four more follow, on Dec 7, 2007, Jan 14, Feb 7 and Apr 8, 2008.",
    "ids": [
     "naprop",
     "nysg",
@@ -47372,9 +47479,7 @@
    ],
    "src": [
     "S406",
-    "S2188",
-    "S2196",
-    "S2189"
+    "S3548"
    ]
   },
   {
@@ -53369,15 +53474,15 @@
    "date": "2008-04-08",
    "year": 2008,
    "t": "Last New Albany fee found: 'March Fee', $150,000",
-   "d": "N A Property is still paying New York Strategy Group seven months after Epstein left his Wexner roles: $150,000 on Dec 7, 2007, Jan 14, 2008 and Apr 8, 2008, by NYSG's own statements. No later fee is visible; the pages for May and June 2008 are incomplete.",
+   "d": "N A Property is still paying New York Strategy Group seven months after Epstein left his Wexner roles. JPMorgan's wire search shows fifteen $150,000 payments, $2.25M, from Jan 2, 2007 to this one. No later fee is visible.",
    "ids": [
     "naprop",
     "nysg",
     "wexner"
    ],
    "src": [
-    "S2188",
-    "S2196",
+    "S406",
+    "S3548",
     "S2189"
    ]
   },
@@ -56293,6 +56398,21 @@
     "S3542",
     "S3543"
    ]
+  },
+  {
+   "date": "2003-09-26",
+   "year": 2003,
+   "t": "Epstein's company starts showing checks to Wexner's",
+   "d": "NES, LLC pays $6,558.36 to N.A. Property, Leslie Wexner's real estate company. It is the first of at least 35 checks, $316,279.77 in all, through July 2007. None says what it was for.",
+   "ids": [
+    "nes",
+    "naprop",
+    "wexner"
+   ],
+   "src": [
+    "S3553",
+    "S3563"
+   ]
   }
  ],
  "trusts": {
@@ -58537,16 +58657,6 @@
    "t": "Transfer to the OSU Wexner Center for the Arts",
    "src": [
     "S395"
-   ]
-  },
-  {
-   "from": "naprop",
-   "to": "nysg",
-   "amt": 1350000,
-   "date": "2007",
-   "t": "Nine $150,000 'FEE' book transfers, Jan 2-Nov 13, 2007",
-   "src": [
-    "S406"
    ]
   },
   {
@@ -87506,9 +87616,10 @@
    "to": "nysg",
    "amt": 150000,
    "date": "2007-12-07",
-   "t": "Book transfer credit on New York Strategy Group's JPMorgan statement, 'B/O: N A Property Inc', reference 'Fee'; a tenth $150,000 payment in 2007, after the nine in the bank's wire search; amount checked against the page image.",
+   "t": "Book transfer credit on New York Strategy Group's JPMorgan statement, 'B/O: N A Property Inc', reference 'Fee'; the twelfth $150,000 payment of 2007; amount checked against the page image.",
    "src": [
-    "S2188"
+    "S2188",
+    "S406"
    ]
   },
   {
@@ -87518,7 +87629,8 @@
    "date": "2008-01-14",
    "t": "Book transfer credit on New York Strategy Group's JPMorgan statement, 'B/O: N A Property Inc', reference 'Fee'; amount checked against the page image.",
    "src": [
-    "S2196"
+    "S2196",
+    "S3548"
    ]
   },
   {
@@ -87528,7 +87640,8 @@
    "date": "2008-04-08",
    "t": "Book transfer credit on New York Strategy Group's JPMorgan statement, 'B/O: N A Property Inc', reference 'March Fee'; amount read from the statement and matching its running balance.",
    "src": [
-    "S2189"
+    "S2189",
+    "S3548"
    ]
   },
   {
@@ -106616,6 +106729,307 @@
    "src": [
     "S3531"
    ]
+  },
+  {
+   "from": "nes",
+   "to": "naprop",
+   "amt": 10681.87,
+   "date": "2005-11-21",
+   "t": "Check no. 22129 from NES, LLC to N.A. Property, Inc., marked 'November 2005'; it doesn't say what for. Read on the page image.",
+   "src": [
+    "S3554"
+   ]
+  },
+  {
+   "from": "nes",
+   "to": "naprop",
+   "amt": 10957.64,
+   "date": "2005-12-19",
+   "t": "Check no. 22187 from NES, LLC to N.A. Property, Inc., marked 'December 2005'; it doesn't say what for. Read on the page image.",
+   "src": [
+    "S3555"
+   ]
+  },
+  {
+   "from": "nes",
+   "to": "naprop",
+   "amt": 12041.51,
+   "date": "2006-02-17",
+   "t": "Check no. 22314 from NES, LLC to N.A. Property, Inc., marked 'February 2006'; it doesn't say what for. Read on the page image.",
+   "src": [
+    "S3556"
+   ]
+  },
+  {
+   "from": "nes",
+   "to": "naprop",
+   "amt": 10839.06,
+   "date": "2006-03-13",
+   "t": "Check no. 22376 from NES, LLC to N.A. Property, Inc., marked 'March 2006'; it doesn't say what for. Read on the page image.",
+   "src": [
+    "S3557"
+   ]
+  },
+  {
+   "from": "nes",
+   "to": "naprop",
+   "amt": 11041.74,
+   "date": "2006-04-24",
+   "t": "Check no. 22463 from NES, LLC to N.A. Property, Inc., marked 'April 2006'; it doesn't say what for. Read on the page image.",
+   "src": [
+    "S3558"
+   ]
+  },
+  {
+   "from": "nes",
+   "to": "naprop",
+   "amt": 12885.22,
+   "date": "2006-05-16",
+   "t": "Check no. 22511 from NES, LLC to N.A. Property, Inc., marked 'May 2006'; it doesn't say what for. Read on the page image.",
+   "src": [
+    "S3559"
+   ]
+  },
+  {
+   "from": "nes",
+   "to": "naprop",
+   "amt": 11467.05,
+   "date": "2006-06-16",
+   "t": "Check no. 22571 from NES, LLC to N.A. Property, Inc., marked 'June 2006'; it doesn't say what for. Read on the page image.",
+   "src": [
+    "S3560"
+   ]
+  },
+  {
+   "from": "nes",
+   "to": "naprop",
+   "amt": 11034.95,
+   "date": "2006-07-21",
+   "t": "Check no. 22654 from NES, LLC to N.A. Property, Inc., marked 'July 2006'; it doesn't say what for. Read on the page image.",
+   "src": [
+    "S3561"
+   ]
+  },
+  {
+   "from": "nes",
+   "to": "naprop",
+   "amt": 14120.36,
+   "date": "2006-09-26",
+   "t": "Check no. 22819 from NES, LLC to N.A. Property, Inc., marked 'September 2006'; it doesn't say what for. Read on the page image.",
+   "src": [
+    "S3562"
+   ]
+  },
+  {
+   "from": "nes",
+   "to": "naprop",
+   "amt": 11647.16,
+   "date": "2006-10-10",
+   "t": "Check no. 1244 from NES, LLC to N.A. Property, Inc., marked 'October 2006'; it doesn't say what for. Read on the page image.",
+   "src": [
+    "S3564"
+   ]
+  },
+  {
+   "from": "nes",
+   "to": "naprop",
+   "amt": 11647.16,
+   "date": "2006-11-13",
+   "t": "Check no. 22738 from NES, LLC to N.A. Property, Inc., marked 'November 2006'; it doesn't say what for. Read on the page image.",
+   "src": [
+    "S3564"
+   ]
+  },
+  {
+   "from": "nes",
+   "to": "naprop",
+   "amt": 11647.16,
+   "date": "2006-12-07",
+   "t": "Check no. 22743 from NES, LLC to N.A. Property, Inc., marked 'December 2006'; it doesn't say what for. Read on the page image.",
+   "src": [
+    "S3564"
+   ]
+  },
+  {
+   "from": "nes",
+   "to": "naprop",
+   "amt": 2187.88,
+   "date": "2007-01-12",
+   "t": "Check no. 22744 from NES, LLC to N.A. Property, Inc., marked 'January 2007'; it doesn't say what for. Read on the page image.",
+   "src": [
+    "S3564"
+   ]
+  },
+  {
+   "from": "nes",
+   "to": "naprop",
+   "amt": 10629.5,
+   "date": "2007-03-13",
+   "t": "Check no. 22748 from NES, LLC to N.A. Property, Inc., marked 'March 2007'; it doesn't say what for. Read on the page image.",
+   "src": [
+    "S3564"
+   ]
+  },
+  {
+   "from": "nes",
+   "to": "naprop",
+   "amt": 9980.98,
+   "date": "2007-04-11",
+   "t": "Check no. 22752 from NES, LLC to N.A. Property, Inc., marked 'April 2007'; it doesn't say what for. Read on the page image.",
+   "src": [
+    "S3564"
+   ]
+  },
+  {
+   "from": "nes",
+   "to": "naprop",
+   "amt": 10797.48,
+   "date": "2007-06-08",
+   "t": "Check no. 22757 from NES, LLC to N.A. Property, Inc., marked 'June 2007'; it doesn't say what for. Read on the page image.",
+   "src": [
+    "S3564"
+   ]
+  },
+  {
+   "from": "nes",
+   "to": "naprop",
+   "amt": 9652.54,
+   "date": "2007-07-11",
+   "t": "A check, its number blacked out, from NES, LLC to N.A. Property, Inc.; it doesn't say what for. Read on the page image.",
+   "src": [
+    "S3563"
+   ]
+  },
+  {
+   "from": "nes",
+   "to": "naprop",
+   "amt": 116741.25,
+   "date": "2003-2005",
+   "t": "Sixteen more checks from NES, LLC to N.A. Property, Inc., Sep 2003 to Oct 2005, besides the two listed one by one. They don't say what for. Read on the page images.",
+   "src": [
+    "S3553"
+   ]
+  },
+  {
+   "from": "naprop",
+   "to": "nysg",
+   "amt": 150000,
+   "date": "2007-01-02",
+   "t": "Book transfer from N A Property Inc, marked as a fee, in JPMorgan's wire search",
+   "src": [
+    "S406"
+   ]
+  },
+  {
+   "from": "naprop",
+   "to": "nysg",
+   "amt": 150000,
+   "date": "2007-02-01",
+   "t": "Book transfer from N A Property Inc, marked 'REIMB FOR SERVICES', in JPMorgan's wire search",
+   "src": [
+    "S406"
+   ]
+  },
+  {
+   "from": "naprop",
+   "to": "nysg",
+   "amt": 150000,
+   "date": "2007-03-01",
+   "t": "Book transfer from N A Property Inc, marked as a fee, in JPMorgan's wire search",
+   "src": [
+    "S406"
+   ]
+  },
+  {
+   "from": "naprop",
+   "to": "nysg",
+   "amt": 150000,
+   "date": "2007-04-03",
+   "t": "Book transfer from N A Property Inc, marked as a fee, in JPMorgan's wire search",
+   "src": [
+    "S406"
+   ]
+  },
+  {
+   "from": "naprop",
+   "to": "nysg",
+   "amt": 150000,
+   "date": "2007-05-01",
+   "t": "Book transfer from N A Property Inc, marked as a fee, in JPMorgan's wire search",
+   "src": [
+    "S406"
+   ]
+  },
+  {
+   "from": "naprop",
+   "to": "nysg",
+   "amt": 150000,
+   "date": "2007-06-04",
+   "t": "Book transfer from N A Property Inc, marked as a fee, in JPMorgan's wire search",
+   "src": [
+    "S406"
+   ]
+  },
+  {
+   "from": "naprop",
+   "to": "nysg",
+   "amt": 150000,
+   "date": "2007-07-06",
+   "t": "Book transfer from N A Property Inc, marked as a fee, in JPMorgan's wire search",
+   "src": [
+    "S406"
+   ]
+  },
+  {
+   "from": "naprop",
+   "to": "nysg",
+   "amt": 150000,
+   "date": "2007-08-01",
+   "t": "Book transfer from N A Property Inc, marked as a fee, in JPMorgan's wire search",
+   "src": [
+    "S406"
+   ]
+  },
+  {
+   "from": "naprop",
+   "to": "nysg",
+   "amt": 150000,
+   "date": "2007-09-04",
+   "t": "Book transfer from N A Property Inc, marked as a fee, in JPMorgan's wire search",
+   "src": [
+    "S406"
+   ]
+  },
+  {
+   "from": "naprop",
+   "to": "nysg",
+   "amt": 150000,
+   "date": "2007-10-04",
+   "t": "Book transfer from N A Property Inc, marked as a fee, in JPMorgan's wire search",
+   "src": [
+    "S406"
+   ]
+  },
+  {
+   "from": "naprop",
+   "to": "nysg",
+   "amt": 150000,
+   "date": "2007-11-13",
+   "t": "Book transfer from N A Property Inc, marked as a fee, in JPMorgan's wire search",
+   "src": [
+    "S406"
+   ]
+  },
+  {
+   "from": "naprop",
+   "to": "nysg",
+   "amt": 150000,
+   "date": "2008-02-07",
+   "t": "Book transfer from N A Property Inc, marked as a fee and 'APP: DH', in JPMorgan's wire search",
+   "src": [
+    "S406",
+    "S3548"
+   ]
   }
  ],
  "stories": [
@@ -107193,7 +107607,7 @@
      "d": [
       "Until 2008 it was the payroll company for Epstein’s New York office: his lawyer, his accountants and other office staff.",
       "$3,494,942 went back to Epstein in three payments, in 2004, 2005 and 2014.",
-      "It had other money too, including $2.1M from Leslie Wexner’s company N A Property and $5M from Highbridge. So Epstein’s share of the salaries can’t be separated."
+      "It had other money too, including $2.55M from Leslie Wexner’s company N A Property and $5M from Highbridge. So Epstein’s share of the salaries can’t be separated."
      ],
      "src": [
       "S2766",

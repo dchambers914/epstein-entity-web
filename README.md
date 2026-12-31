@@ -6,7 +6,7 @@ Who paid Jeffrey Epstein, who he paid, and where the trail stops, traced through
 
 **Articles:** https://epsteinentityweb.substack.com (free, by email)
 
-- `map/`: the interactive map (496 entities, 1,764 links, 4,889 itemised payments). All of its data is in `map/entities.json`.
+- `map/`: the interactive map (497 entities, 1,767 links, 4,889 itemised payments). All of its data is in `map/entities.json`.
 - `findings/`: the key findings, in 17 chapters.
 - `assets/`: styles, the search index and the share picture.
 

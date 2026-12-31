@@ -17855,6 +17855,26 @@
    "t": "Later, undated insurance schedules (EFTA00811906): jewelry $7,357,259, of which the 32.73-carat ring $5,953,500; fine art unchanged at $3,048,992. Checked on the page image",
    "u": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00811906.pdf#page=1",
    "k": "court"
+  },
+  "S3575": {
+   "t": "OCDETF Fusion Center target profile for the DEA in New York, May 18, 2015, operation 'Chain Reaction' (EFTA00173953, 69 pages): Epstein and 14 others whose names are blacked out, two of them businesses; 'illegitimate wire transfers'. Pages 7 and 8 give the totals of the suspicious activity and cash reports. Checked on the page images",
+   "u": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00173953.pdf#page=7",
+   "k": "court"
+  },
+  "S3576": {
+   "t": "The same memo, page 22, linked investigations: DEA New York case opened Dec 17, 2010, 'Pending Judicial'",
+   "u": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00173953.pdf#page=22",
+   "k": "court"
+  },
+  "S3577": {
+   "t": "The same memo, page 25: three cash reports from Deutsche Bank, $20,723 (Nov 15, 2013), $21,150 (Dec 19, 2013) and $60,775 (Jan 31, 2014); and its warning that suspicious activity reports 'are not evidence'",
+   "u": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00173953.pdf#page=25",
+   "k": "court"
+  },
+  "S3578": {
+   "t": "The same memo, page 26: Epstein's accounts as the Treasury's financial crimes unit had them, at BNP Paribas, Fortis and HSBC in Paris, HSBC in Geneva, Highbridge in the Cayman Islands, and JPMorgan and Deutsche Bank in New York",
+   "u": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00173953.pdf#page=26",
+   "k": "court"
   }
  },
  "nodes": [
@@ -28966,6 +28986,22 @@
     "S3571",
     "S3572",
     "S3573"
+   ]
+  },
+  {
+   "id": "chainreaction",
+   "label": "DEA case 'Chain Reaction' (2010-15)",
+   "cat": "case",
+   "conf": "court",
+   "jur": "New York",
+   "formed": "opened Dec 17, 2010",
+   "status": "no charges on record",
+   "role": "A DEA investigation in New York, opened on Dec 17, 2010. On May 18, 2015 a federal drug task force center wrote a 69-page profile for it, covering Epstein and 14 others. WHAT IT SAYS. The memo says DEA reporting showed them 'involved in illegitimate wire transfers' tied to drug or prostitution activities in the Virgin Islands and New York City. The released pages don't say which wires. THE NAMES. The other 14, two of them businesses, are blacked out. Some could be victims, and this map doesn't guess who they are. THE MONEY REPORTS. Epstein was a subject of seven suspicious activity reports from 2013 to 2015, covering $5,672,921. The others' totals are printed, up to about $4.2 million each, with the names covered. Many reports list several targets at once, so the totals can't be added. Three cash reports show $102,648 taken out of Deutsche Bank for him between November 2013 and January 2014, and eight more from 2010 and 2011 cover $233,397. WHAT IT ISN'T. The memo itself warns that suspicious activity reports 'are not evidence'. Its three attachments, which hold the details, aren't in the released file. AFTERWARD (public record and news reports, not in the DOJ files). Senator Ron Wyden says none of the 15 was charged with drug or financial crimes. In March 2026 he said Todd Blanche, then deputy attorney general, had stopped the DEA from giving him a copy without the black boxes. Blanche denied it and said members of Congress can read it in the Justice Department's reading room.",
+   "src": [
+    "S3575",
+    "S3576",
+    "S3577",
+    "S3578"
    ]
   }
  ],
@@ -47051,6 +47087,37 @@
     "S3570"
    ],
    2017
+  ],
+  [
+   "chainreaction",
+   "JE",
+   "named as a target, with 14 others whose names are blacked out (2015)",
+   "legal",
+   [
+    "S3575",
+    "S3576"
+   ],
+   2015
+  ],
+  [
+   "chainreaction",
+   "db",
+   "three cash reports, $102,648 taken out for Epstein (2013-14)",
+   "bank",
+   [
+    "S3577"
+   ],
+   2014
+  ],
+  [
+   "chainreaction",
+   "hsbcgva",
+   "lists his Geneva and Paris accounts (2015)",
+   "bank",
+   [
+    "S3578"
+   ],
+   2015
   ]
  ],
  "events": [
@@ -56582,6 +56649,32 @@
     "S3571",
     "S3569",
     "S3570"
+   ]
+  },
+  {
+   "date": "2010-12-17",
+   "year": 2010,
+   "t": "The DEA opens a case",
+   "d": "The DEA in New York opens a case on Epstein, later part of an operation called 'Chain Reaction'. A 2015 memo lists it as 'Pending Judicial'.",
+   "ids": [
+    "chainreaction",
+    "JE"
+   ],
+   "src": [
+    "S3576"
+   ]
+  },
+  {
+   "date": "2015-05-18",
+   "year": 2015,
+   "t": "A drug task force profiles Epstein’s money",
+   "d": "A 69-page memo for the DEA says Epstein and 14 others were involved in 'illegitimate wire transfers'. The other 14 names are blacked out in the released copy.",
+   "ids": [
+    "chainreaction",
+    "JE"
+   ],
+   "src": [
+    "S3575"
    ]
   }
  ],

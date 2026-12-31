@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "sources": {
   "S1": {
    "t": "USVI v. Estate of Epstein, Second Amended Complaint (ST-20-CV-014)",
@@ -17875,6 +17875,71 @@
    "t": "The same memo, page 26: Epstein's accounts as the Treasury's financial crimes unit had them, at BNP Paribas, Fortis and HSBC in Paris, HSBC in Geneva, Highbridge in the Cayman Islands, and JPMorgan and Deutsche Bank in New York",
    "u": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00173953.pdf#page=26",
    "k": "court"
+  },
+  "S3579": {
+   "t": "New Mexico Survivors Truth Commission, final report, Dec 30, 2026, pp. 255-257: nine gifts to Gary King's 2014 campaign, $46,000 in all, from the state's campaign finance reports; the seven from Virgin Islands companies refunded in full by the October 2014 filing; no record of a refund to Indyke or HBRK Associates. The report says it makes no findings of wrongdoing",
+   "u": "https://static1.squarespace.com/static/6a07526f760116498ce6b908/t/6b35722926b6eb51f3680ba3/1798664745437/HR1_Final+Report_COMPLETE_v5.1.pdf#page=255",
+   "k": "court"
+  },
+  "S3580": {
+   "t": "New Mexico Survivors Truth Commission, final report, Dec 30, 2026, p. 203: the state attorney general's settlements with Deutsche Bank ($4.95 million, Dec 26, 2023) and JPMorgan ($12 million, Feb 2, 2024), from records the attorney general's office produced",
+   "u": "https://static1.squarespace.com/static/6a07526f760116498ce6b908/t/6b35722926b6eb51f3680ba3/1798664745437/HR1_Final+Report_COMPLETE_v5.1.pdf#page=203",
+   "k": "court"
+  },
+  "S3581": {
+   "t": "New Mexico Survivors Truth Commission, final report, Dec 30, 2026, pp. 158-163: where the ranch guns were kept, the August 27, 2018 theft, and the State Police case closed without the serial numbers",
+   "u": "https://static1.squarespace.com/static/6a07526f760116498ce6b908/t/6b35722926b6eb51f3680ba3/1798664745437/HR1_Final+Report_COMPLETE_v5.1.pdf#page=158",
+   "k": "court"
+  },
+  "S3582": {
+   "t": "Epstein to his ranch manager, Jun 2, 2010 (EFTA02413545): asked if the firearms had to leave the ranch during his visit, he answers 'yes'",
+   "u": "https://www.justice.gov/epstein/files/DataSet%2011/EFTA02413545.pdf",
+   "k": "court"
+  },
+  "S3583": {
+   "t": "Emails between the ranch manager and Epstein, Jun 8, 2010, 'Zorro: Firearm Storage' (EFTA01812304): option 1, move the gun safes and firearms from the main house and shooting range to Larry's garage, because 'this land is deeded to Larry, therefore guns have been removed from your property'; Epstein answers 'larry'. Checked on the page image",
+   "u": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01812304.pdf",
+   "k": "court"
+  },
+  "S3584": {
+   "t": "Epstein to his ranch manager, Aug 27, 2018 (EFTA01026648): 'you should call the police. larry doesnt know yet what was in the safe'. Checked on the page image",
+   "u": "https://www.justice.gov/epstein/files/DataSet%209/EFTA01026648.pdf",
+   "k": "court"
+  },
+  "S3585": {
+   "t": "Zorro Ranch to Epstein, Visoski and Kahn, Aug 28, 2018 (EFTA01026508): the safe has been opened, 'with most of the guns being the display guns from the Main House'. Checked on the page image",
+   "u": "https://www.justice.gov/epstein/files/DataSet%209/EFTA01026508.pdf",
+   "k": "court"
+  },
+  "S3586": {
+   "t": "Ranch staff email of Aug 28, 2018 (EFTA01026360): 33 guns missing by the inventory list; a bag was found when staff 'followed the tire tracks away from Larry's'. Checked on the page image",
+   "u": "https://www.justice.gov/epstein/files/DataSet%209/EFTA01026360.pdf",
+   "k": "court"
+  },
+  "S3587": {
+   "t": "Richard Kahn, Dec 20, 2013 (EFTA01947123): still describes Visoski's share as a '25% interest in ranch house'",
+   "u": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01947123.pdf",
+   "k": "court"
+  },
+  "S3588": {
+   "t": "Darren Indyke and Epstein, Jun 17, 2014 (EFTA00870192): Indyke asks if King's platform on crimes against children risks 'additional news coverage'; Epstein answers 'good catch, lets use co s or trusts'. Checked on the page image",
+   "u": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00870192.pdf",
+   "k": "court"
+  },
+  "S3589": {
+   "t": "Gary King's campaign letter to Epstein, June 2014 (EFTA00304889): thanks him for 'your personal commitment to raise $50,000.00 for my campaign' and says each separate corporation counts as a separate giver",
+   "u": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00304889.pdf",
+   "k": "court"
+  },
+  "S3590": {
+   "t": "Epstein to Richard Kahn, copied to Visoski, Aug 25, 2014 (EFTA00995794): the jet for Gary King, 'we can arrange to pay through two diffent entities'. Checked on the page image",
+   "u": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00995794.pdf",
+   "k": "court"
+  },
+  "S3591": {
+   "t": "Government of the U.S. Virgin Islands v. Estate of Epstein, First Amended Complaint (EFTA00018778), paragraph 111: Southern Trust's net income for each year from 2013 to 2017, running totals for 2014 to 2017, and 'aggregate income for the period of $656 million'",
+   "u": "https://www.justice.gov/epstein/files/DataSet%208/EFTA00018778.pdf",
+   "k": "court"
   }
  },
  "nodes": [
@@ -18488,7 +18553,7 @@
    "cat": "finance",
    "jur": "USVI",
    "formed": "2011 (as Financial Informatics Inc.)",
-   "role": "Renamed 2012. Described as a 'DNA database and data mining' business; got USVI tax breaks. Defendant in the USVI suit. Epstein signed a J.P. Morgan power of attorney as its President, giving Theta Trading LLC brokerage authority. About $73.7M in assets (Nov 2017). Held a Deutsche Bank Alex. Brown account approved for uncovered option writing. DB brokerage value $8.18M on Jun 20, 2016. USVI entity no. 581871. Its 2019 franchise-tax and annual report was filed July 31, 2019 (after Epstein's arrest), listing Epstein President, Indyke Secretary, Kahn Treasurer, capital $2,249,643, principal office at an Estate address in Charlotte Amalie, signed for Epstein by attorney-in-fact Erika Kellerhals (named in the Doc 194-22 copy), and by Kahn as Treasurer. Amador: only revenue-generating Epstein entity from 2013; told the USVI EDC it did 'biomedical and financial informatics' consulting; expert says records don't support that. Owned 100% by Epstein. Originally incorporated as Financial Infomatics, Inc. (Epstein subscribed 10,000 shares as of Nov 18, 2011; 'FIVI' business plan Feb 2012); renamed Southern Trust by certificate of amendment. Had a <$10M JPM credit line. The Jan–Feb 2012 'Financial Infomatics Virgin Islands' business plan was drafted and sent to Epstein by Cecile de Jongh, prepared with Kellerhals Ferguson. FIVI plan (Feb 2012): sought approval to operate as a 'Protected Cell Company' inside the University of the Virgin Islands Research & Technology Park; stated business was financial- and bio-informatics data mining — retail DNA testing, bioinformatics software, 'genetic and financial algorithms' for stock-market data mining — with servers on St. Thomas and Africa named as the target market; 100% funded by Epstein as founder and CEO (≈$500K cash + $150K equipment); projected revenue $3.0M→$7.03M over five years. The 'Competition Profile' section reads only '???'. Planned staff were listed by title only — no individuals named. Southern Trust lent Barak's Ergo (E.B. 2014) Ltd $1,000,000 in March 2015 (non-recourse, 1%), converted in Jan 2016 into a stake in Sum (E.B.) 2015 LP, for a 33.33% interest and two-thirds of the preferred rights in a vehicle that holds only Reporty shares. Senate Finance Committee: $140M from Leon Black's accounts reached Southern Trust's Deutsche Bank accounts in 2013–2015; most of its revenue came from Black. Its own accounts show it spent almost none of its fee income: year to June 2013, $31.5M in fees against $300K of costs; Jan-Nov 2014, $70M in fees and $3.4M of costs; 2015, $55.0M in fees and $3.56M of costs (staff $1.16M, professional fees $2.05M, office $208K, charity $79.5K); first half of 2017, $8M in fees and $2.0M of costs. At end-2015 it held $389.0M: $110.8M in cash, $19.1M in securities, $154.3M in Southern Financial and $88.1M in the Haze Trust, with $350.2M of retained earnings. Corrected: an earlier note here said, from Deutsche Bank's charts, that Epstein's spending money came from Jeepers and the Haze Trust and not straight from Southern Trust. Those charts leave out transfers inside the bank. His own statements show Southern Trust paying him directly from Nov 9, 2015: 45 transfers and $123,800,000 by June 2019, $71,300,000 of it before February 2018. He sent $23,000,000 back on Nov 23, 2015. For Deutsche Bank's Jan 2017 KYC it described itself as consulting 'relying on Financial and Biomedical algorithms' with 4 employees, estimated gross receipts of $2M and net profit of $1.5M a year, far below the $31.5M-$70M of annual fees in its own statements. What the fees bought, in Epstein's own words (May 2016 email to Black): 'a work of art' priced at '40m per year' since day one, which he offered to cut to $35M; he proposed to oversee Black's audits, 'the TRA BRH assignments' and '2012 amendment options'. Black-side papers on his Apollo holdings (BRH Holdings) were being sent to Epstein by February 2013. The work behind the fees started by July 2012 with Black's GRATs and family trusts, moved in 2013 to his Apollo tax-receivable (TRA) payments and BRH Holdings interests, including who would control Apollo after his death, and by Aug 2014 included a plan to sell Black's TRA contract to his children's trusts. The concrete transfers behind the plan were Black's funding of a series of APO1 GRATs from October 2013. Its second large client: the Rothschild Group's Oct 2015 agreement paid Southern Trust $25M for work on Edmond de Rothschild Holding's 'outstanding matters' with the United States, payable after the bank settled with the Justice Department (penalty of more than $45M, Dec 2015). The signed contracts split it into $10M from the bank and $15M from Ariane de Rothschild and don't mention the Justice Department. Indyke (House deposition, Mar 2026): now owned by the estate; Epstein's 'main operating business' before he died, meant ultimately to provide financial and medical informatics and also doing consulting; Indyke was secretary and a vice president, Kahn is treasurer (204:20-205:4). Kahn testified in 2026 that it was the entity Epstein used for his financial, tax and estate planning work. An unsigned May 28, 2013 letter agreement with two outside accounting firms defines STC's 'Clients' as Epstein, Leon Black (with his Apollo-named entities, wife and children), Mortimer Zuckerman and Bill Gates, and bars the accountants from serving them directly. Gates told the House Oversight Committee in June 2026 that he was never a client of Epstein or any of his entities, and that the document suggests he might be one when he was not (report pp. 84-85). Fee income set against known payers: year to June 2013 $31.5M, exactly Black's two JPMorgan wires that year ($15M on Feb 15 and $16.5M on May 24, 2013); Jan-Nov 2014 $70.0M, exactly Black's eight Deutsche Bank transfers that year; 2015 $54,999,980, exactly the Rothschild wires ($24,999,980) plus Black's $30M; Jan-Mar 2016 none; Jan-Jun 2017 $8.0M, exactly Black's Apr 25, 2017 transfer. So in every period whose books are in the library, Black and Rothschild account for all of the fee income, to the dollar in each period. When JPMorgan dropped Epstein, a second Southern Trust account there sent $22.8M to its Deutsche Bank account: $12,755,048.50 (Oct 7, 2013), $6M (Oct 16, 2013) and $4,003,093.20 (Feb 18, 2014). Its USVI Economic Development Commission report for 2016 shows $13,173,675 of income eligible for its tax benefits and $7,092,966 of ineligible income, with 8 resident employees and $868,869 in wages. The form doesn't say where the income came from; Deutsche Bank's chart shows no Black payment to Southern Trust that year. Epstein's month-end reports cover the second half of 2013, for which Southern Trust's own books aren't in the library: the only fees received from July 2013 to January 2014 were Sinofsky's $1M (September) and Black's $8.5M (October) and $10M (December). Epstein's December 2014 month-end report shows no fee that month either. No month-end reports from December 2015 to January 2017 turn up in the library (searched month by month), so April-December 2016 is the one stretch of 2013-2017 covered by neither Southern Trust's books nor those reports. The 14 month-end reports on file from March 2017 to February 2019 (Mar-Jul and Dec 2017; Jan, Apr and Aug-Nov 2018; Jan-Feb 2019) show no client fee after Black's $8M in April 2017. The money coming in is investment sales, dividends, fund distributions and loan repayments. Deutsche Bank's daily reports for 2016 (sampled about monthly) show its money-market account falling from $103.1M in January to $11.9M at year-end. It rises only once, between Mar 10 and Apr 13, and that rise was Southern Trust's own money: $10,050,926.46 arrived on Apr 11 from a Southern Trust account at another bank (the wire gives the company's address at its Virgin Islands lawyers' office in Havensight), $2M went to Epstein's account the next day, and $10M went out to a Merrill Lynch account on Apr 21. No incoming transfer near $6.3M appears in the reports' large-transaction lists. In February 2016 Epstein had his office start opening a Southern Trust account at Banco Popular with $100,000; no 2016 Banco Popular or FirstBank statements for Southern Trust turn up in the library. The estate's first court accounting valued Southern Trust at $236.8M on the day Epstein died (Aug 10, 2019) and $233.6M at year-end, before appraisal. In 2018 it gave $1,000 each to the campaigns of three VI senators, who returned or donated the money in 2019 (news). Its payment list also shows $10,000 to 'Democratic Congressional' as a political contribution on Oct 29, 2018. In December 2013 it moved $450,000 ($250,000 on Dec 16 and $200,000 on Dec 19) from its Deutsche Bank money-market account to its own FirstBank Puerto Rico accounts. FirstBank's instructions misspelled the name as 'Southwestern Trust Compnay Inc', which Deutsche Bank caught at the time; its 2019 presentation to prosecutors nevertheless listed 'Southwestern Trust Company, Inc.' as a separate suspected Epstein entity. FirstBank's file on its St. Thomas operating account fills in the end. The account opened Dec 7, 2012; a beneficial-owner certification received Feb 26, 2019 names Epstein as 100% owner and the person in control. After his death the bank limited the account to deposits. On Sep 10, 2019 the bank's outside counsel wrote that the account 'was not opened properly' in 2012, because no good-standing certificate was taken after the name change from Financial Infomatics, and said he did not know who owned the shares. The next day the remaining directors, Indyke and Kahn, signed a consent calling Epstein 'the sole shareholder, a director and President' and approving $12,869.63 to UnitedHealthcare for staff health cover, a payment Cecile de Jongh had asked the bank to release. On Oct 10, 2019 Kahn asked to move the whole operating balance, $647,919, into the Southern Trust payroll account, the only one being kept; the operating account closed Oct 18, 2019. On Dec 4, 2014 its Deutsche Bank money-market account, then holding $91.5 million, wired $3,000,001.78 to IGO Company's FirstBank account to pay for Epstein's Coinbase shares. Its 2015 financial statements list IGO LLC among its subsidiaries, carried at about $3.0 million. EDC dates (EDA memo, Jul 2019): applied Sep 21, 2012; approved May 31, 2013 for ten years from Feb 1, 2013 to Jan 31, 2023 (90% off income tax, 100% off gross receipts tax). On Oct 4, 2013 the EDA sent Erika Kellerhals revised certificate wording, 'as approved by Governor de Jongh': a 'Category IIA designated service business providing an extensive DNA database and to develop a data-mining platform', with 'All of the Beneficiary's databases and clients' outside the Virgin Islands. A compliance review opened in Aug 2018 was completed on Nov 15, 2018 and found it in compliance for Feb 2013-Dec 2017. Epstein's Dec 2013 banking affidavit says he 'owns and is the Chief Executive Officer of Southern Trust Company'. Compliance, 2013-17 (EDC report completed Nov 15, 2018): net ordinary income of $50,227,528 (2013), $67,529,822 (2014), $52,793,729 (2015), $4,751,300 (2016) and $17,058,555 (2017), $192,360,934 in all. Tax exemptions came to 'about $73,600,000', of which 'Mr. Epstein's income tax exemption approximated $71,328,241', because the company filed as an S-corporation and its income passed to him. Against that it documented $354,880 of charitable contributions ($104,880 over the minimum), $628,472 of capital investment and seven to nine employees. The EDC's own cost-benefit figure was about $22,200 of economic output for every $100,000 of tax forgone. The report notes a Sep 5, 2018 letter from the banking regulator that Southern Trust 'is not registered to transact securities business', and found it in compliance on every condition. Its giving tested against the bank: the gifts on its own 2016-17 lists match checks that cleared its FirstBank operating account, including $5,500 (Mar 2016), $10,000 and $15,000 (May 2016), $20,000 on Dec 30, 2016 and again on Jan 11, 2017 (the January check image shows Lutheran Social Services of the V.I. as payee, and the December one appears to as well), $1,500 and $4,200 (Oct 2017) and $25,000 (Jan 22, 2018, the balance due for 2017); a $56,000 check cleared on Jan 28, 2014, matching the 2013 gift to the Department of Education. A $250 gift and a $500 gift were not found at the listed dates. Payees were read from the images for those two checks only; the rest are matched by amount and date. In April 2019 it wrote $250,000 checks to Fidelity Brokerage Services LLC and Charles Schwab & Co., both cleared Apr 15. After Epstein's death its payroll account became a collection point: $5,566,408.92 from Darren K. Indyke PLLC's attorney trust account (Nov 20, 2019), $9,238,007.10 from HBRK Associates in seven wires labelled NES, LSJE, Neptune, Plan D, Hyperion, Zorro and JEGE (Dec 12), and $24,044,300.07 from Southern Country International (Dec 23). It sent $13,000,000 to Interactive Brokers that day and held $26.2M on Jan 31, 2020. Its Charles Schwab account was the vehicle for the Marrakesh palace. Opened Apr 11, 2019 with FirstBank check 1997 for $250,000 and a $2,000,000 wire from its Deutsche Bank account (Apr 17), it received $17,505,911.64 from Southern Country International's Schwab account on Jun 24-25 and wired 11.15 million euros ($12,708,324) to Zurich on Jun 26. Kahn had the wire recalled the next day and Southern Trust bore a $113,527.80 loss on the currency. A $14,950,000 request signed by Kahn and Epstein on Jul 5 was cancelled on Jul 9. By Jul 10 the account held no investments. On Jul 15, 2019, nine days after Epstein's arrest, it wired $9,000,000 to six HBRK Associates accounts at TD Bank: $3,000,000 for LSJE, $1,500,000 each for NES and Zorro, and $1,000,000 each for Neptune, Hyperion and JEGE. HBRK's $9.24 million of Dec 12, 2019 came back from these accounts and the Plan D account; the JEGE payment equals that account's Sep 30 balance to the cent. The statements do not name the bank the July wires came from. The estate valued Southern Trust at $236,766,444 on the day Epstein died and $233,611,964 at year-end. The FBI's case on the post-death transfers closed on Feb 12, 2024 after prosecutors in the Virgin Islands declined to pursue it. The Virgin Islands government dates Southern Country International's $24 million transfer to it to Dec 18, 2019, the day before the estate's checks, and says the estate did not disclose it for more than four months; FirstBank posted the check on Dec 23. Where its money sat: the last valuation report found, for Feb 28, 2019, shows $51.6 million in the Honeycomb hedge fund; $44.7 million of private investments at cost, mostly the two Valar venture funds, which the report values at $90.4 million; $29.3 million at Interactive Brokers (cash, bank preferreds and defence stocks); $24.2 million at Merrill Lynch; $2.9 million at Deutsche Bank; and under $1 million at FirstBank and Banco Popular. That is about $153 million at the report's carrying values, or $206 million with the Valar funds at fair value; the estate put it at $236.8 million when Epstein died. Its Interactive Brokers account dates from August 2017, when Darren Indyke drafted the answers to the broker's questionnaire. Where it came from and went: the Merrill Lynch account was stocked in 2017 with shares moved in kind from Southern Financial's Deutsche Bank account and sold there, 100,000 Apple shares on Mar 31 ($14.37M) and Bank of New York Mellon, General Motors and General Electric shares in July ($17.19M). After the July 2019 indictment Honeycomb forced it to redeem about $70 million. The Valar stake was never sold and is the largest asset the estate still holds (news). On Sep 28, 2016 it sent $3,738,277 through the Butterfly Trust to FT Real Estate in a single day. From Sep 18, 2017 it had an investment advisory agreement with Alpha Group Capital LLC, a firm set up by a banker who had just left JPMorgan (news): the proposal was $500,000 a year for two years, and the invoices seen bill $62,500 and later $25,000 a quarter. Trades the adviser executed with other dealers through an Alpha Group account settled into its Interactive Brokers accounts; in December 2018, unpaid since June, he offered to close that account if Epstein paid him $300,000 to end the contract. Morgan Stanley: on Aug 18, 2017 the bank's risk officer wrote to Southern Trust, care of Epstein and Indyke, ending its brokerage account by agreement 'in our mutual interests', with 30 days to move it and no new positions; no reason is given. The adviser's pay: Kahn's tally of Dec 5, 2018 shows $158,093 of fees paid to the end of June 2018. Its Morgan Stanley account was opened on Apr 10, 2015 with a $5,000,000 wire Epstein approved and an 'IPO certification' so it could 'partake in new issues'; Fitbit shares were allocated to it that June. It held about $30.7 million by Jul 31, 2017 (my reading of scanned tables) and its securities were at Interactive Brokers by the end of that year. In July 2016 Kahn called the Deutsche Bank, Morgan Stanley and Merrill Lynch accounts 'all 3 STC brokerage accounts'. In November 2017 the outside adviser planned for the dealers to 'see Alpha Group as their trading counterparty yet everything will still flow to STC and SFLLC'. At JPMorgan it had a small trading account in 2013, $6,136,918 on Apr 30: ten new-issue trades between March 15 and April 3, each sold within days, for a net loss of $5,927. In January 2019 a redrafted Jawbone Health Hub letter named Southern Trust, not Epstein, as 'Senior Advisor' with an option on 50 basis points; the company had asked that the holder 'not be Mort'. In October 2015 it lent Mort $1,250,000 for a Jawbone share purchase. On Jul 24, 2019, 18 days after the arrest, it wired $2,536,513.89 from its Charles Schwab account to LSJE's FirstBank operating account, marked 'FUNDING OPERATING ACCOUNT', nine days after sending $3,000,000 to HBRK's LSJE account at TD Bank. Its Schwab account, by Schwab's own Jul 10, 2019 table, had taken in $33.4 million (mostly cash journaled from Southern Country International and the returned Morocco wire) and paid out $12.9 million, leaving about $20.5 million in cash and no investments. Only $11.5 million of that can be traced out ($9 million on Jul 15 and $2.54 million on Jul 24). Its Deutsche Bank checking in April 2019 was a pass-through as it left the bank: $7.07M from its Merrill Lynch account and $5.5M from Southern Financial came in and went straight out to Valar, Schwab, Fidelity and Epstein's personal account. The last $91,098.69 left on May 3, 2019 for another Southern Trust account. On Apr 20, 2017 it received from Plan D the $30.5 million that BV70 LLC had lent Plan D, and that day sent $3 million to Epstein, $3 million to Valar Global Fund III and $17 million to its second Deutsche Bank account; five days later Leon and Debra Black paid it $8 million directly. The $17 million it set aside on Apr 20, 2017 sat in a Deutsche Bank AG 'Preferred Banking' account earning interest until October 2017. It was then drawn down in $2-4 million transfers: $6 million (October) and $3 million (December 2017) to its money-market account, which paid Valar Fund III's capital call; $3 million to Southern Financial's Preferred Banking account (Jan 12, 2018, 'REPAY TRANSFER JAN 11TH'), repaying $3 million that account had advanced to Southern Trust's money market two days earlier; and $6 million to Epstein's personal checking (Feb 12, Mar 5 and Mar 8, 2018). Its last outflows were $400,000 to Prytanee on Mar 7, 2018 (the manager's 'refill') and $100,000 back to its own money market on Mar 29; by April 2018 about $100,000 was left, still $102,495 in mid-May 2018. Black demanded his loans back in early 2018. At the end of 2019 it held about $25.9 million at FirstBank (about $26.2 million on Jan 31, 2020) and the $13 million it had wired to its Interactive Brokers account on Dec 23 to be put in an interest-bearing money-market account. No Interactive Brokers statement is in the files read, so what became of that money is not shown. In February-March 2018 Epstein's checking passed that $6M on mostly to his companies (net $2.4M), American Express ($1.93M) and lawyers ($406,000). From March 2018 Southern Financial's Preferred Banking deposit took over as its cash reserve: $5M on Mar 29, 2018 ($2.5M of it passed to Epstein's personal checking on Apr 26) and $1.54M on Jan 8, 2019, the day it paid Valar Fund III $2.5M. In June-December 2018 its money market was the pass-through for the Haze Trust's deposit: of $43.5M that came in on the same days the Haze money moved, it sent $14.5M to Epstein's personal checking, $10M to Plan D for Black's loan and $23M to Honeycomb Partners (with $10M from its own other accounts in June: $8M from its Merrill Lynch account on Jun 20 and $2M from its Deutsche Bank brokerage account on Jun 21). On Mar 5, 2019 it paid $2.4M into Barak's Ergo account at Bank Leumi for its two-thirds share of the Carbyne warrant exercise; when the bank asked who controlled each investor, Indyke asked Epstein whether he still wanted his name kept off the investment, and Epstein agreed to be named. After Epstein's death its Carbyne interest is not itemised in the estate's accountings; in March 2020 Carbyne said it was in contact with the estate to buy back the stake, and in April 2020 the partnership's shares were put up for sale (news). No record found shows what Southern Trust received. On Mar 28, 2019 its Merrill Lynch account sent the money market $8M, which with $10M of returned Haze Trust money paid Honeycomb Partners $20M on Mar 28-29, its last Honeycomb investment. Its Interactive Brokers account was still trading in March 2019 (about $3.52M of Facebook call options on Mar 11 and $1.51M of Allergan shares on Mar 13, ordered by Kahn); no money is seen leaving it before Epstein's death. Its FirstBank operating account took in $866,905.25 on Jun 11, 2019, the day Fidelity wired Epstein $2.5M, and $3,591.16 on Jul 3; neither statement line names the sender (my reading: both from its Fidelity account as Fidelity closed it). Two $100,000 wires left that operating account on Jul 2, 2019, four days before the arrest; no Epstein company account produced from FirstBank or TD Bank shows a matching credit on Jul 2-3 (the seven HBRK company accounts and HBRK's own account at TD Bank, Southern Trust's payroll account, LSJE, FT Real Estate, Epstein's personal account, and the Fedwire advices of Cypress, Laurel, Nautilus, Gratitude America and the VI Foundation), so the receiver is not in the files. After Epstein's death its FirstBank payroll account, signed for by Indyke as the signatures read, paid Valar $450,000 (Sep 11, 2019), Seaford Avenue Capital $281,836 (Nov 4), the Humane Society of St. Thomas $50,000 (Nov 21), the V.I. Bureau of Internal Revenue $268,542.64 (Dec 31) and its accountants $17,000 (January 2020), and on Jan 13, 2020 received $348,667.02 from its own Banco Popular account. On Mar 1, 2016 it opened a brokerage account at Wells Fargo Advisors with $10,000,000 and its own Banco Popular account with $300,000, both from its Deutsche Bank money market. At Wells Fargo it bought 5,000 Apple shares ($502,591) on Mar 2, 2016 and took 5,300 shares of a TPG Specialty Lending secondary offering at $16.42 to flip, the same quick-sale approach later used in the 2018 'syndicate'. Kahn's ledger of April 2016 shows Leon Black's fees into Southern Trust's JPMorgan and Deutsche Bank accounts: $50M in 2013, $70M in 2014 and $30M in 2015, $150M in all, with nothing from January to early April 2016. FirstBank's subpoena response of March 2020 lists the payroll account that held about $26.2M as, by my reading of the bank's table, restricted to credits only, like several other Epstein company accounts; its operating account is shown closed on Oct 18, 2019. Its JPMorgan investment account (the small trading account) sent its $4.99M to Pershing in October 2013: $1,665,414.47 in cash on Oct 7, 15 and 21 and $3,325,610 of securities. Epstein's office counted Leon Black's April 2014 payments as 'STC Fees - Leon $25,000,000' in its monthly asset summary. At May 31, 2014 Southern Trust held $51.2M of cash, the largest cash balance of any Epstein entity. WHERE ITS DEUTSCHE BANK CASH WENT (October 2013 to April 2019, read month by month; 63 of 67 money-market statements turned up). Epstein himself: $121.3M, and he put $23M back. Hedge fund Honeycomb: $64.0M. Its own brokerage accounts: $53.3M, and $45.0M came back as cash (Morgan Stanley $26.3M, Merrill Lynch $10.0M, Wells Fargo $10.0M, Fidelity $5.0M, Charles Schwab $2.0M). The Haze Trust: $23.0M on Nov 22, 2016, the day before the trust paid $30M for two of Black's artworks; $10M came back in October 2018 (corrected Dec 23, 2026: that $23.0M was first listed here as going to Southern Trust's own Deutsche Bank brokerage account). The Valar venture funds: $37.05M. Southern Financial: $17.1M, against $80.5M that came from it. Its own operating and payroll accounts at FirstBank and Banco Popular: about $11.6M. Plan D: $10.0M, to repay Leon Black's loan. The firms that ran Epstein's affairs: $4.75M to Darren Indyke's law practice and $3.36M to HBRK Associates. The Butterfly Trust: $4.5M. Carbyne through Ergo: $3.4M. Coinbase through IGO: $3.0M. Seaford's car loans: $2.3M. The art partnership Prytanee: $1.9M. Jawbone through Mort: $1.25M. Everything else comes to under $2.5M: JSC Interiors $500,000, AdFin $250,000, Terje Rød-Larsen $250,000, the adviser Alpha Group $241,886, Cecile de Jongh $200,000, a super PAC $75,000, Novamente $90,000, the accountants Marks Paneth $71,410, the law firm Nelson Mullins $50,000, a St. Thomas internet contractor about $286,000, Caribbean Auto Mart $77,412, and $1,232.25 of travel expenses to L H Summers Economic Consulting LLC (November 2014). Black's $126.5M and the Rothschild group's $25.0M were the largest outside money coming in, but it all mixed in one account, so no payment out can be tied to one client's fee. About $2.0M that left in January 2017 can't be placed, because that month's statement was not found. WHAT ITS BROKERAGE ACCOUNTS DID (2014 to February 2019; my arithmetic). About $85.2M went in: $46.3M of cash to Morgan Stanley, Merrill Lynch and Wells Fargo, $31.6M of shares from Southern Financial to Merrill Lynch in 2017, and $7.4M already in the Deutsche Bank brokerage account or moved there from JPMorgan. By Feb 28, 2019 $32.4M had come out and $53.5M was left at Merrill Lynch and Interactive Brokers, about $86.0M in all. So nearly five years of trading made less than $1M, if nothing else moved. The Deutsche Bank brokerage account was small and quiet: $6.5M at the end of 2013, $7.4M in 2014, $7.9M in 2016, $8.6M in 2017 and $5.2M in 2018. It lost about $655,000 on a British building-society bond (bought for $3,458,171 in April 2014, sold for $2,802,777 in December 2017) and about $158,000 on Buckeye Partners notes. $4.0M left it in 2018 with no destination shown; the month's figures fit Merrill Lynch, to buy Carvana shares in September (my reading). WHAT IT REPORTED TO THE TAX-BREAK AGENCY. Its return also covers Southern Financial and the Haze Trust. For 2013 it reported $51,000,000 of sales and $14.4M of other income. For 2014 it reported $70,000,000 of sales and other income of minus $22,330,278, plus $4,089,102 that did not count for tax benefits. My reading: the 2014 loss is mostly the JPMorgan shares and the exit from the Highbridge fund (see Haze Trust). The full reports, 92 and 67 pages, are not in the release; only their first pages are.",
+   "role": "Renamed 2012. Described as a 'DNA database and data mining' business; got USVI tax breaks. Defendant in the USVI suit. Epstein signed a J.P. Morgan power of attorney as its President, giving Theta Trading LLC brokerage authority. About $73.7M in assets (Nov 2017). Held a Deutsche Bank Alex. Brown account approved for uncovered option writing. DB brokerage value $8.18M on Jun 20, 2016. USVI entity no. 581871. Its 2019 franchise-tax and annual report was filed July 31, 2019 (after Epstein's arrest), listing Epstein President, Indyke Secretary, Kahn Treasurer, capital $2,249,643, principal office at an Estate address in Charlotte Amalie, signed for Epstein by attorney-in-fact Erika Kellerhals (named in the Doc 194-22 copy), and by Kahn as Treasurer. Amador: only revenue-generating Epstein entity from 2013; told the USVI EDC it did 'biomedical and financial informatics' consulting; expert says records don't support that. Owned 100% by Epstein. Originally incorporated as Financial Infomatics, Inc. (Epstein subscribed 10,000 shares as of Nov 18, 2011; 'FIVI' business plan Feb 2012); renamed Southern Trust by certificate of amendment. Had a <$10M JPM credit line. The Jan–Feb 2012 'Financial Infomatics Virgin Islands' business plan was drafted and sent to Epstein by Cecile de Jongh, prepared with Kellerhals Ferguson. FIVI plan (Feb 2012): sought approval to operate as a 'Protected Cell Company' inside the University of the Virgin Islands Research & Technology Park; stated business was financial- and bio-informatics data mining — retail DNA testing, bioinformatics software, 'genetic and financial algorithms' for stock-market data mining — with servers on St. Thomas and Africa named as the target market; 100% funded by Epstein as founder and CEO (≈$500K cash + $150K equipment); projected revenue $3.0M→$7.03M over five years. The 'Competition Profile' section reads only '???'. Planned staff were listed by title only — no individuals named. Southern Trust lent Barak's Ergo (E.B. 2014) Ltd $1,000,000 in March 2015 (non-recourse, 1%), converted in Jan 2016 into a stake in Sum (E.B.) 2015 LP, for a 33.33% interest and two-thirds of the preferred rights in a vehicle that holds only Reporty shares. Senate Finance Committee: $140M from Leon Black's accounts reached Southern Trust's Deutsche Bank accounts in 2013–2015; most of its revenue came from Black. Its own accounts show it spent almost none of its fee income: year to June 2013, $31.5M in fees against $300K of costs; Jan-Nov 2014, $70M in fees and $3.4M of costs; 2015, $55.0M in fees and $3.56M of costs (staff $1.16M, professional fees $2.05M, office $208K, charity $79.5K); first half of 2017, $8M in fees and $2.0M of costs. At end-2015 it held $389.0M: $110.8M in cash, $19.1M in securities, $154.3M in Southern Financial and $88.1M in the Haze Trust, with $350.2M of retained earnings. Corrected: an earlier note here said, from Deutsche Bank's charts, that Epstein's spending money came from Jeepers and the Haze Trust and not straight from Southern Trust. Those charts leave out transfers inside the bank. His own statements show Southern Trust paying him directly from Nov 9, 2015: 45 transfers and $123,800,000 by June 2019, $71,300,000 of it before February 2018. He sent $23,000,000 back on Nov 23, 2015. For Deutsche Bank's Jan 2017 KYC it described itself as consulting 'relying on Financial and Biomedical algorithms' with 4 employees, estimated gross receipts of $2M and net profit of $1.5M a year, far below the $31.5M-$70M of annual fees in its own statements. What the fees bought, in Epstein's own words (May 2016 email to Black): 'a work of art' priced at '40m per year' since day one, which he offered to cut to $35M; he proposed to oversee Black's audits, 'the TRA BRH assignments' and '2012 amendment options'. Black-side papers on his Apollo holdings (BRH Holdings) were being sent to Epstein by February 2013. The work behind the fees started by July 2012 with Black's GRATs and family trusts, moved in 2013 to his Apollo tax-receivable (TRA) payments and BRH Holdings interests, including who would control Apollo after his death, and by Aug 2014 included a plan to sell Black's TRA contract to his children's trusts. The concrete transfers behind the plan were Black's funding of a series of APO1 GRATs from October 2013. Its second large client: the Rothschild Group's Oct 2015 agreement paid Southern Trust $25M for work on Edmond de Rothschild Holding's 'outstanding matters' with the United States, payable after the bank settled with the Justice Department (penalty of more than $45M, Dec 2015). The signed contracts split it into $10M from the bank and $15M from Ariane de Rothschild and don't mention the Justice Department. Indyke (House deposition, Mar 2026): now owned by the estate; Epstein's 'main operating business' before he died, meant ultimately to provide financial and medical informatics and also doing consulting; Indyke was secretary and a vice president, Kahn is treasurer (204:20-205:4). Kahn testified in 2026 that it was the entity Epstein used for his financial, tax and estate planning work. An unsigned May 28, 2013 letter agreement with two outside accounting firms defines STC's 'Clients' as Epstein, Leon Black (with his Apollo-named entities, wife and children), Mortimer Zuckerman and Bill Gates, and bars the accountants from serving them directly. Gates told the House Oversight Committee in June 2026 that he was never a client of Epstein or any of his entities, and that the document suggests he might be one when he was not (report pp. 84-85). Fee income set against known payers: year to June 2013 $31.5M, exactly Black's two JPMorgan wires that year ($15M on Feb 15 and $16.5M on May 24, 2013); Jan-Nov 2014 $70.0M, exactly Black's eight Deutsche Bank transfers that year; 2015 $54,999,980, exactly the Rothschild wires ($24,999,980) plus Black's $30M; Jan-Mar 2016 none; Jan-Jun 2017 $8.0M, exactly Black's Apr 25, 2017 transfer. So in every period whose books are in the library, Black and Rothschild account for all of the fee income, to the dollar in each period. When JPMorgan dropped Epstein, a second Southern Trust account there sent $22.8M to its Deutsche Bank account: $12,755,048.50 (Oct 7, 2013), $6M (Oct 16, 2013) and $4,003,093.20 (Feb 18, 2014). Its USVI Economic Development Commission report for 2016 shows $13,173,675 of income eligible for its tax benefits and $7,092,966 of ineligible income, with 8 resident employees and $868,869 in wages. The form doesn't say where the income came from; Deutsche Bank's chart shows no Black payment to Southern Trust that year. Epstein's month-end reports cover the second half of 2013, for which Southern Trust's own books aren't in the library: the only fees received from July 2013 to January 2014 were Sinofsky's $1M (September) and Black's $8.5M (October) and $10M (December). Epstein's December 2014 month-end report shows no fee that month either. No month-end reports from December 2015 to January 2017 turn up in the library (searched month by month), so April-December 2016 is the one stretch of 2013-2017 covered by neither Southern Trust's books nor those reports. The 14 month-end reports on file from March 2017 to February 2019 (Mar-Jul and Dec 2017; Jan, Apr and Aug-Nov 2018; Jan-Feb 2019) show no client fee after Black's $8M in April 2017. The money coming in is investment sales, dividends, fund distributions and loan repayments. Deutsche Bank's daily reports for 2016 (sampled about monthly) show its money-market account falling from $103.1M in January to $11.9M at year-end. It rises only once, between Mar 10 and Apr 13, and that rise was Southern Trust's own money: $10,050,926.46 arrived on Apr 11 from a Southern Trust account at another bank (the wire gives the company's address at its Virgin Islands lawyers' office in Havensight), $2M went to Epstein's account the next day, and $10M went out to a Merrill Lynch account on Apr 21. No incoming transfer near $6.3M appears in the reports' large-transaction lists. In February 2016 Epstein had his office start opening a Southern Trust account at Banco Popular with $100,000; no 2016 Banco Popular or FirstBank statements for Southern Trust turn up in the library. The estate's first court accounting valued Southern Trust at $236.8M on the day Epstein died (Aug 10, 2019) and $233.6M at year-end, before appraisal. In 2018 it gave $1,000 each to the campaigns of three VI senators, who returned or donated the money in 2019 (news). Its payment list also shows $10,000 to 'Democratic Congressional' as a political contribution on Oct 29, 2018. In December 2013 it moved $450,000 ($250,000 on Dec 16 and $200,000 on Dec 19) from its Deutsche Bank money-market account to its own FirstBank Puerto Rico accounts. FirstBank's instructions misspelled the name as 'Southwestern Trust Compnay Inc', which Deutsche Bank caught at the time; its 2019 presentation to prosecutors nevertheless listed 'Southwestern Trust Company, Inc.' as a separate suspected Epstein entity. FirstBank's file on its St. Thomas operating account fills in the end. The account opened Dec 7, 2012; a beneficial-owner certification received Feb 26, 2019 names Epstein as 100% owner and the person in control. After his death the bank limited the account to deposits. On Sep 10, 2019 the bank's outside counsel wrote that the account 'was not opened properly' in 2012, because no good-standing certificate was taken after the name change from Financial Infomatics, and said he did not know who owned the shares. The next day the remaining directors, Indyke and Kahn, signed a consent calling Epstein 'the sole shareholder, a director and President' and approving $12,869.63 to UnitedHealthcare for staff health cover, a payment Cecile de Jongh had asked the bank to release. On Oct 10, 2019 Kahn asked to move the whole operating balance, $647,919, into the Southern Trust payroll account, the only one being kept; the operating account closed Oct 18, 2019. On Dec 4, 2014 its Deutsche Bank money-market account, then holding $91.5 million, wired $3,000,001.78 to IGO Company's FirstBank account to pay for Epstein's Coinbase shares. Its 2015 financial statements list IGO LLC among its subsidiaries, carried at about $3.0 million. EDC dates (EDA memo, Jul 2019): applied Sep 21, 2012; approved May 31, 2013 for ten years from Feb 1, 2013 to Jan 31, 2023 (90% off income tax, 100% off gross receipts tax). On Oct 4, 2013 the EDA sent Erika Kellerhals revised certificate wording, 'as approved by Governor de Jongh': a 'Category IIA designated service business providing an extensive DNA database and to develop a data-mining platform', with 'All of the Beneficiary's databases and clients' outside the Virgin Islands. A compliance review opened in Aug 2018 was completed on Nov 15, 2018 and found it in compliance for Feb 2013-Dec 2017. Epstein's Dec 2013 banking affidavit says he 'owns and is the Chief Executive Officer of Southern Trust Company'. Compliance, 2013-17 (EDC report completed Nov 15, 2018): net ordinary income of $50,227,528 (2013), $67,529,822 (2014), $52,793,729 (2015), $4,751,300 (2016) and $17,058,555 (2017), $192,360,934 in all. Tax exemptions came to 'about $73,600,000', of which 'Mr. Epstein's income tax exemption approximated $71,328,241', because the company filed as an S-corporation and its income passed to him. Against that it documented $354,880 of charitable contributions ($104,880 over the minimum), $628,472 of capital investment and seven to nine employees. The EDC's own cost-benefit figure was about $22,200 of economic output for every $100,000 of tax forgone. The report notes a Sep 5, 2018 letter from the banking regulator that Southern Trust 'is not registered to transact securities business', and found it in compliance on every condition. Its giving tested against the bank: the gifts on its own 2016-17 lists match checks that cleared its FirstBank operating account, including $5,500 (Mar 2016), $10,000 and $15,000 (May 2016), $20,000 on Dec 30, 2016 and again on Jan 11, 2017 (the January check image shows Lutheran Social Services of the V.I. as payee, and the December one appears to as well), $1,500 and $4,200 (Oct 2017) and $25,000 (Jan 22, 2018, the balance due for 2017); a $56,000 check cleared on Jan 28, 2014, matching the 2013 gift to the Department of Education. A $250 gift and a $500 gift were not found at the listed dates. Payees were read from the images for those two checks only; the rest are matched by amount and date. In April 2019 it wrote $250,000 checks to Fidelity Brokerage Services LLC and Charles Schwab & Co., both cleared Apr 15. After Epstein's death its payroll account became a collection point: $5,566,408.92 from Darren K. Indyke PLLC's attorney trust account (Nov 20, 2019), $9,238,007.10 from HBRK Associates in seven wires labelled NES, LSJE, Neptune, Plan D, Hyperion, Zorro and JEGE (Dec 12), and $24,044,300.07 from Southern Country International (Dec 23). It sent $13,000,000 to Interactive Brokers that day and held $26.2M on Jan 31, 2020. Its Charles Schwab account was the vehicle for the Marrakesh palace. Opened Apr 11, 2019 with FirstBank check 1997 for $250,000 and a $2,000,000 wire from its Deutsche Bank account (Apr 17), it received $17,505,911.64 from Southern Country International's Schwab account on Jun 24-25 and wired 11.15 million euros ($12,708,324) to Zurich on Jun 26. Kahn had the wire recalled the next day and Southern Trust bore a $113,527.80 loss on the currency. A $14,950,000 request signed by Kahn and Epstein on Jul 5 was cancelled on Jul 9. By Jul 10 the account held no investments. On Jul 15, 2019, nine days after Epstein's arrest, it wired $9,000,000 to six HBRK Associates accounts at TD Bank: $3,000,000 for LSJE, $1,500,000 each for NES and Zorro, and $1,000,000 each for Neptune, Hyperion and JEGE. HBRK's $9.24 million of Dec 12, 2019 came back from these accounts and the Plan D account; the JEGE payment equals that account's Sep 30 balance to the cent. The statements do not name the bank the July wires came from. The estate valued Southern Trust at $236,766,444 on the day Epstein died and $233,611,964 at year-end. The FBI's case on the post-death transfers closed on Feb 12, 2024 after prosecutors in the Virgin Islands declined to pursue it. The Virgin Islands government dates Southern Country International's $24 million transfer to it to Dec 18, 2019, the day before the estate's checks, and says the estate did not disclose it for more than four months; FirstBank posted the check on Dec 23. Where its money sat: the last valuation report found, for Feb 28, 2019, shows $51.6 million in the Honeycomb hedge fund; $44.7 million of private investments at cost, mostly the two Valar venture funds, which the report values at $90.4 million; $29.3 million at Interactive Brokers (cash, bank preferreds and defence stocks); $24.2 million at Merrill Lynch; $2.9 million at Deutsche Bank; and under $1 million at FirstBank and Banco Popular. That is about $153 million at the report's carrying values, or $206 million with the Valar funds at fair value; the estate put it at $236.8 million when Epstein died. Its Interactive Brokers account dates from August 2017, when Darren Indyke drafted the answers to the broker's questionnaire. Where it came from and went: the Merrill Lynch account was stocked in 2017 with shares moved in kind from Southern Financial's Deutsche Bank account and sold there, 100,000 Apple shares on Mar 31 ($14.37M) and Bank of New York Mellon, General Motors and General Electric shares in July ($17.19M). After the July 2019 indictment Honeycomb forced it to redeem about $70 million. The Valar stake was never sold and is the largest asset the estate still holds (news). On Sep 28, 2016 it sent $3,738,277 through the Butterfly Trust to FT Real Estate in a single day. From Sep 18, 2017 it had an investment advisory agreement with Alpha Group Capital LLC, a firm set up by a banker who had just left JPMorgan (news): the proposal was $500,000 a year for two years, and the invoices seen bill $62,500 and later $25,000 a quarter. Trades the adviser executed with other dealers through an Alpha Group account settled into its Interactive Brokers accounts; in December 2018, unpaid since June, he offered to close that account if Epstein paid him $300,000 to end the contract. Morgan Stanley: on Aug 18, 2017 the bank's risk officer wrote to Southern Trust, care of Epstein and Indyke, ending its brokerage account by agreement 'in our mutual interests', with 30 days to move it and no new positions; no reason is given. The adviser's pay: Kahn's tally of Dec 5, 2018 shows $158,093 of fees paid to the end of June 2018. Its Morgan Stanley account was opened on Apr 10, 2015 with a $5,000,000 wire Epstein approved and an 'IPO certification' so it could 'partake in new issues'; Fitbit shares were allocated to it that June. It held about $30.7 million by Jul 31, 2017 (my reading of scanned tables) and its securities were at Interactive Brokers by the end of that year. In July 2016 Kahn called the Deutsche Bank, Morgan Stanley and Merrill Lynch accounts 'all 3 STC brokerage accounts'. In November 2017 the outside adviser planned for the dealers to 'see Alpha Group as their trading counterparty yet everything will still flow to STC and SFLLC'. At JPMorgan it had a small trading account in 2013, $6,136,918 on Apr 30: ten new-issue trades between March 15 and April 3, each sold within days, for a net loss of $5,927. In January 2019 a redrafted Jawbone Health Hub letter named Southern Trust, not Epstein, as 'Senior Advisor' with an option on 50 basis points; the company had asked that the holder 'not be Mort'. In October 2015 it lent Mort $1,250,000 for a Jawbone share purchase. On Jul 24, 2019, 18 days after the arrest, it wired $2,536,513.89 from its Charles Schwab account to LSJE's FirstBank operating account, marked 'FUNDING OPERATING ACCOUNT', nine days after sending $3,000,000 to HBRK's LSJE account at TD Bank. Its Schwab account, by Schwab's own Jul 10, 2019 table, had taken in $33.4 million (mostly cash journaled from Southern Country International and the returned Morocco wire) and paid out $12.9 million, leaving about $20.5 million in cash and no investments. Only $11.5 million of that can be traced out ($9 million on Jul 15 and $2.54 million on Jul 24). Its Deutsche Bank checking in April 2019 was a pass-through as it left the bank: $7.07M from its Merrill Lynch account and $5.5M from Southern Financial came in and went straight out to Valar, Schwab, Fidelity and Epstein's personal account. The last $91,098.69 left on May 3, 2019 for another Southern Trust account. On Apr 20, 2017 it received from Plan D the $30.5 million that BV70 LLC had lent Plan D, and that day sent $3 million to Epstein, $3 million to Valar Global Fund III and $17 million to its second Deutsche Bank account; five days later Leon and Debra Black paid it $8 million directly. The $17 million it set aside on Apr 20, 2017 sat in a Deutsche Bank AG 'Preferred Banking' account earning interest until October 2017. It was then drawn down in $2-4 million transfers: $6 million (October) and $3 million (December 2017) to its money-market account, which paid Valar Fund III's capital call; $3 million to Southern Financial's Preferred Banking account (Jan 12, 2018, 'REPAY TRANSFER JAN 11TH'), repaying $3 million that account had advanced to Southern Trust's money market two days earlier; and $6 million to Epstein's personal checking (Feb 12, Mar 5 and Mar 8, 2018). Its last outflows were $400,000 to Prytanee on Mar 7, 2018 (the manager's 'refill') and $100,000 back to its own money market on Mar 29; by April 2018 about $100,000 was left, still $102,495 in mid-May 2018. Black demanded his loans back in early 2018. At the end of 2019 it held about $25.9 million at FirstBank (about $26.2 million on Jan 31, 2020) and the $13 million it had wired to its Interactive Brokers account on Dec 23 to be put in an interest-bearing money-market account. No Interactive Brokers statement is in the files read, so what became of that money is not shown. In February-March 2018 Epstein's checking passed that $6M on mostly to his companies (net $2.4M), American Express ($1.93M) and lawyers ($406,000). From March 2018 Southern Financial's Preferred Banking deposit took over as its cash reserve: $5M on Mar 29, 2018 ($2.5M of it passed to Epstein's personal checking on Apr 26) and $1.54M on Jan 8, 2019, the day it paid Valar Fund III $2.5M. In June-December 2018 its money market was the pass-through for the Haze Trust's deposit: of $43.5M that came in on the same days the Haze money moved, it sent $14.5M to Epstein's personal checking, $10M to Plan D for Black's loan and $23M to Honeycomb Partners (with $10M from its own other accounts in June: $8M from its Merrill Lynch account on Jun 20 and $2M from its Deutsche Bank brokerage account on Jun 21). On Mar 5, 2019 it paid $2.4M into Barak's Ergo account at Bank Leumi for its two-thirds share of the Carbyne warrant exercise; when the bank asked who controlled each investor, Indyke asked Epstein whether he still wanted his name kept off the investment, and Epstein agreed to be named. After Epstein's death its Carbyne interest is not itemised in the estate's accountings; in March 2020 Carbyne said it was in contact with the estate to buy back the stake, and in April 2020 the partnership's shares were put up for sale (news). No record found shows what Southern Trust received. On Mar 28, 2019 its Merrill Lynch account sent the money market $8M, which with $10M of returned Haze Trust money paid Honeycomb Partners $20M on Mar 28-29, its last Honeycomb investment. Its Interactive Brokers account was still trading in March 2019 (about $3.52M of Facebook call options on Mar 11 and $1.51M of Allergan shares on Mar 13, ordered by Kahn); no money is seen leaving it before Epstein's death. Its FirstBank operating account took in $866,905.25 on Jun 11, 2019, the day Fidelity wired Epstein $2.5M, and $3,591.16 on Jul 3; neither statement line names the sender (my reading: both from its Fidelity account as Fidelity closed it). Two $100,000 wires left that operating account on Jul 2, 2019, four days before the arrest; no Epstein company account produced from FirstBank or TD Bank shows a matching credit on Jul 2-3 (the seven HBRK company accounts and HBRK's own account at TD Bank, Southern Trust's payroll account, LSJE, FT Real Estate, Epstein's personal account, and the Fedwire advices of Cypress, Laurel, Nautilus, Gratitude America and the VI Foundation), so the receiver is not in the files. After Epstein's death its FirstBank payroll account, signed for by Indyke as the signatures read, paid Valar $450,000 (Sep 11, 2019), Seaford Avenue Capital $281,836 (Nov 4), the Humane Society of St. Thomas $50,000 (Nov 21), the V.I. Bureau of Internal Revenue $268,542.64 (Dec 31) and its accountants $17,000 (January 2020), and on Jan 13, 2020 received $348,667.02 from its own Banco Popular account. On Mar 1, 2016 it opened a brokerage account at Wells Fargo Advisors with $10,000,000 and its own Banco Popular account with $300,000, both from its Deutsche Bank money market. At Wells Fargo it bought 5,000 Apple shares ($502,591) on Mar 2, 2016 and took 5,300 shares of a TPG Specialty Lending secondary offering at $16.42 to flip, the same quick-sale approach later used in the 2018 'syndicate'. Kahn's ledger of April 2016 shows Leon Black's fees into Southern Trust's JPMorgan and Deutsche Bank accounts: $50M in 2013, $70M in 2014 and $30M in 2015, $150M in all, with nothing from January to early April 2016. FirstBank's subpoena response of March 2020 lists the payroll account that held about $26.2M as, by my reading of the bank's table, restricted to credits only, like several other Epstein company accounts; its operating account is shown closed on Oct 18, 2019. Its JPMorgan investment account (the small trading account) sent its $4.99M to Pershing in October 2013: $1,665,414.47 in cash on Oct 7, 15 and 21 and $3,325,610 of securities. Epstein's office counted Leon Black's April 2014 payments as 'STC Fees - Leon $25,000,000' in its monthly asset summary. At May 31, 2014 Southern Trust held $51.2M of cash, the largest cash balance of any Epstein entity. WHERE ITS DEUTSCHE BANK CASH WENT (October 2013 to April 2019, read month by month; 63 of 67 money-market statements turned up). Epstein himself: $121.3M, and he put $23M back. Hedge fund Honeycomb: $64.0M. Its own brokerage accounts: $53.3M, and $45.0M came back as cash (Morgan Stanley $26.3M, Merrill Lynch $10.0M, Wells Fargo $10.0M, Fidelity $5.0M, Charles Schwab $2.0M). The Haze Trust: $23.0M on Nov 22, 2016, the day before the trust paid $30M for two of Black's artworks; $10M came back in October 2018 (corrected Dec 23, 2026: that $23.0M was first listed here as going to Southern Trust's own Deutsche Bank brokerage account). The Valar venture funds: $37.05M. Southern Financial: $17.1M, against $80.5M that came from it. Its own operating and payroll accounts at FirstBank and Banco Popular: about $11.6M. Plan D: $10.0M, to repay Leon Black's loan. The firms that ran Epstein's affairs: $4.75M to Darren Indyke's law practice and $3.36M to HBRK Associates. The Butterfly Trust: $4.5M. Carbyne through Ergo: $3.4M. Coinbase through IGO: $3.0M. Seaford's car loans: $2.3M. The art partnership Prytanee: $1.9M. Jawbone through Mort: $1.25M. Everything else comes to under $2.5M: JSC Interiors $500,000, AdFin $250,000, Terje Rød-Larsen $250,000, the adviser Alpha Group $241,886, Cecile de Jongh $200,000, a super PAC $75,000, Novamente $90,000, the accountants Marks Paneth $71,410, the law firm Nelson Mullins $50,000, a St. Thomas internet contractor about $286,000, Caribbean Auto Mart $77,412, and $1,232.25 of travel expenses to L H Summers Economic Consulting LLC (November 2014). Black's $126.5M and the Rothschild group's $25.0M were the largest outside money coming in, but it all mixed in one account, so no payment out can be tied to one client's fee. About $2.0M that left in January 2017 can't be placed, because that month's statement was not found. WHAT ITS BROKERAGE ACCOUNTS DID (2014 to February 2019; my arithmetic). About $85.2M went in: $46.3M of cash to Morgan Stanley, Merrill Lynch and Wells Fargo, $31.6M of shares from Southern Financial to Merrill Lynch in 2017, and $7.4M already in the Deutsche Bank brokerage account or moved there from JPMorgan. By Feb 28, 2019 $32.4M had come out and $53.5M was left at Merrill Lynch and Interactive Brokers, about $86.0M in all. So nearly five years of trading made less than $1M, if nothing else moved. The Deutsche Bank brokerage account was small and quiet: $6.5M at the end of 2013, $7.4M in 2014, $7.9M in 2016, $8.6M in 2017 and $5.2M in 2018. It lost about $655,000 on a British building-society bond (bought for $3,458,171 in April 2014, sold for $2,802,777 in December 2017) and about $158,000 on Buckeye Partners notes. $4.0M left it in 2018 with no destination shown; the month's figures fit Merrill Lynch, to buy Carvana shares in September (my reading). WHAT IT REPORTED TO THE TAX-BREAK AGENCY. Its return also covers Southern Financial and the Haze Trust. For 2013 it reported $51,000,000 of sales and $14.4M of other income. For 2014 it reported $70,000,000 of sales and other income of minus $22,330,278, plus $4,089,102 that did not count for tax benefits. My reading: the 2014 loss is mostly the JPMorgan shares and the exit from the Highbridge fund (see Haze Trust). The full reports, 92 and 67 pages, are not in the release; only their first pages are. A FIGURE TO AVOID. The Virgin Islands' 2020 lawsuit says the company had 'aggregate income' of $656 million for 2013 to 2017, and New Mexico's 2026 report repeats it. The lawsuit's own numbers show how that happened: it added up the running totals for 2014 ($117.8M), 2015 ($170.6M), 2016 ($175.3M) and 2017 ($192.4M), so the early years were counted up to four times. The five years come to $192.4 million.",
    "conf": "court",
    "src": [
     "S40",
@@ -18658,7 +18723,8 @@
     "S2802",
     "S2444",
     "S3450",
-    "S3451"
+    "S3451",
+    "S3591"
    ]
   },
   {
@@ -19191,7 +19257,7 @@
    "cat": "asset",
    "jur": "New Mexico",
    "formed": "Bought 1993",
-   "role": "About 8,000 acres in Santa Fe County, bought from former Gov. Bruce King. Zorro Ranch, LLC shared one parcel of it, 'Tract A', with Epstein's pilot Larry Visoski and his wife. They signed 75% of it over to the company in January 2003 and kept 25%, with the right to use all of it. The papers also end an option that Epstein's Zorro Trust had held on the parcel since 1999. The Zorro Ranch, LLC file includes a 'Sale and Purchase Agreement LHW to JEE' (title only; the agreement isn't in the library). In 2004 it cost $1,241,422 to run, including $36,720 for livestock, with another $184,398 of capital spending. In 2018 it cost $790,039 to run, plus $496,674 for paving.",
+   "role": "About 8,000 acres in Santa Fe County, bought from former Gov. Bruce King. Zorro Ranch, LLC shared one parcel of it, 'Tract A', with Epstein's pilot Larry Visoski and his wife. They signed 75% of it over to the company in January 2003 and kept 25%, with the right to use all of it. The papers also end an option that Epstein's Zorro Trust had held on the parcel since 1999. The Zorro Ranch, LLC file includes a 'Sale and Purchase Agreement LHW to JEE' (title only; the agreement isn't in the library). In 2004 it cost $1,241,422 to run, including $36,720 for livestock, with another $184,398 of capital spending. In 2018 it cost $790,039 to run, plus $496,674 for paving. THE GUNS. Epstein's felony conviction meant he couldn't legally have firearms, and in June 2010 he agreed they had to be off the ranch while he visited. He chose to move them to his pilot's garage on Tract A, the parcel his own company owned three-quarters of under the 2003 deed. In August 2018, 33 guns were stolen. The State Police asked for the serial numbers, never got them and closed the case (New Mexico Truth Commission, 2026).",
    "status": "Sold 2023",
    "conf": "court",
    "src": [
@@ -19200,7 +19266,11 @@
     "S106",
     "S2467",
     "S3497",
-    "S3502"
+    "S3502",
+    "S3581",
+    "S3582",
+    "S3583",
+    "S3586"
    ]
   },
   {
@@ -23446,13 +23516,14 @@
    "id": "banksettle",
    "label": "Bank settlements (JPMorgan, Deutsche Bank, Bank of America)",
    "cat": "case",
-   "formed": "2023 and 2026",
-   "role": "Deutsche Bank paid $75M to settle a survivors' class action (May 2023). JPMorgan paid $290M to settle a survivors' class action (June 2023) and $75M to the Virgin Islands (Sept 2023: $55M for charities, victim services and law enforcement, $20M legal fees). Bank of America agreed on Mar 27, 2026 to pay $72.5M to settle a survivors' class action (court notice), and a judge approved it on Aug 27, 2026 (news reports, not in the DOJ files). None of the banks admitted liability. The three class settlements come to $437.5M (this map's sum), before lawyers' fees. Victims' details are not on this map.",
+   "formed": "2023 to 2026",
+   "role": "Deutsche Bank paid $75M to settle a survivors' class action (May 2023). JPMorgan paid $290M to settle a survivors' class action (June 2023) and $75M to the Virgin Islands (Sept 2023: $55M for charities, victim services and law enforcement, $20M legal fees). Bank of America agreed on Mar 27, 2026 to pay $72.5M to settle a survivors' class action (court notice), and a judge approved it on Aug 27, 2026 (news reports, not in the DOJ files). New Mexico settled separately: $4.95M from Deutsche Bank (Dec 26, 2023) and $12M from JPMorgan (Feb 2, 2024). Both released the banks from future Epstein claims by the state, and there was no press release for JPMorgan's, under the terms of the deal. None of the banks admitted liability. The three class settlements come to $437.5M (this map's sum), before lawyers' fees. Victims' details are not on this map.",
    "conf": "news",
    "src": [
     "S205",
     "S206",
-    "S2886"
+    "S2886",
+    "S3580"
    ],
    "jur": "",
    "status": ""
@@ -25280,12 +25351,16 @@
    "label": "Gary King",
    "cat": "person",
    "conf": "court",
-   "role": "New Mexico attorney general at the time and Democratic nominee for governor in 2014; his family sold Epstein the Zorro Ranch land (news). Neptune, LLC wrote 'Gary King for Governor' a $5,200 check on Jun 17, 2014, and Deutsche Bank noted that FT Real Estate, Laurel, Maple and Nautilus, all at Epstein's Virgin Islands address, also gave; press counted $30,400 from five such companies, which King said on Sep 9, 2014 he would return. On Sep 8, 2014 a JEGE-chartered jet flew King and his running mate Deb Haaland from Santa Fe to Washington (news); King has said his campaign booked a charter without knowing the link.",
+   "role": "New Mexico attorney general at the time and Democratic nominee for governor in 2014; his family sold Epstein the Zorro Ranch land (news). THE PLEDGE. A June 2014 letter from his campaign thanked Epstein for 'your personal commitment to raise $50,000.00 for my campaign' and said each separate corporation counts as a separate giver. THE WARNING. On Jun 17, 2014 Darren Indyke told Epstein that King's website promoted his work on crimes against children, and asked if a gift would risk 'additional news coverage'. Epstein answered: 'good catch, lets use co s or trusts'. THE MONEY. New Mexico's Truth Commission counted nine gifts in the state's campaign reports, $46,000 in all: $5,200 each from Indyke, HBRK Associates, Neptune and Maple; $5,000 each from FT Real Estate, Laurel and Nautilus; and $5,000 and $5,200 from JEGE, LLC. Each one is listed on this map. King said on Sep 9, 2014 that he would return the companies' money, and his next report shows the seven Virgin Islands gifts, $35,600, refunded in full. The commission found no record of a refund for the other two, $10,400. Press reports that September counted $30,400 from five companies. THE FLIGHT. On Sep 8, 2014 a charter booked through JEGE, LLC flew King and his running mate Deb Haaland from Santa Fe to Washington. Two weeks earlier Epstein had written that the bill could be paid 'through two diffent entities'. WHAT THEY SAY. King has said he didn't know the letters went to Epstein or that the flight was tied to him, and that he never did him any favors. Haaland, now governor-elect, testified in 2026 that she never met Epstein and didn't know the flight was linked to him.",
    "src": [
     "S506",
     "S504",
     "S507",
-    "S508"
+    "S508",
+    "S3579",
+    "S3588",
+    "S3589",
+    "S3590"
    ]
   },
   {
@@ -27880,9 +27955,15 @@
     "S2465",
     "S2466",
     "S2467",
-    "S497"
+    "S497",
+    "S3581",
+    "S3583",
+    "S3584",
+    "S3585",
+    "S3586",
+    "S3587"
    ],
-   "role": "Epstein's pilot from July 1991 until 2019 (full name Lawrence Paul Visoski Jr.), and the government's first witness at Ghislaine Maxwell's trial on Nov 29, 2021. The FBI had interviewed him in October 2020 under a proffer agreement. He was chief pilot for JEGE, Hyperion Air and Freedom Air International. The hidden cameras: on Feb 5, 2014 Epstein emailed him, 'lets get three motion detected hidden cameras , that record'. He answered the same afternoon that he had already bought two motion-sensor cameras from a spy store in Fort Lauderdale the day before, that each was about the size of a thumb drive and could record 64 hours, and that he was installing them in tissue boxes and would bring them over later that day. The emails do not say which house they were for or what they recorded. The ranch: he and his wife owned a parcel at Zorro Ranch, 'Tract A'. In January 2003 they deeded 75% of it to Epstein's Zorro Ranch, LLC and kept 25%, with the right to live on and use all of it. Money: Deutsche Bank listed nine payments to him or for him, $1,932,076 in all, between December 2013 and January 2019. The largest, $1,235,900, bought him a home. Four from Southern Financial, $432,000, were marked as promissory notes or a loan. On Jul 1, 2019, five days before Epstein's arrest, FT Real Estate wired him $300,000, marked 'Loan'. Epstein's trusts left him $1M (2015), $2M (2017), $2M (February 2019) and $10M (Aug 8, 2019), and the last cancelled what he owed Epstein's companies. The bank's list is titled 'potential co-conspirators'. That title is the bank's own: he was not charged, and prosecutors called him as a witness."
+   "role": "Epstein's pilot from July 1991 until 2019 (full name Lawrence Paul Visoski Jr.), and the government's first witness at Ghislaine Maxwell's trial on Nov 29, 2021. The FBI had interviewed him in October 2020 under a proffer agreement. He was chief pilot for JEGE, Hyperion Air and Freedom Air International. The hidden cameras: on Feb 5, 2014 Epstein emailed him, 'lets get three motion detected hidden cameras , that record'. He answered the same afternoon that he had already bought two motion-sensor cameras from a spy store in Fort Lauderdale the day before, that each was about the size of a thumb drive and could record 64 hours, and that he was installing them in tissue boxes and would bring them over later that day. The emails do not say which house they were for or what they recorded. The ranch: he and his wife owned a parcel at Zorro Ranch, 'Tract A'. In January 2003 they deeded 75% of it to Epstein's Zorro Ranch, LLC and kept 25%, with the right to live on and use all of it. Money: Deutsche Bank listed nine payments to him or for him, $1,932,076 in all, between December 2013 and January 2019. The largest, $1,235,900, bought him a home. Four from Southern Financial, $432,000, were marked as promissory notes or a loan. On Jul 1, 2019, five days before Epstein's arrest, FT Real Estate wired him $300,000, marked 'Loan'. Epstein's trusts left him $1M (2015), $2M (2017), $2M (February 2019) and $10M (Aug 8, 2019), and the last cancelled what he owed Epstein's companies. The bank's list is titled 'potential co-conspirators'. That title is the bank's own: he was not charged, and prosecutors called him as a witness. THE GUNS. In June 2010 Epstein, a felon who couldn't legally have guns, was offered two places for the ranch's firearms and picked Visoski's garage, because the land was 'deeded to Larry'. Seven years earlier three-quarters of that land had been signed over to Epstein's own company. In August 2018 three homes on the ranch were broken into and 33 guns went missing. That day Epstein wrote that 'larry doesnt know yet what was in the safe'; staff followed tire tracks 'away from Larry's', and when the safe was opened most of what was left was 'the display guns from the Main House'. So the main-house guns were very likely being kept at Visoski's garage (this map's reading). Whether the 75% still stood in 2010 or 2018 isn't known: a file index lists a property purchase involving him in April 2010, but in December 2013 Richard Kahn still described his share as 25%. Nothing found shows Visoski did anything wrong."
   },
   {
    "id": "secondcity",
@@ -34490,20 +34571,22 @@
   [
    "jpm",
    "banksettle",
-   "$290M survivors + $75M USVI (2023)",
+   "$290M survivors + $75M USVI (2023) + $12M New Mexico (2024)",
    "money",
    [
     "S205",
-    "S206"
+    "S206",
+    "S3580"
    ]
   ],
   [
    "db",
    "banksettle",
-   "$75M survivors (May 2023)",
+   "$75M survivors + $4.95M New Mexico (2023)",
    "money",
    [
-    "S205"
+    "S205",
+    "S3580"
    ]
   ],
   [
@@ -37336,9 +37419,12 @@
   [
    "JE",
    "gking",
-   "$5,200 Neptune check (Jun 2014); JEGE-chartered flight (Sep 2014)",
+   "$46,000 came through his lawyer, his accounting office and six companies (2014)",
    "money",
    [
+    "S3579",
+    "S3588",
+    "S3589",
     "S506",
     "S508"
    ],
@@ -37347,19 +37433,21 @@
   [
    "neptune",
    "gking",
-   "$5,200 to 'Gary King for Governor' (Jun 17, 2014)",
+   "$5,200 to 'Gary King for Governor' (Jun 17, 2014), refunded",
    "money",
    [
-    "S506"
+    "S506",
+    "S3579"
    ],
    2014
   ],
   [
-   "jege",
+   "jegellc",
    "gking",
-   "charter flight Santa Fe-Washington (Sep 8, 2014, news)",
-   "other",
+   "$10,200 in two gifts, refunded; booked his charter flight (2014)",
+   "money",
    [
+    "S3579",
     "S508",
     "S506"
    ],
@@ -47118,6 +47206,66 @@
     "S3578"
    ],
    2015
+  ],
+  [
+   "indyke",
+   "gking",
+   "$5,200 to his campaign for governor (Jun 17, 2014; no refund on record)",
+   "money",
+   [
+    "S3579"
+   ],
+   2014
+  ],
+  [
+   "hbrk",
+   "gking",
+   "$5,200 to his campaign for governor (Jun 23, 2014; no refund on record)",
+   "money",
+   [
+    "S3579"
+   ],
+   2014
+  ],
+  [
+   "ftre",
+   "gking",
+   "$5,000 to his campaign for governor (Jul 7, 2014, refunded)",
+   "money",
+   [
+    "S3579"
+   ],
+   2014
+  ],
+  [
+   "laurel",
+   "gking",
+   "$5,000 to his campaign for governor (Jul 7, 2014, refunded)",
+   "money",
+   [
+    "S3579"
+   ],
+   2014
+  ],
+  [
+   "nautilus",
+   "gking",
+   "$5,000 to his campaign for governor (Jul 7, 2014, refunded)",
+   "money",
+   [
+    "S3579"
+   ],
+   2014
+  ],
+  [
+   "maple",
+   "gking",
+   "$5,200 to his campaign for governor (Sep 1, 2014, refunded)",
+   "money",
+   [
+    "S3579"
+   ],
+   2014
   ]
  ],
  "events": [
@@ -56675,6 +56823,66 @@
    ],
    "src": [
     "S3575"
+   ]
+  },
+  {
+   "date": "2010-06-08",
+   "year": 2010,
+   "t": "Epstein picks his pilot's garage for the ranch guns",
+   "d": "Asked where the guns should go while he visits Zorro Ranch, Epstein answers 'larry'. His manager's reasoning: the land is 'deeded to Larry'. A 2003 deed had given Epstein's own company 75% of it.",
+   "ids": [
+    "JE",
+    "visoski",
+    "zorro"
+   ],
+   "src": [
+    "S3583",
+    "S2467"
+   ]
+  },
+  {
+   "date": "2018-08-27",
+   "year": 2018,
+   "t": "33 guns are stolen from Zorro Ranch",
+   "d": "Three homes on the ranch are broken into. Epstein writes that 'larry doesnt know yet what was in the safe'. The State Police never get the serial numbers and close the case.",
+   "ids": [
+    "zorro",
+    "visoski",
+    "JE"
+   ],
+   "src": [
+    "S3584",
+    "S3586",
+    "S3581"
+   ]
+  },
+  {
+   "date": "2014-06-17",
+   "year": 2014,
+   "t": "'Lets use co s or trusts'",
+   "d": "Darren Indyke asks whether giving to Gary King, who campaigns on fighting crimes against children, risks news coverage. Epstein tells him to use companies or trusts. Nine gifts follow, $46,000 in all, none in Epstein's name.",
+   "ids": [
+    "JE",
+    "indyke",
+    "gking"
+   ],
+   "src": [
+    "S3588",
+    "S3579"
+   ]
+  },
+  {
+   "date": "2024-02-02",
+   "year": 2024,
+   "t": "New Mexico settles with JPMorgan for $12M, without announcing it",
+   "d": "Deutsche Bank had settled with the state for $4.95M on Dec 26, 2023. Both deals release the banks from future Epstein claims by the state, and neither admits anything.",
+   "ids": [
+    "banksettle",
+    "jpm",
+    "db"
+   ],
+   "src": [
+    "S3580"
    ]
   }
  ],
@@ -68161,9 +68369,10 @@
    "to": "gking",
    "amt": 5200,
    "date": "2014-06-17",
-   "t": "Check to 'Gary King for Governor'",
+   "t": "Check to 'Gary King for Governor'; his campaign reported it on Jun 23",
    "src": [
-    "S506"
+    "S506",
+    "S3579"
    ]
   },
   {
@@ -107329,6 +107538,176 @@
     "S3572",
     "S3573",
     "S856"
+   ]
+  },
+  {
+   "from": "indyke",
+   "to": "gking",
+   "amt": 5200,
+   "date": "2014-06-17",
+   "t": "Gift to Gary King's campaign for governor, as his campaign reported it",
+   "src": [
+    "S3579"
+   ]
+  },
+  {
+   "from": "hbrk",
+   "to": "gking",
+   "amt": 5200,
+   "date": "2014-06-23",
+   "t": "Gift to Gary King's campaign for governor, as his campaign reported it",
+   "src": [
+    "S3579"
+   ]
+  },
+  {
+   "from": "ftre",
+   "to": "gking",
+   "amt": 5000,
+   "date": "2014-07-07",
+   "t": "Gift to Gary King's campaign for governor, as his campaign reported it",
+   "src": [
+    "S3579"
+   ]
+  },
+  {
+   "from": "jegellc",
+   "to": "gking",
+   "amt": 5000,
+   "date": "2014-07-07",
+   "t": "Gift to Gary King's campaign for governor, as his campaign reported it",
+   "src": [
+    "S3579"
+   ]
+  },
+  {
+   "from": "laurel",
+   "to": "gking",
+   "amt": 5000,
+   "date": "2014-07-07",
+   "t": "Gift to Gary King's campaign for governor, as his campaign reported it",
+   "src": [
+    "S3579"
+   ]
+  },
+  {
+   "from": "nautilus",
+   "to": "gking",
+   "amt": 5000,
+   "date": "2014-07-07",
+   "t": "Gift to Gary King's campaign for governor, as his campaign reported it",
+   "src": [
+    "S3579"
+   ]
+  },
+  {
+   "from": "jegellc",
+   "to": "gking",
+   "amt": 5200,
+   "date": "2014-09-01",
+   "t": "Gift to Gary King's campaign for governor, as his campaign reported it",
+   "src": [
+    "S3579"
+   ]
+  },
+  {
+   "from": "maple",
+   "to": "gking",
+   "amt": 5200,
+   "date": "2014-09-01",
+   "t": "Gift to Gary King's campaign for governor, as his campaign reported it",
+   "src": [
+    "S3579"
+   ]
+  },
+  {
+   "from": "gking",
+   "to": "neptune",
+   "amt": 5200,
+   "date": "2014-10",
+   "t": "King's campaign refunds the gift (in full by its October 2014 report; the day isn't given)",
+   "src": [
+    "S3579"
+   ]
+  },
+  {
+   "from": "gking",
+   "to": "ftre",
+   "amt": 5000,
+   "date": "2014-10",
+   "t": "King's campaign refunds the gift (in full by its October 2014 report; the day isn't given)",
+   "src": [
+    "S3579"
+   ]
+  },
+  {
+   "from": "gking",
+   "to": "jegellc",
+   "amt": 5000,
+   "date": "2014-10",
+   "t": "King's campaign refunds the gift (in full by its October 2014 report; the day isn't given)",
+   "src": [
+    "S3579"
+   ]
+  },
+  {
+   "from": "gking",
+   "to": "laurel",
+   "amt": 5000,
+   "date": "2014-10",
+   "t": "King's campaign refunds the gift (in full by its October 2014 report; the day isn't given)",
+   "src": [
+    "S3579"
+   ]
+  },
+  {
+   "from": "gking",
+   "to": "nautilus",
+   "amt": 5000,
+   "date": "2014-10",
+   "t": "King's campaign refunds the gift (in full by its October 2014 report; the day isn't given)",
+   "src": [
+    "S3579"
+   ]
+  },
+  {
+   "from": "gking",
+   "to": "jegellc",
+   "amt": 5200,
+   "date": "2014-10",
+   "t": "King's campaign refunds the gift (in full by its October 2014 report; the day isn't given)",
+   "src": [
+    "S3579"
+   ]
+  },
+  {
+   "from": "gking",
+   "to": "maple",
+   "amt": 5200,
+   "date": "2014-10",
+   "t": "King's campaign refunds the gift (in full by its October 2014 report; the day isn't given)",
+   "src": [
+    "S3579"
+   ]
+  },
+  {
+   "from": "db",
+   "to": "banksettle",
+   "amt": 4950000,
+   "date": "2023-12-26",
+   "t": "Deutsche Bank settlement with the State of New Mexico",
+   "src": [
+    "S3580"
+   ]
+  },
+  {
+   "from": "jpm",
+   "to": "banksettle",
+   "amt": 12000000,
+   "date": "2024-02-02",
+   "t": "JPMorgan settlement with the State of New Mexico (no press release)",
+   "src": [
+    "S3580"
    ]
   }
  ],

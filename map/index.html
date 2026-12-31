@@ -22,12 +22,33 @@ button{font:inherit;color:inherit}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 @media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:6.5em;margin-inline-start:-7em;white-space:normal;color:var(--mut)}.stack td:empty{display:none}}
 
-.top{background:var(--sea);color:#fff}
-.top h1{font-size:clamp(30px,4.5vw,48px)}
-.top p{color:#b9d3ea;max-width:70ch;margin:10px 0 0}
-.kpis{display:flex;flex-wrap:wrap;gap:10px 34px;margin-top:18px}
-.kpis b{display:block;font-size:30px;font-weight:300;color:var(--sky)}
-.kpis span{font-size:14px;color:#b9d3ea}
+.top{background:var(--sea);color:#fff;padding-block:14px}
+.hd{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:8px 32px}
+.top h1{font-size:clamp(24px,2.7vw,32px)}
+.top p{color:#b9d3ea;margin:5px 0 0;font-size:15px}
+.kpis{display:flex;gap:26px}
+.kpis b{display:block;font-size:21px;font-weight:300;line-height:1.1;color:var(--sky)}
+.kpis span{font-size:12.5px;color:#b9d3ea}
+@media(max-width:960px){.top p,.kpis{display:none}}
+.mapband{padding-block:14px 28px}
+/* tools: folded until asked for, one open at a time */
+.tools{display:flex;flex-wrap:wrap;gap:8px}
+.tools .chip{min-height:50px;border-radius:12px;padding:0 16px;font-size:15px}
+.tools .chip[aria-expanded=true]{border-color:var(--sky);background:var(--hl)}
+.tools .chip.act{border-color:var(--pink);font-weight:600}
+.tools .chip::after{content:"";width:7px;height:7px;border-right:2px solid var(--mut);border-bottom:2px solid var(--mut);rotate:45deg;translate:0 -2px}
+.tools .chip[aria-expanded=true]::after{rotate:-135deg;translate:0 2px}
+.tool{margin-top:10px;padding:4px 16px 14px;background:var(--card);border:1px solid var(--line);border-radius:12px}
+.tool[hidden]{display:none}
+.tool .yr,.tool #mrmap{border:0;padding:0;background:none;margin:12px 0 0}
+div.vis-tooltip{font:13px/1.45 "Hanken Grotesk",system-ui,sans-serif!important}@media(pointer:coarse){div.vis-tooltip{display:none!important}}
+.sbar:not(.hasq) .qonly{display:none}
+#topics{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-top:10px}#topics::-webkit-scrollbar{display:none}#topics>*{flex:none}
+#topics .chip{min-height:36px}
+@media(max-width:960px){.tools{flex:1 1 100%}.tools .chip{flex:1 1 auto;min-height:44px;padding:0 10px;font-size:14.5px;justify-content:center;white-space:nowrap}.sbox{flex:1 1 100%}}
+.jump{display:flex;gap:4px 18px;overflow-x:auto;scrollbar-width:none;margin-top:14px;font-size:14.5px;color:var(--mut)}.jump>*{flex:none}
+.jump a{padding:6px 0;color:var(--ink);text-underline-offset:3px;text-decoration-color:var(--line)}
+section[id]{scroll-margin-top:12px}
 
 /* search */
 .sbar{position:relative;display:flex;gap:10px;flex-wrap:wrap;align-items:center}
@@ -58,9 +79,9 @@ select{font:inherit;font-size:15px;min-height:40px;padding:0 10px;border-radius:
 .tog input{width:18px;height:18px;accent-color:var(--sky)}
 
 /* main */
-.main{display:grid;grid-template-columns:minmax(0,1fr) 380px;gap:16px;margin-top:14px}
+.main{display:grid;grid-template-columns:minmax(0,1fr) 380px;gap:16px;margin-top:10px;--mh:clamp(420px,calc(100vh - var(--above,250px)),780px)}
 @media(max-width:960px){.main{grid-template-columns:minmax(0,1fr)}}
-.fig{position:relative;height:clamp(460px,72vh,780px);background:var(--sea);border-radius:14px;overflow:hidden}
+.fig{position:relative;height:var(--mh);background:var(--sea);border-radius:14px;overflow:hidden}
 #net{position:absolute;inset:0}
 #load{position:absolute;inset:0;pointer-events:none;display:grid;place-items:center;color:#b9d3ea}
 .figbar{position:absolute;left:10px;top:10px;right:10px;display:flex;flex-wrap:wrap;gap:6px;pointer-events:none;z-index:5}
@@ -68,12 +89,30 @@ select{font:inherit;font-size:15px;min-height:40px;padding:0 10px;border-radius:
 .fb{background:#0a2540e6;color:#e9f2fb;border:1px solid #2d557e;border-radius:9px;min-height:36px;padding:0 11px;font-size:13px;cursor:pointer;display:inline-flex;align-items:center;gap:6px}
 .fb[aria-pressed=true]{background:#8fd3ff;color:#0a2540;border-color:#8fd3ff}
 .fb.crumb{cursor:default;background:#ff5c8a;border-color:#ff5c8a;color:#fff}
-.hint{position:absolute;left:12px;bottom:10px;font-size:12px;color:#b9d3ea;pointer-events:none}
+.hint{position:absolute;left:12px;right:12px;bottom:8px;font-size:12.5px;color:#b9d3ea;pointer-events:none}.hint:not(:empty){width:fit-content;padding:3px 8px;margin-left:-8px;border-radius:7px;background:#0a2540d9}
+.fb.zm{font-size:18px;padding:0 13px}@media(pointer:coarse){.fb.zm{display:none}}
+/* phones: the name of what is open, over the foot of the map */
+.peek{display:none}
+@media(max-width:960px){.main{--mh:clamp(340px,58svh,600px)}
+.peek:not([hidden]){position:absolute;left:10px;right:10px;bottom:10px;z-index:6;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:0 12px;text-align:left;padding:9px 14px;border:1px solid #8fd3ff;border-radius:12px;background:#0a2540f2;color:#fff;cursor:pointer}
+.peek b{font-weight:600;font-size:16px;line-height:1.25}.peek small{grid-column:1;color:#b9d3ea;font-size:13px}.peek span{grid-area:1/2/3/3;font-size:14px;color:#8fd3ff}
+.peek:not([hidden])~.hint{display:none}
+.fb.selc,.fb.cntc,.fb[data-reset]{display:none}.fb{min-height:40px}}
+@media(max-width:960px){.main.st-tall .fig{height:clamp(460px,90svh,860px)}}
+.sum{margin:12px 0 4px;border-top:1px solid var(--line);padding:4px 0}.sum+.fold{margin-top:0;border-bottom:1px solid var(--line)}
+.sum p{margin:10px 0;font-size:16px;line-height:1.5}.sum b{display:block;font-size:13px;font-weight:600;color:var(--mut);margin-bottom:1px}
+.fold{border-top:1px solid var(--line);margin-top:14px}.fold+.fold{margin-top:0}.fold summary{cursor:pointer;font-weight:600;padding:12px 0;min-height:44px;font-size:16px}.fold summary span{font-weight:400;color:var(--mut);margin-left:4px}.fold[open]{padding-bottom:12px}
+.stl{list-style:none;padding:0;margin:6px 0 0}.stl li{border-top:1px solid var(--line)}
+.stl button{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 12px;align-items:baseline;width:100%;padding:9px 2px;border:0;background:none;cursor:pointer;text-align:left;font-size:15px}
+.stl button:hover{background:var(--hl)}.stl span{font-size:14px;color:light-dark(#0a4f7a,#8fd3ff);white-space:nowrap}
+@media(max-width:960px){.wide{display:none}}
 .legend{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:13px;color:var(--mut);margin-top:10px}
 .legend span{display:inline-flex;align-items:center;gap:6px}
 .lb{width:18px;height:12px;border-radius:6px;border:2px solid var(--mut)}
 
-.panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;align-self:start;max-height:clamp(460px,72vh,780px);overflow:auto}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;align-self:start;max-height:var(--mh);overflow:auto}
+.panel{scroll-margin-top:10px}
+@media(max-width:960px){.panel{max-height:80svh}}
 .panel h2{font-size:25px;font-weight:400;padding-right:44px}
 .pclose{position:sticky;top:0;float:right;margin:-6px -8px 0 0;width:40px;height:40px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--mut);font-size:24px;line-height:1;cursor:pointer;z-index:2}
 .pclose:hover{color:var(--ink,inherit);border-color:#8fd3ff}
@@ -145,6 +184,17 @@ mark{background:#ffd2a688;color:inherit;border-radius:3px}
 .mrange .chip[aria-pressed=true]{border-color:var(--ink);font-weight:600}
 .mrange .chip[aria-pressed=false]{opacity:1}
 .yb.out{opacity:.3}
+.ev{align-content:start}
+.mfind{flex:1 1 220px;max-width:340px;font:inherit;font-size:16px;min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink)}
+.mfind:focus{border-color:var(--sky);outline:none}
+.mctl .chip,.mpg .chip,.more .chip{min-height:44px}
+.mpg{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:0 0 14px;font-size:14.5px;color:var(--mut)}.mpg.b{margin:18px 0 0}
+.mpg .chip:disabled{opacity:.4;cursor:default}
+.more{margin-top:14px}
+.ytot{margin:0 0 16px;border:1px solid var(--line);border-radius:12px;background:var(--card);padding:0 16px}.ytot summary{cursor:pointer;padding:12px 0;font-weight:600}
+.ytot table{margin-bottom:12px}.ytot td:nth-child(2),.ytot td:nth-child(3),.ytot th:nth-child(2),.ytot th:nth-child(3){text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.ytot td button{border:0;background:none;padding:4px 0;cursor:pointer;font-weight:600;text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:3px}
+@media(max-width:600px){.ytot th:last-child,.ytot td:last-child{display:none}}
 .mempty{padding:18px;border:1px dashed var(--line);border-radius:12px;color:var(--mut)}
 .mleg{display:inline-flex;flex-wrap:wrap;align-items:center;gap:6px 14px;margin-left:auto;font-size:13px;color:var(--mut)}
 .mleg span{display:inline-flex;align-items:center;gap:6px}
@@ -175,7 +225,7 @@ mark{background:#ffd2a688;color:inherit;border-radius:3px}
 @media(max-width:600px){.mfl{--dc:4.6em}.mfl.flat{--dc:6.4em}.mf time{font-size:12.5px}.mleg{margin-left:0}.mfh .amt{margin-left:0}}
 .tv{margin-top:22px}.tv table td:first-child{font-weight:600;white-space:nowrap}.tv th button{text-decoration:underline;text-underline-offset:3px}
 
-.start{padding-bottom:0}
+.start{padding-top:8px;padding-bottom:clamp(20px,3vw,40px)}
 .start h2{font-size:30px;margin-bottom:6px}
 .start>.wrap>p{color:var(--mut);margin:0 0 14px}
 .stories{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
@@ -197,31 +247,29 @@ mark{background:#ffd2a688;color:inherit;border-radius:3px}
 .uses button:hover b,.uses button:focus-visible b{text-decoration:underline}
 </style>
 </head><body>
-<style>.sitenav{background:#061a2e;color:#e9f2fb;font-size:15px}.sitenav div{max-width:1240px;margin:0 auto;padding:0 20px;display:flex;gap:4px 22px;flex-wrap:wrap}.sitenav a{color:#b9d3ea;text-decoration:none;padding:12px 0;border-bottom:3px solid transparent}.sitenav a:hover{color:#fff}.sitenav a[aria-current]{color:#fff;border-color:#8fd3ff}</style><nav class="sitenav" aria-label="Site"><div><a href="../">Home</a><a href="./" aria-current="page">Map</a><a href="../findings/">Findings</a><a href="../names/">Names</a><a href="../whats-new.html">What’s new</a></div></nav>
+<style>.sitenav{background:#061a2e;color:#e9f2fb;font-size:15px}.sitenav div{max-width:1360px;box-sizing:border-box;margin:0 auto;padding:0 clamp(16px,2vw,20px);display:flex;gap:4px 22px;flex-wrap:wrap}.sitenav a{color:#b9d3ea;text-decoration:none;padding:12px 0;border-bottom:3px solid transparent}.sitenav a:hover{color:#fff}.sitenav a[aria-current]{color:#fff;border-color:#8fd3ff}</style><nav class="sitenav" aria-label="Site"><div><a href="../">Home</a><a href="./" aria-current="page">Map</a><a href="../findings/">Findings</a><a href="../names/">Names</a><a href="../whats-new.html">What’s new</a></div></nav>
 
-<header class="band top"><div class="wrap">
-<h1>Epstein entity web</h1>
-<p>Companies, trusts, foundations, aircraft, properties and counterparties tied to Jeffrey Epstein, mapped from court filings, DOJ library records and reporting. Every node carries its sources and how strong they are.</p>
+<header class="band top"><div class="wrap hd">
+<div><h1>Epstein Entity Web</h1><p>Click any dot to see who it is, what money moved and the records behind it.</p></div>
 <div class="kpis" id="kpis"></div>
 </div></header>
 
-<section class="band start" aria-labelledby="sth"><div class="wrap">
-<h2 id="sth">Start here</h2>
-<p>Findings from the records. Each one opens the part of the map behind it and lists the DOJ files it rests on.</p>
-<div class="stories" id="stories"></div>
-</div></section>
-
-<section class="band"><div class="wrap">
+<section class="band mapband" aria-label="The map"><div class="wrap">
 <div class="sbar">
  <div class="sbox">
-  <input type="text" id="q" placeholder="Search names, roles, places, dates, sources…" aria-label="Search the map" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="res">
+  <input type="text" id="q" placeholder="Search a name, place or bank" aria-label="Search the map" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="res">
   <button class="x" id="qx" aria-label="Clear search" hidden>×</button>
   <div class="res" id="res" role="listbox"></div>
  </div>
- <label class="tog"><input type="checkbox" id="only"> Show only matches</label>
- <span class="count" id="count"></span>
+ <label class="tog qonly"><input type="checkbox" id="only"> Show only matches</label>
+ <span class="count qonly" id="count"></span>
+ <div class="tools" id="tools">
+  <button class="chip" data-tool="filters" aria-expanded="false" aria-controls="t-filters">Filters</button>
+  <button class="chip" data-tool="dates" aria-expanded="false" aria-controls="t-dates">Dates</button>
+  <button class="chip" data-tool="path" aria-expanded="false" aria-controls="t-path">Connect two names</button>
+ </div>
 </div>
-<div class="row2" id="topics"><span class="lbl">Quick topics</span></div>
+<div class="tool" id="t-filters" hidden>
 <div class="row2" id="cats"><span class="lbl">Kinds</span></div>
 <div class="row2" id="ltypes"><span class="lbl">Links</span></div>
 <div class="row2">
@@ -231,6 +279,19 @@ mark{background:#ffd2a688;color:inherit;border-radius:3px}
  <label class="tog money"><input type="checkbox" id="money"> <b>Money view</b>: only itemised dollar transfers, arrows sized by amount</label>
  <label class="tog"><input type="checkbox" id="strong"> <span><b>Strong links only</b> <span class="muted" id="strc"></span>: backed by a court or regulator record and by itemised dollars or 2+ sources</span></label>
 </div>
+</div>
+<div class="tool" id="t-dates" hidden>
+<div class="yr mrange" id="mrmap" role="group" aria-label="Date range for the map and the money flows"><span class="lbl">Dates</span><label class="dlab">From <input type="date" data-mr="from" min="1990-01-01" max="2030-12-31"></label><label class="dlab">To <input type="date" data-mr="to" min="1990-01-01" max="2030-12-31"></label><select data-mr="year" aria-label="Show one whole year"><option value="">Pick a year</option></select><button class="chip" data-mr="all" aria-pressed="true">All dates</button><span class="muted" id="mrc">Applies to the map and to Money flows below.</span></div>
+<div class="yr" id="grow">
+ <span class="lbl">Network growth</span>
+ <button class="chip" id="play" aria-label="Play the network growing year by year">&#9654; Play</button>
+ <label class="tog"><input type="checkbox" id="yon"> Show map as of</label>
+ <input type="range" id="yr" min="1985" max="2026" value="2026" aria-label="Year"><b id="yrv">All</b>
+ <label class="tog"><input type="checkbox" id="und"> Include undated <span class="muted" id="undc"></span></label>
+ <span class="muted" id="yrc"></span>
+</div>
+</div>
+<div class="tool" id="t-path" hidden>
 <div class="row2" id="pathrow">
  <span class="lbl">How is A connected to B?</span>
  <input class="pin" id="pa" list="nlist" placeholder="From… (e.g. Leon Black)" aria-label="Path from entity" autocomplete="off">
@@ -240,58 +301,67 @@ mark{background:#ffd2a688;color:inherit;border-radius:3px}
  <button class="chip" id="pgo">Find the connection</button>
  <datalist id="nlist"></datalist>
 </div>
-<div class="yr" id="grow">
- <span class="lbl">Network growth</span>
- <button class="chip" id="play" aria-label="Play the network growing year by year">&#9654; Play</button>
- <label class="tog"><input type="checkbox" id="yon"> Show map as of</label>
- <input type="range" id="yr" min="1985" max="2026" value="2026" aria-label="Year"><b id="yrv">All</b>
- <label class="tog"><input type="checkbox" id="und"> Include undated <span class="muted" id="undc"></span></label>
- <span class="muted" id="yrc"></span>
 </div>
+<div class="row2" id="topics"><span class="lbl">Quick topics</span></div>
 
-<div class="yr mrange" id="mrmap" role="group" aria-label="Date range for the map and the money flows"><span class="lbl">Dates</span><label class="dlab">From <input type="date" data-mr="from" min="1990-01-01" max="2030-12-31"></label><label class="dlab">To <input type="date" data-mr="to" min="1990-01-01" max="2030-12-31"></label><select data-mr="year" aria-label="Show one whole year"><option value="">Pick a year</option></select><button class="chip" data-mr="all" aria-pressed="true">All dates</button><span class="muted" id="mrc">Applies to the map and to Money flows below.</span></div>
 <div class="main">
 <div>
  <div class="fig">
-  <div id="net"></div><div id="load">Loading graph…</div>
+  <div id="net"></div><div id="load">Loading the map…</div>
   <div class="figbar" id="figbar"></div>
-  <div class="hint" id="hint">Click a node to focus · with a node selected, click one of its lines for the records behind it · click the node again, click empty space or press Esc to clear · double-click for its neighbourhood · scroll to zoom</div>
+  <button class="peek" id="peek" hidden></button>
+  <div class="hint" id="hint">Click a dot to open it, then one of its lines for the records · Esc clears · click the map, then scroll to zoom</div>
  </div>
- <div class="legend" id="legend"><span><b>Select an entity, then click one of its lines to see the records behind it</b></span><span>Line colour = link type (see Links above)</span><span><i class="lb" style="border-style:solid"></i>Court or regulator record</span><span><i class="lb" style="border-style:dashed"></i>Major news</span><span><i class="lb" style="border-style:dotted;border-color:var(--pink)"></i>Secondary only, verify</span><span>Node size = number of links</span><span>Closer to the centre = more links</span><span><i class="ll" style="border-top-width:6px"></i>Thicker line = more dollars itemised and more sources</span><span><i class="ll" style="border-top-style:dashed"></i>Dashed line = news only</span><span><i class="ll" style="border-top-style:dotted;border-color:var(--pink)"></i>Dotted = secondary only</span></div>
 </div>
-<aside class="panel" id="panel" aria-live="polite"><h2>Select an entity</h2><p class="muted">Search above, tap a quick topic, or click any node. The panel shows the entity's role, every connection (click to jump) and its sources.</p></aside>
+<aside class="panel" id="panel" aria-live="polite"></aside>
 </div>
+<div class="legend" id="legend"><span>Line colour = link type (see Filters)</span><span><i class="lb" style="border-style:solid"></i>Court or regulator record</span><span><i class="lb" style="border-style:dashed"></i>Major news</span><span><i class="lb" style="border-style:dotted;border-color:var(--pink)"></i>Secondary only, verify</span><span>Bigger and closer to the centre = more links</span><span><i class="ll" style="border-top-width:6px"></i>Thicker line = more dollars itemised and more sources</span><span><i class="ll" style="border-top-style:dashed"></i>Dashed line = news only</span><span><i class="ll" style="border-top-style:dotted;border-color:var(--pink)"></i>Dotted = secondary only</span></div>
+<nav class="jump" aria-label="On this page"><span>More on this page</span><a href="#sec-findings">Findings</a><a href="#sec-payments">Payments</a><a href="#sec-timeline">Timeline</a><a href="#sec-entries">Every entry</a><a href="#sec-sources">Sources</a></nav>
 </div></section>
 
+<section class="band start" id="sec-findings" aria-labelledby="sth"><div class="wrap">
+<h2 id="sth">Findings to explore</h2>
+<p>Each one opens the part of the map behind it and lists the DOJ files it rests on.</p>
+<div class="stories" id="stories"></div>
+</div></section>
 
-<section class="band reg" style="padding-top:0"><div class="wrap">
+<section class="band reg" id="sec-payments" style="padding-top:0"><div class="wrap">
 <h2>Money flows</h2>
 <p>Every transfer on the map that a document itemises with a dollar figure, in the order the money moved. Round-number claims that would double-count these (such as "Black paid $158M–$170M in total") are left out. Select a transfer to open the payer in the money view.</p>
 <p id="msum" class="muted"></p>
 <div class="ystrip" id="ystrip" role="group" aria-label="Dollars itemised per year. Choose a year to jump to it."></div>
 <p class="muted yread" id="yread" aria-live="polite"></p>
-<div class="mctl"><span class="lbl">Order</span><button class="chip" id="mo-date" aria-pressed="true">In date order</button><button class="chip" id="mo-amt" aria-pressed="false">Largest first</button>
+<details class="ytot" id="ytot"><summary>Totals by year</summary><table><thead><tr><th>Year</th><th>Payments</th><th>Total</th><th>Largest payment</th></tr></thead><tbody id="ytb"></tbody></table></details>
+<div class="mctl"><input class="mfind" id="mq" type="search" placeholder="Find a name or word" aria-label="Find payments by name or word" autocomplete="off">
+ <button class="chip" id="mo-date" aria-pressed="true">In date order</button><button class="chip" id="mo-amt" aria-pressed="false">Largest first</button>
+ <button class="chip" id="mdl">Download as a spreadsheet</button>
  <span class="mleg"><span class="lbl">Dot size</span><span><i class="mk t0"></i>under $1M</span><span><i class="mk t1"></i>$1M to $10M</span><span><i class="mk t2"></i>$10M to $100M</span><span><i class="mk t3"></i>$100M or more</span></span></div>
+<p class="muted" id="mdlt" role="status" hidden></p>
+<div class="mpg" id="mpg1"></div>
 <div class="mtl" id="mtl"></div>
+<div class="mpg b" id="mpg2"></div>
 <p class="muted mnote">A transfer dated only to a month or a year sits at the start of that month or year. Totals that cover several years sit at their first year and are left out of the bars above.</p>
 </div></section>
 
-<section class="band tl" style="padding-top:0"><div class="wrap">
+<section class="band tl" id="sec-timeline" style="padding-top:0"><div class="wrap">
 <h2>Timeline</h2>
-<p>Key dated events from the documents. Click an event to light up the entities involved on the map. To watch the network grow year by year, use <b>Network growth</b> above the map.</p>
+<p>Key dated events from the documents. Click an event to light up the entities involved on the map. To watch the network grow year by year, open <b>Dates</b> above the map and press Play.</p>
 <div class="phases" id="phases"></div>
 <div class="tv"><h2 style="font-size:24px">How Epstein's trust changed, 2015 → 2019</h2><p class="muted">Click a column title to open that trust on the map.</p><div class="scroll"><table class="stack" id="tvt"></table></div></div>
 </div></section>
-<section class="band reg" style="padding-top:0"><div class="wrap">
+<section class="band reg" id="sec-entries" style="padding-top:0"><div class="wrap">
 <h2>Registry</h2>
 <p>Every entity in the map, filtered by the same search and settings. Click a column to sort; click a row to open it. Pink rows rest only on secondary write-ups.</p>
 <div class="scroll"><table class="stack"><thead><tr><th><button data-s="label">Entity</button></th><th><button data-s="cat">Kind</button></th><th><button data-s="jur">Jurisdiction</button></th><th><button data-s="formed">Formed</button></th><th><button data-s="deg">Links</button></th><th>Role</th><th>Sources</th></tr></thead><tbody id="tb"></tbody></table></div>
+<div class="more" id="tbm"></div>
 </div></section>
 
-<section class="band reg" style="padding-top:0"><div class="wrap">
+<section class="band reg" id="sec-sources" style="padding-top:0"><div class="wrap">
 <h2>Source register</h2>
 <p id="upd"></p>
+<input class="mfind" id="sq" type="search" placeholder="Find a source" aria-label="Find a source by word or number" autocomplete="off">
 <ol class="srcs" id="srcs"></ol>
+<div class="more" id="srm"></div>
 </div></section>
 
 <script src="vis-network.min.js"></script>
@@ -337,7 +407,13 @@ function init(){
   const n=D.nodes;
   $('kpis').innerHTML=[[n.filter(x=>!['person','bank','case','external'].includes(x.cat)).length,'entities & assets'],[n.filter(x=>x.cat==='person').length,'people'],[D.edges.length,'links'],[Object.keys(D.sources).length,'sources'],[n.filter(x=>x.conf==='court').length,'backed by a filing']].map(([v,l])=>`<div><b>${v}</b><span>${l}</span></div>`).join('');
   $('upd').textContent='Last updated '+D.updated+'. "Court" = court filing, DOJ library record, probate record, regulator order or Senate report.';
-  $('srcs').innerHTML=Object.entries(D.sources).map(([k,s])=>`<li id="src-${esc(k)}"><a href="${esc(s.u)}" target="_blank" rel="noopener">${esc(s.t)}</a> <span class="tag t-${esc(s.k)}">${esc(s.k)}</span></li>`).join('');
+  buildSources();
+  $('panel').innerHTML=blank();
+  $('panel').addEventListener('click',e=>{const b=e.target.closest('[data-open]');if(b)openStory(+b.dataset.open,true)});
+  $('tools').addEventListener('click',e=>{const b=e.target.closest('[data-tool]');if(b)openTool(b.getAttribute('aria-expanded')==='true'?null:b.dataset.tool)});
+  $('peek').addEventListener('click',()=>$('panel').scrollIntoView({block:'start',behavior:'smooth'}));
+  if(matchMedia('(pointer:coarse)').matches)$('hint').textContent='Tap a dot to open it · pinch to zoom';
+  const above=()=>{if(!document.querySelector('.tool:not([hidden])'))document.querySelector('.main').style.setProperty('--above',Math.round($('net').getBoundingClientRect().top+scrollY+20)+'px')};above();addEventListener('resize',above);
   $('topics').insertAdjacentHTML('beforeend',TOPICS.map(([l,q])=>`<button class="chip topic" data-q="${esc(q)}">${esc(l)}</button>`).join(''));
   $('topics').addEventListener('click',e=>{const b=e.target.closest('[data-q]');if(!b)return;if(S.story)dropStory();S.path=null;$('q').value=b.dataset.q;$('only').checked=true;S.only=true;S.sel=null;S.hops=0;$('panel').innerHTML=blank();onQuery(false)});
   $('cats').insertAdjacentHTML('beforeend',Object.entries(CAT).map(([k,[l,col]])=>`<button class="chip" data-c="${k}" aria-pressed="true"><i style="background:${col}"></i>${l} <span class="muted">${n.filter(x=>x.cat===k).length}</span></button>`).join(''));
@@ -373,7 +449,7 @@ function init(){
   document.addEventListener('click',e=>{if(!e.target.closest('.sbox'))openRes(false)});
   document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!e.target.closest('.sbox')&&!e.target.closest('.pin')&&(S.sel||S.evt||S.path||$('panel').querySelector('[data-close]')))clearSel()});
   $('panel').addEventListener('click',e=>{if(e.target.closest('[data-close]'))clearSel()});
-  document.querySelector('thead').addEventListener('click',e=>{const b=e.target.closest('[data-s]');if(!b)return;const k=b.dataset.s;S.sort=[k,S.sort[0]===k?-S.sort[1]:(k==='deg'?-1:1)];table()});
+  $('tb').closest('table').tHead.addEventListener('click',e=>{const b=e.target.closest('[data-s]');if(!b)return;const k=b.dataset.s;S.sort=[k,S.sort[0]===k?-S.sort[1]:(k==='deg'?-1:1)];table()});
   $('tb').addEventListener('click',e=>{const r=e.target.closest('tr.row');if(r&&!e.target.closest('a'))pick(r.dataset.id,true)});
 
   buildTimeline();buildMoney();buildStories();LEG=$('legend').innerHTML;HINT=$('hint').textContent;
@@ -381,7 +457,7 @@ function init(){
   if(typeof vis==='undefined'){$('load').textContent='The graph library did not load. Search and the registry below still work.';render();return}
   nodesDS=new vis.DataSet();edgesDS=new vis.DataSet();
   net=new vis.Network($('net'),{nodes:nodesDS,edges:edgesDS},{
-    nodes:{shape:'dot',borderWidth:2,font:{color:'#e9f2fb',face:'Hanken Grotesk',size:14,strokeWidth:4,strokeColor:'#0a2540'},
+    nodes:{shape:'dot',borderWidth:2,font:{color:'#e9f2fb',face:'"Hanken Grotesk",system-ui,sans-serif',size:14,strokeWidth:4,strokeColor:'#0a2540'},
       scaling:{min:7,max:34,label:{enabled:false}}},
     edges:{color:{color:'#3f6890',highlight:'#8fd3ff',hover:'#8fd3ff',opacity:.75},width:1,selectionWidth:2,hoverWidth:1.5,smooth:{type:'continuous',roundness:.2},
       font:{size:11,color:'#e9f2fb',strokeWidth:3,strokeColor:'#0a2540',align:'middle'},arrows:{to:{enabled:false,scaleFactor:.45}}},
@@ -391,8 +467,8 @@ function init(){
   net.on('stabilizationIterationsDone',hideLoad);
   net.on('beforeDrawing',ctx=>{if(inStory()&&S.story.roomy)roomyGroup(S.story,ctx);if(!radialView())return;ctx.save();ctx.strokeStyle='rgba(143,211,255,0.09)';ctx.lineWidth=1/Math.max(net.getScale(),.2);RINGS.forEach(r=>{ctx.beginPath();ctx.arc(0,0,r,0,2*Math.PI);ctx.stroke()});ctx.restore()});
   net.on('dragging',p=>{if(!p.nodes.length||!inStory()||!S.story.roomy)return;roomyMove(S.story,net.getPositions(p.nodes))});
-  net.on('afterDrawing',ctx=>{if(inStory()&&S.story.roomy){roomyLabels(S.story,ctx);roomyHeads(S.story,ctx)}const sc=net.getScale();if(Math.abs(sc-LASTSC)>LASTSC*.04){LASTSC=sc;relabel()}});
-  net.on('dragEnd',p=>{if(!p.nodes.length)return;const P=net.getPositions(p.nodes);if(inStory()){Object.assign(S.story.pos,P);if(S.story.roomy)roomyMove(S.story,P)}else if(S.path)Object.assign(S.path.pos,P);else if(S.money)Object.assign(MPOS,P);else if(!(S.sel&&S.hops)&&!(S.only&&S.q))Object.assign(POS,P)});
+  net.on('afterDrawing',ctx=>{if(inStory()&&S.story.roomy){roomyLabels(S.story,ctx);roomyHeads(S.story,ctx)}if(!showLab()){drawLabels(ctx);return}const sc=net.getScale();if(Math.abs(sc-LASTSC)>LASTSC*.04){LASTSC=sc;relabel()}});
+  net.on('dragEnd',p=>{relabel();if(!p.nodes.length)return;const P=net.getPositions(p.nodes);if(inStory()){Object.assign(S.story.pos,P);if(S.story.roomy)roomyMove(S.story,P)}else if(S.path)Object.assign(S.path.pos,P);else if(S.money)Object.assign(MPOS,P);else if(!(S.sel&&S.hops)&&!(S.only&&S.q))Object.assign(POS,P)});
   net.once('afterDrawing',hideLoad);setTimeout(hideLoad,5000);
   let clickT;
   net.on('click',p=>{clearTimeout(clickT);const un=p.nodes.length?String(p.nodes[0]):p.edges.length&&String(p.edges[0]).startsWith('u:')?'='+String(p.edges[0]).slice(2):'';if(un[0]==='='&&inStory()){if(S.sel){S.sel=null;render(true)}showUse(un.slice(1));return}p.nodes=p.nodes.map(i=>String(i)[0]==='~'?String(i).slice(1).split('|')[0]:i);if(p.nodes.length){if(p.nodes[0]===S.sel)clickT=setTimeout(clearSel,300);else pick(p.nodes[0],false);return}
@@ -404,18 +480,43 @@ function init(){
   net.on('doubleClick',p=>{clearTimeout(clickT);if(p.nodes.length&&N[p.nodes[0]]){S.hops=1;pick(p.nodes[0],true)}});
   render();
   setTimeout(()=>{net.fit();hideLoad()},40);
-  const h=decodeURIComponent(location.hash.slice(1));if(h&&N[h])pick(h,true);else if(h.startsWith('story-')){const si=(D.stories||[]).findIndex(x=>'story-'+x.id===h);if(si>=0)openStory(si,true)}
+  if(document.fonts&&document.fonts.load)Promise.all(['14px "Hanken Grotesk"','600 14px "Hanken Grotesk"'].map(f=>document.fonts.load(f))).then(()=>{relabel();net.redraw()}).catch(()=>{});
+  if(!matchMedia('(pointer:coarse)').matches){ // the wheel scrolls the page until the reader clicks into the map
+    const wheel=on=>{net.interactionHandler.options.zoomView=on};wheel(false);
+    document.addEventListener('pointerdown',e=>wheel(!!e.target.closest('#net')));document.querySelector('.fig').addEventListener('pointerleave',()=>wheel(false))}
+  goHash();addEventListener('hashchange',goHash);
 }
+/* a link to one entity, story or source opens on it, not at the top of the page */
+function goHash(){let h='';try{h=decodeURIComponent(location.hash.slice(1))}catch(e){}
+  if(h&&N[h]){if(S.sel===h)return;pick(h,true);if(narrow())setTimeout(()=>scrollTo({top:$('panel').getBoundingClientRect().top+scrollY-innerHeight*.42}),650)}
+  else if(h.startsWith('story-')){const si=(D.stories||[]).findIndex(x=>'story-'+x.id===h);if(si>=0&&S.story!==D.stories[si])openStory(si,true)}
+  else if(h.startsWith('src-')&&D.sources[h.slice(4)]){$('sq').value=h.slice(4);SRN=20;drawSources();$('sec-sources').scrollIntoView()}}
+function narrow(){return matchMedia('(max-width:960px)').matches}
+function openTool(k){document.querySelectorAll('#tools [data-tool]').forEach(b=>{const on=b.dataset.tool===k;b.setAttribute('aria-expanded',on);$('t-'+b.dataset.tool).hidden=!on})}
+function markTools(){const f=(S.on.size<Object.keys(CAT).length?1:0)+(S.lt.size<LTORD.length?1:0)+($('conf').value!=='all'?1:0)+(S.strong?1:0)+(S.money?1:0)+(S.hub?0:1),
+    t={filters:['Filters',f?f+' on':''],dates:['Dates',S.story?'':MR||S.year?'on':''],path:[narrow()?'Connect two':'Connect two names',S.path?'on':'']};
+  document.querySelectorAll('#tools [data-tool]').forEach(b=>{const[l,n]=t[b.dataset.tool];b.textContent=n?l+' · '+n:l;b.classList.toggle('act',!!n)});
+  document.querySelector('.sbar').classList.toggle('hasq',!!S.q)}
+function peek(){const p=$('peek');let t='',d='';
+  if(S.sel){const x=N[S.sel],m=(MIN[S.sel]||0)+(MOUT[S.sel]||0);t=x.label;d=`${DEG[S.sel]} links`+(m?` · in ${fmt$(MIN[S.sel]||0)}, out ${fmt$(MOUT[S.sel]||0)}`:'')}
+  else if(S.path){t=N[S.path.a].label+' → '+N[S.path.b].label;d='The records that connect them'}
+  else if(S.evt){t=S.evt.t;d=S.evt.date}
+  p.hidden=!t;p.innerHTML=t?`<b>${esc(t)}</b><small>${esc(d)}</small><span>Details ↓</span>`:''}
 let HINT='';let fitT;function fitTo(ids){if(!net)return;clearTimeout(fitT);fitT=setTimeout(()=>{net.fit({nodes:ids.filter(i=>nodesDS.get(i)),animation:{duration:450,easingFunction:'easeInOutQuad'}});const sc=net.getScale();if(ids.length<4&&sc>1.4)net.moveTo({scale:1.4})},120)}
 function splitRole(r){if(r.length<=280)return [r];const raw=r.split(/(?<=[.;])\s+(?=[A-Z'"(\u2018\u201c])/),out=[];
   raw.forEach(p=>{const last=out[out.length-1];if(last&&(/\b(Exh|No|Nos|Inc|Corp|Co|Ltd|St|Mr|Ms|Dr|Jr|Fig|vs|v|approx|[A-Z])\.$/.test(last)||p.length<6))out[out.length-1]=last+' '+p;else out.push(p)});return out}
+/* the first sentences of a long entry, up to about 320 characters */
+function lead(p){let t='';for(const s of p){if(t&&(t+' '+s).length>320)break;t+=(t?' ':'')+s}return t}
+function fold(t,n,h){return `<details class="fold"><summary>${esc(t)}${n?` <span>${n}</span>`:''}</summary>${h}</details>`}
 function clearSel(){if(S.path&&!S.sel){clearPath();return}
   if(S.story&&!S.sel){if($('panel').querySelector('[data-story]')){clearStory();return}if(net)net.unselectAll();storyPanel();return}
   const wasHops=S.hops;S.sel=null;S.hops=0;S.evt=null;markEv();$('panel').innerHTML=blank();
   try{history.replaceState(null,'',location.pathname+location.search)}catch(e){}if(net)net.unselectAll();render(!wasHops||!!S.path);if(S.path)pathPanel();else if(S.story){storyPanel();try{history.replaceState(null,'','#story-'+S.story.id)}catch(e){}}}
 function clearPath(){S.path=null;S.sel=null;$('panel').innerHTML=blank();if(net)net.unselectAll();render()}
 function hideLoad(){const l=$('load');if(l)l.remove()}
-function blank(){return `<h2>Select an entity</h2><p class="muted">Search above, tap a quick topic, or click any node.</p>`}
+function blank(){return `<h2>Start here</h2><p style="margin:8px 0 0">Pick any dot or search for a name. You’ll see who it is, what money moved and links to the records.</p>
+   <p class="muted" style="margin:8px 0 0">Built from Justice Department files, court filings and news reports. Being on the map isn’t evidence of wrongdoing.</p>
+   ${(D.stories||[]).length?`<div class="wide"><h3>Or start with a finding</h3><ul class="stl">${D.stories.map((x,i)=>`<li><button data-open="${i}"><b style="font-weight:400">${esc(x.title)}</b><span>${esc(x.kicker)}</span></button></li>`).join('')}</ul></div>`:''}`}
 
 /* ---------- money ---------- */
 function flowYr(f){const m=String(f.date||'').match(/\b(19|20)\d{2}\b/);return m?+m[0]:null}
@@ -430,7 +531,7 @@ function byDate(a,b){const x=flowKey(a),y=flowKey(b);return (x.y==null)-(y.y==nu
 const full$=v=>'$'+v.toLocaleString('en-US',{maximumFractionDigits:2});
 function mfRow(f,short){const k=flowKey(f),t=f.amt>=1e8?3:f.amt>=1e7?2:f.amt>=1e6?1:0;
   const nm=i=>`<button class="mfn" data-id="${esc(i)}"><span class="dot" style="background:${CAT[N[i].cat][1]}"></span>${esc(N[i].label)}</button>`;
-  return `<li class="mf" data-id="${esc(f.from)}"><time>${esc(flowWhen(f,short))}</time><i class="mk t${t}" aria-hidden="true"></i><div class="mfb"><div class="mfh">${nm(f.from)}<span aria-hidden="true">→</span>${nm(f.to)}<b class="amt" title="${esc(full$(f.amt))}">${fmt$(f.amt)}</b></div><p class="mft">${k.rng?`<em>Total for ${k.rng[0]}–${k.rng[1]}.</em> `:''}${esc(f.t||'')}${f.src.map(x=>`<a href="#src-${esc(x)}">${esc(x)}</a>`).join('')}</p></div></li>`}
+  return `<li class="mf" data-id="${esc(f.from)}"><time>${esc(flowWhen(f,short))}</time><i class="mk t${t}" aria-hidden="true"></i><div class="mfb"><div class="mfh">${nm(f.from)}<span aria-hidden="true">→</span>${nm(f.to)}<b class="amt" title="${esc(full$(f.amt))}">${fmt$(f.amt)}</b></div><p class="mft">${k.rng?`<em>Total for ${k.rng[0]}–${k.rng[1]}.</em> `:''}${esc(f.t||'')}${f.src.map(srcTag).join('')}</p></div></li>`}
 let MALL=[],MR=null;
 function flowSpan(f){const k=flowKey(f);if(k.y==null)return null;const p=n=>String(n).padStart(2,'0');
   if(k.rng)return{a:k.rng[0]+'-01-01',b:k.rng[1]+'-12-31',multi:true};
@@ -448,41 +549,64 @@ function setRange(a,b,quiet){a=a||'';b=b||'';
   document.querySelectorAll('[data-mr=year]').forEach(sl=>sl.value=[...sl.options].some(o=>o.value===y)?y:'');
   document.querySelectorAll('[data-mr=all]').forEach(bt=>bt.setAttribute('aria-pressed',!MR));
   if(MR&&S.year){stopPlay();S.year=null;$('yon').checked=false;$('yrv').textContent='All'}
-  MFL=MALL.filter(inRange);drawMoney();markStrip();sumMoney();
+  MFL=MALL.filter(inRange);listMoney();markStrip();
   if(!quiet){if(S.path){S.path=null;$('panel').innerHTML=blank()}S.relayout=true;render();if(S.sel&&visibleIds().has(S.sel))pick(S.sel,false);else if(S.story&&!S.sel)storyPanel()}}
 function markStrip(){document.querySelectorAll('#ystrip .yb').forEach(b=>{const y=b.dataset.y,out=MR&&(y+'-12-31'<MR.a||y+'-01-01'>MR.b);b.classList.toggle('out',!!out);if(b.dataset.has)b.disabled=!!out})}
-function sumMoney(){const fl=MFL,tot=fl.reduce((a,f)=>a+f.amt,0),IN={};fl.forEach(f=>{IN[f.to]=(IN[f.to]||0)+f.amt});
-  const top=Object.entries(IN).sort((a,b)=>b[1]-a[1]).slice(0,4).map(([k,v])=>`${esc(N[k].label)} ${fmt$(v)}`).join(' · ');
-  $('msum').innerHTML=MR?(fl.length?`Showing ${fl.length} itemised transfer${fl.length===1?'':'s'} from ${esc(rangeTxt())}, totalling ${fmt$(tot)}. Largest receivers in this period: ${top}. Transfers dated only to a month or year are shown when that month or year overlaps the dates; totals that cover several years are shown only when all their years fall inside them. To change them, use the Dates row above the map.`:`No itemised transfers from ${esc(rangeTxt())}. To change them, use the Dates row above the map.`)
-    :`${fl.length} itemised transfers totalling ${fmt$(tot)} (money moving between Epstein's own entities is counted each time it moves). Largest receivers: ${top}.`;}
-function drawMoney(){const el=$('mtl');
-  if(!MFL.length){el.innerHTML=`<p class="mempty">${MR?'No itemised transfers from '+esc(rangeTxt())+'.':'No itemised transfers.'}</p>`;return}
-  if(MORD==='amt'){el.innerHTML=`<ol class="mfl flat">${[...MFL].sort((a,b)=>b.amt-a.amt).map(f=>mfRow(f,false)).join('')}</ol>`;return}
-  const g=new Map();[...MFL].sort(byDate).forEach(f=>{const y=flowKey(f).y,k=y==null?'none':y;if(!g.has(k))g.set(k,[]);g.get(k).push(f)});
-  const pl=(n,w)=>n+' '+w+(n===1?'':'s');
-  el.innerHTML=[...g].map(([k,list])=>{const one=list.filter(f=>!flowKey(f).rng),nr=list.length-one.length,tot=one.reduce((a,f)=>a+f.amt,0);
-    const sub=k==='none'?pl(list.length,'transfer')+' the records do not date':[one.length?pl(one.length,'transfer')+' · '+fmt$(tot):'',nr?(one.length?'plus ':'')+pl(nr,'multi-year total'):''].filter(Boolean).join(' · ');
-    return `<section class="my" id="my-${k}"><h3><b>${k==='none'?'No date':k}</b><span>${sub}</span></h3><ol class="mfl">${list.map(f=>mfRow(f,true)).join('')}</ol></section>`}).join('')}
-function setMord(m){MORD=m;$('mo-date').setAttribute('aria-pressed',m==='date');$('mo-amt').setAttribute('aria-pressed',m==='amt');drawMoney()}
-function drawStrip(){const T={},C={};MFL.forEach(f=>{const k=flowKey(f);if(k.y==null||k.rng)return;T[k.y]=(T[k.y]||0)+f.amt;C[k.y]=(C[k.y]||0)+1});
-  const ys=Object.keys(T).map(Number);if(!ys.length)return;const a=Math.min(...ys),b=Math.max(...ys),mx=Math.max(...ys.map(y=>T[y])),top=ys.find(y=>T[y]===mx);
-  const say=y=>T[y]?`${y}: ${C[y]} transfer${C[y]>1?'s':''}, ${fmt$(T[y])}`:`${y}: no dated transfers`;let h='';
+/* the list is drawn a page at a time; year totals always cover the whole list */
+const MP=50;let MOFF=0,MQ='',MV=[],MY=new Map(),MYR=[0,0];
+function mhit(f){if(!MQ)return true;const s=(N[f.from].label+' '+N[f.to].label+' '+(f.t||'')+' '+(f.date||'')).toLowerCase();return MQ.split(/\s+/).every(t=>s.includes(t))}
+function listMoney(off){MV=MFL.filter(mhit).sort(MORD==='amt'?(a,b)=>b.amt-a.amt:byDate);MOFF=off||0;MY=new Map();
+  MV.forEach((f,i)=>{const k=flowKey(f),y=k.y==null?'none':k.y;if(!MY.has(y))MY.set(y,{i,n:0,sum:0,multi:0,top:null});const g=MY.get(y);if(k.rng)g.multi++;else{g.n++;g.sum+=f.amt;if(!g.top||f.amt>g.top.amt)g.top=f}});
+  drawMoney();sumMoney();yearTable()}
+function pl(n,w){return n.toLocaleString('en-US')+' '+w+(n===1?'':'s')}
+function sumMoney(){const fl=MV,tot=fl.reduce((a,f)=>a+f.amt,0),IN={};fl.forEach(f=>{IN[f.to]=(IN[f.to]||0)+f.amt});
+  const top=Object.entries(IN).sort((a,b)=>b[1]-a[1]).slice(0,4).map(([k,v])=>`${esc(N[k].label)} ${fmt$(v)}`).join(' · '),w=(MQ?` matching “${esc(MQ)}”`:'')+(MR?` from ${esc(rangeTxt())}`:'');
+  $('msum').innerHTML=!fl.length?`No itemised transfers${w}.`:`${pl(fl.length,'itemised transfer')}${w}, totalling ${fmt$(tot)} (money moving between Epstein's own entities is counted each time it moves). Largest receivers: ${top}.`+(MR?' Transfers dated only to a month or year show when that month or year overlaps the dates. Totals covering several years show only when all their years fall inside them. To change the dates, open Dates above the map.':'');
+  $('mdl').textContent=fl.length===MALL.length?`Download all ${fl.length.toLocaleString('en-US')} as a spreadsheet`:`Download these ${fl.length.toLocaleString('en-US')} as a spreadsheet`;$('mdl').disabled=!fl.length}
+function drawMoney(){const el=$('mtl'),n=MV.length,page=MV.slice(MOFF,MOFF+MP);
+  const nav=n>MP?`<button class="chip" data-pg="-1"${MOFF?'':' disabled'}>← Previous</button><button class="chip" data-pg="1"${MOFF+MP<n?'':' disabled'}>Next →</button>`:'';
+  $('mpg1').innerHTML=n?`<span>Showing ${(MOFF+1).toLocaleString('en-US')} to ${Math.min(MOFF+MP,n).toLocaleString('en-US')} of ${n.toLocaleString('en-US')}</span>${nav}`:'';$('mpg2').innerHTML=nav?$('mpg1').innerHTML:'';
+  if(!n){el.innerHTML=`<p class="mempty">No itemised transfers${MQ?` match “${esc(MQ)}”`:''}${MR?' from '+esc(rangeTxt()):''}.</p>`;return}
+  if(MORD==='amt'){el.innerHTML=`<ol class="mfl flat">${page.map(f=>mfRow(f,false)).join('')}</ol>`;return}
+  const g=new Map();page.forEach(f=>{const y=flowKey(f).y,k=y==null?'none':y;if(!g.has(k))g.set(k,[]);g.get(k).push(f)});
+  el.innerHTML=[...g].map(([k,list])=>{const t=MY.get(k),more=t.i<MOFF&&MV[MOFF]===list[0];
+    const sub=k==='none'?pl(t.n,'transfer')+' the records do not date':[t.n?pl(t.n,'transfer')+' · '+fmt$(t.sum):'',t.multi?(t.n?'plus ':'')+pl(t.multi,'multi-year total'):''].filter(Boolean).join(' · ');
+    return `<section class="my" id="my-${k}"><h3><b>${k==='none'?'No date':k}</b><span>${more?'continued · ':''}${sub}</span></h3><ol class="mfl">${list.map(f=>mfRow(f,true)).join('')}</ol></section>`}).join('')}
+function turnPage(d){MOFF=Math.max(0,Math.min(Math.max(0,MV.length-1),MOFF+d*MP));drawMoney();$('mpg1').scrollIntoView({block:'start',behavior:calm()})}
+function calm(){return matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'}
+function goYear(y){if(MORD!=='date')setMord('date');const g=MY.get(+y);if(!g)return;MOFF=g.i;drawMoney();const sec=$('my-'+y);if(sec){sec.classList.add('hit');$('mpg1').scrollIntoView({block:'start',behavior:calm()})}}
+function setMord(m){MORD=m;$('mo-date').setAttribute('aria-pressed',m==='date');$('mo-amt').setAttribute('aria-pressed',m==='amt');listMoney()}
+function yearTable(){const ys=[...MY].filter(([k])=>k!=='none').sort((a,b)=>a[0]-b[0]).filter(([,g])=>g.n);
+  $('ytb').innerHTML=ys.map(([y,g])=>`<tr><td><button data-y="${y}">${y}</button></td><td>${g.n.toLocaleString('en-US')}</td><td>${fmt$(g.sum)}</td><td>${fmt$(g.top.amt)}, ${esc(N[g.top.from].label)} → ${esc(N[g.top.to].label)}</td></tr>`).join('')}
+/* spreadsheet of the payments now listed */
+let DLS=null;const SITE='https://dchambers914.github.io/epstein-entity-web/map/';
+function csvText(){const q=v=>{v=String(v??'');if(/^[=+\-@\t]/.test(v))v="'"+v;return /[",\n\r]/.test(v)?'"'+v.replace(/"/g,'""')+'"':v};
+  return '\ufeff'+[['Date','From','To','Amount (USD)','What the record says','Links to the records'],...MV.map(f=>[f.date||'',N[f.from].label,N[f.to].label,f.amt,f.t||'',f.src.map(k=>D.sources[k]?D.sources[k].u:'').filter(Boolean).join(' ')])].map(r=>r.map(q).join(',')).join('\r\n')}
+async function saveCsv(){const name='epstein-entity-web-payments'+(MR?'-'+MR.a+'-to-'+MR.b:'')+(MQ?'-'+MQ.replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,''):'')+'.csv',say=h=>{$('mdlt').hidden=!h;$('mdlt').innerHTML=h};say('');
+  if(DLS){try{await DLS.save({filename:name,data:new Blob([csvText()],{type:'text/csv'})});say('Saved as '+esc(name)+'.')}catch(e){say('The download was cancelled or blocked. You can also get the full list from <a href="'+SITE+'" target="_blank" rel="noopener">the public site</a>.')}return}
+  if(window.claude&&window.claude.use){say('Downloads aren’t available in this view. Open <a href="'+SITE+'" target="_blank" rel="noopener">the public site</a> and press the same button there.');return}
+  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([csvText()],{type:'text/csv'}));a.download=name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),2e4);say('Saved as '+esc(name)+'.')}
+function drawStrip(){const T={},C={};MALL.filter(mhit).forEach(f=>{const k=flowKey(f);if(k.y==null||k.rng)return;T[k.y]=(T[k.y]||0)+f.amt;C[k.y]=(C[k.y]||0)+1});
+  const ys=Object.keys(T).map(Number),[a,b]=MYR,mx=Math.max(1,...ys.map(y=>T[y])),top=ys.find(y=>T[y]===mx);
+  const say=y=>T[y]?`${y}: ${pl(C[y],'transfer')}, ${fmt$(T[y])}`:`${y}: no dated transfers`;let h='';
   for(let y=a;y<=b;y++)h+=`<button class="yb" data-y="${y}"${T[y]?' data-has="1"':' disabled'} aria-label="${say(y)}"><i style="--h:${T[y]?Math.max(2,Math.round(T[y]/mx*96)):0}px"></i><span>${y}</span></button>`;
-  const st=$('ystrip'),rd=$('yread');st.innerHTML=h;MREST=`Dollars itemised each year, all bars to one scale; the tallest is ${top} at ${fmt$(mx)}. Point at a year for its total, or select it to jump there.`;rd.textContent=MREST;
-  const on=e=>{const y=e.target.closest('.yb');if(y)rd.textContent=say(+y.dataset.y)},off=()=>{rd.textContent=MREST};
-  st.addEventListener('pointerover',on);st.addEventListener('focusin',on);st.addEventListener('pointerleave',off);st.addEventListener('focusout',off);
-  st.addEventListener('click',e=>{const y=e.target.closest('.yb');if(!y||y.disabled)return;if(MORD!=='date')setMord('date');const sec=$('my-'+y.dataset.y);if(!sec)return;
-    document.querySelectorAll('.my.hit').forEach(x=>x.classList.remove('hit'));sec.classList.add('hit');sec.scrollIntoView({block:'start',behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})})}
+  $('ystrip').innerHTML=h;MREST=top?`Dollars itemised each year, all bars to one scale; the tallest is ${top} at ${fmt$(mx)}. Point at a year for its total, or select it to jump there.`:'';$('yread').textContent=MREST;markStrip()}
 function buildMoney(){
   const fl=(D.flows||[]).filter(f=>N[f.from]&&N[f.to]);MIN={};MOUT={};
   fl.forEach(f=>{MOUT[f.from]=(MOUT[f.from]||0)+f.amt;MIN[f.to]=(MIN[f.to]||0)+f.amt});
-  MALL=fl;MFL=fl;drawStrip();drawMoney();
+  MALL=fl;MFL=fl;{const y=fl.map(flowKey).filter(k=>k.y!=null&&!k.rng).map(k=>k.y);MYR=[Math.min(...y),Math.max(...y)]}drawStrip();listMoney();
+  const st=$('ystrip'),on=e=>{const y=e.target.closest('.yb');if(y)$('yread').textContent=y.getAttribute('aria-label')},off=()=>{$('yread').textContent=MREST};
+  st.addEventListener('pointerover',on);st.addEventListener('focusin',on);st.addEventListener('pointerleave',off);st.addEventListener('focusout',off);
+  st.addEventListener('click',e=>{const y=e.target.closest('.yb');if(y&&!y.disabled)goYear(y.dataset.y)});
+  $('ytb').addEventListener('click',e=>{const b=e.target.closest('[data-y]');if(b)goYear(b.dataset.y)});
+  ['mpg1','mpg2'].forEach(i=>$(i).addEventListener('click',e=>{const b=e.target.closest('[data-pg]');if(b)turnPage(+b.dataset.pg)}));
+  let mqT;$('mq').addEventListener('input',()=>{clearTimeout(mqT);mqT=setTimeout(()=>{MQ=$('mq').value.trim().toLowerCase();drawStrip();listMoney()},180)});
+  $('mdl').addEventListener('click',saveCsv);if(window.claude&&window.claude.use)window.claude.use('downloads').then(d=>{DLS=d}).catch(()=>{});
   const yrs=[...new Set(fl.map(f=>flowKey(f)).filter(k=>k.y!=null&&!k.rng).map(k=>k.y))].sort((a,b)=>a-b);
   document.querySelectorAll('[data-mr=year]').forEach(sl=>{sl.insertAdjacentHTML('beforeend',yrs.map(y=>`<option value="${y}">${y}</option>`).join(''));sl.addEventListener('change',e=>{const y=e.target.value;y?setRange(y+'-01-01',y+'-12-31'):setRange('','')})});
   document.querySelectorAll('.mrange').forEach(row=>{const f=row.querySelector('[data-mr=from]'),t=row.querySelector('[data-mr=to]');[f,t].forEach(i=>i.addEventListener('change',()=>setRange(f.value,t.value)));row.querySelector('[data-mr=all]').addEventListener('click',()=>setRange('',''))});
   $('mtl').addEventListener('click',e=>{if(e.target.closest('a'))return;const r=e.target.closest('[data-id]');if(!r)return;if(!S.money){S.money=true;$('money').checked=true;S.relayout=true}S.hops=1;pick(r.dataset.id,true)});
   [['mo-date','date'],['mo-amt','amt']].forEach(([id,m])=>$(id).addEventListener('click',()=>setMord(m)));
-  sumMoney();
 }
 function moneyFlows(){const min=$('conf').value==='all'?1:RANK[$('conf').value];
   return (D.flows||[]).filter(f=>N[f.from]&&N[f.to]&&inRange(f)&&(!S.year||(flowYr(f)==null?S.undated:flowYr(f)<=S.year))&&[f.from,f.to].every(i=>(S.on.has(N[i].cat)||i===S.sel)&&RANK[N[i].conf]>=min))}
@@ -525,6 +649,7 @@ function showPair(eid){const p=moneyPairs(inStory()?storyFlows():(D.flows||[])).
 /* ---------- search ---------- */
 function score(n,toks){let s=0;for(const tt of toks){const alts=tt.split('|').filter(Boolean),t=alts.find(a=>n._txt.includes(a));if(!t)return 0;
   if(n._lab===t)s+=200;else if(n._lab.startsWith(t))s+=120;else if(new RegExp('\\b'+t.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')).test(n._lab))s+=90;else if(n._lab.includes(t))s+=60;else s+=10+(n._txt.split(t).length-1)*2}
+  if(n.cat==='person'&&toks.every(t=>t.split('|').some(a=>a&&n._lab.includes(a))))s+=60;
   return s+Math.min(DEG[n.id],20)/4}
 function onQuery(open){
   S.q=$('q').value.trim().toLowerCase();$('qx').hidden=!S.q;if(S.q){S.evt=null;markEv();if(S.story)dropStory()}S.active=-1;
@@ -548,10 +673,35 @@ function openRes(v){$('res').classList.toggle('open',v);$('q').setAttribute('ari
 function baseIds(){const min=$('conf').value==='all'?1:RANK[$('conf').value];
   return new Set(D.nodes.filter(x=>(S.on.has(x.cat)||x.id===S.sel)&&RANK[x.conf]>=min&&(!S.year||(x._y0==null?S.undated:x._y0<=S.year))).map(x=>x.id))}
 let LIT=null,SHOWN=new Map(),BASE=new Map(),FCOL=new Map(),labT=0,LASTSC=0;
-function fsz(id){const sc=net?net.getScale():1;return Math.round(Math.min(46,Math.max(12,(BASE.get(id)||13)/Math.max(sc,.05))))}
-function minDeg(){const sc=net?net.getScale():1;return sc>=1.05?0:sc>=.8?3:sc>=.6?6:sc>=.45?10:sc>=.32?15:22}
-function showLab(id,lit){if(S.money||inStory())return true;if(id==='JE'||id===S.sel)return true;if(lit&&lit.has(id))return lit.size<=25||DEG[id]>=Math.floor(minDeg()/3);return DEG[id]>=minDeg()}
-function relabel(){cancelAnimationFrame(labT);labT=requestAnimationFrame(()=>{if(!nodesDS||inStory())return;const up=[];nodesDS.getIds().forEach(id=>{const v=showLab(id,LIT)?N[id].label:'',z=fsz(id),k=v+'|'+z;if(SHOWN.get(id)!==k){SHOWN.set(id,k);up.push({id,label:v,font:{color:FCOL.get(id)||'#e9f2fb',size:z}})}});if(up.length)nodesDS.update(up)})}
+function fsz(id){const sc=net?net.getScale():1;return Math.round(Math.max(12,(BASE.get(id)||13)/Math.max(sc,.03)))}
+function minDeg(){const sc=net?net.getScale():1;return sc>=1.05?0:sc>=.6?3:sc>=.32?6:9}
+/* names: drawn here rather than by the graph library, busiest entities first, each only where it touches no other */
+let LAB=[],LABC=null,LVIEW=[0,0,0];
+function showLab(){return inStory()||!!S.path}
+function lfont(id,dim){const z=fsz(id);return{color:dim?'#e9f2fb44':'#e9f2fb',size:z,strokeWidth:Math.max(4,Math.round(z*.3))}}
+function placeLabels(){LAB=[];if(!net||!nodesDS||showLab())return;
+  const sc=net.getScale(),W=$('net').clientWidth,H=$('net').clientHeight,c=LABC||(LABC=document.createElement('canvas').getContext('2d')),min=minDeg(),room=Math.round(W*H/(LIT?13000:17000)),cand=[],r0=$('net').getBoundingClientRect();
+  LVIEW=[sc,...Object.values(net.getViewPosition())];
+  const boxes=[...$('figbar').children,$('hint'),$('peek')].map(e=>e.getBoundingClientRect()).filter(b=>b.width).map(b=>[b.left-r0.left-4,b.top-r0.top-4,b.right-r0.left+4,b.bottom-r0.top+4,'']);
+  const at=id=>{const b=net.body.nodes[id];if(!b)return null;const p=net.canvasToDOM({x:b.x,y:b.y});return{x:p.x,y:p.y,q:Math.max(3,((b.options.size)||8)*sc)+3}};
+  nodesDS.getIds().forEach(id=>{const n=N[id];if(!n)return;const hot=id===S.sel||(S.evt&&S.evt.ids.includes(id));
+    if(!(id==='JE'||hot||(LIT?LIT.has(id):S.money||DEG[id]>=min)))return;const p=at(id);if(!p||p.x<0||p.y<0||p.x>W||p.y>H)return;
+    cand.push({id,p,w:(id===S.sel?4e6:hot?3e6:id==='JE'?2e6:S.q&&S.hits.has(id)?1e6:0)+(S.money?((MIN[id]||0)+(MOUT[id]||0))/1e5:DEG[id]+(n.cat==='person'?25:n.cat==='bank'?12:0))})});
+  cand.filter(k=>k.id==='JE'||k.id===S.sel).forEach(({id,p})=>boxes.push([p.x-p.q,p.y-p.q,p.x+p.q,p.y+p.q,id]));
+  cand.sort((a,b)=>b.w-a.w);
+  const cx=(cand.find(k=>k.id==='JE')||{p:{x:W/2}}).p.x;
+  for(const {id,p} of cand){if(LAB.length>=room)break;const px=id===S.sel||id==='JE'?15:Math.max(12.5,Math.min(16,12*sc)),wt=id===S.sel?600:400;c.font=wt+' '+px+'px "Hanken Grotesk",system-ui,sans-serif';
+    const w=c.measureText(N[id].label).width,h=px*1.4,q=p.q;
+    const R=[q+2,0,'left'],L=[-q-2,0,'right'],B0=[0,q+h/2,'center'],T=[0,-q-h/2,'center'];
+    for(const [dx,dy,al] of id==='JE'?[B0,T,R,L]:p.x>cx+8?[R,B0,T,L]:p.x<cx-8?[L,B0,T,R]:[B0,T,R,L]){
+      const x0=p.x+dx-(al==='center'?w/2:al==='right'?w:0),B=[x0-4,p.y+dy-h/2,x0+w+4,p.y+dy+h/2,id];
+      if(B[0]<2||B[1]<2||B[2]>W-2||B[3]>H-2||boxes.some(o=>o[4]!==id&&B[0]<o[2]&&B[2]>o[0]&&B[1]<o[3]&&B[3]>o[1]))continue;
+      boxes.push(B);LAB.push({id,dx,dy,al,px,wt});break}}}
+function drawLabels(ctx){const sc=net.getScale(),v=net.getViewPosition();
+  if(Math.abs(sc-LVIEW[0])>LVIEW[0]*.04||Math.hypot(v.x-LVIEW[1],v.y-LVIEW[2])*sc>30)placeLabels();
+  ctx.save();ctx.textBaseline='middle';ctx.lineJoin='round';ctx.strokeStyle='#0a2540e6';
+  LAB.forEach(l=>{const b=net.body.nodes[l.id];if(!b)return;const z=l.px/sc,x=b.x+l.dx/sc,y=b.y+l.dy/sc;ctx.font=l.wt+' '+z+'px "Hanken Grotesk",system-ui,sans-serif';ctx.textAlign=l.al;ctx.lineWidth=z*.34;ctx.strokeText(N[l.id].label,x,y);ctx.fillStyle=l.id===S.sel?'#fff':'#e9f2fb';ctx.fillText(N[l.id].label,x,y)});ctx.restore()}
+function relabel(){cancelAnimationFrame(labT);labT=requestAnimationFrame(()=>{if(!nodesDS||inStory())return;if(!S.path){placeLabels();net.redraw();return}const up=[];nodesDS.getIds().forEach(id=>{const v=showLab(id)?N[id].label:'',z=fsz(id),k=v+'|'+z;if(SHOWN.get(id)!==k){SHOWN.set(id,k);up.push({id,label:v,font:{color:FCOL.get(id)||'#e9f2fb',size:z}})}});if(up.length)nodesDS.update(up)})}
 function radialView(){return !S.path&&!S.money&&!(S.sel&&S.hops)&&!(S.only&&S.q)&&!inStory()}
 function ringR(id){return 1.2*(170+480/Math.sqrt(Math.max(1,DEG[id])))}
 function hash(t){let h=2166136261;for(const c of t){h^=c.charCodeAt(0);h=Math.imul(h,16777619)}return ((h>>>0)%10007)/10007}
@@ -586,11 +736,11 @@ function render(keepView){
       const pos=S.path?(S.path.pos[id]||{}):stOn?(S.story.pos[id]||{}):pin?{x:0,y:0}:S.money?(MPOS[id]||CIRC[id]||SEED[id]):(POS[id]||SEED[id]||{});
       const mt=(MIN[id]||0)+(MOUT[id]||0);
       const hl=S.sel===id||(S.path&&(id===S.path.a||id===S.path.b))||(S.evt&&S.evt.ids.includes(id))||(S.q&&S.hits.has(id));BASE.set(id,hl?16:id==='JE'?17:DEG[id]>=12?14:12.5);FCOL.set(id,dim?'#e9f2fb44':'#e9f2fb');
-      return{id,x:pos.x,y:pos.y,fixed:pin?{x:true,y:true}:false,mass:id==='JE'?8:1+Math.min(DEG[id],40)/12,label:showLab(id,lit)?x.label:'',value:stOn?Math.max(1,Math.sqrt((SV[id]||0)/1e6)):S.money?Math.max(1,Math.sqrt(mt/1e6)):(id==='JE'?MAXDEG*1.5:Math.max(1,DEG[id])),title:stOn?`${x.label} — ${CAT[x.cat][0]}${SV[id]?', '+fmt$(SV[id])+' moved in this view':''}`:S.money?`${x.label} — in ${fmt$(MIN[id]||0)}, out ${fmt$(MOUT[id]||0)}`:`${x.label} — ${CAT[x.cat][0]}, ${DEG[id]} links`,
+      return{id,x:pos.x,y:pos.y,fixed:pin?{x:true,y:true}:false,mass:id==='JE'?8:1+Math.min(DEG[id],40)/12,label:showLab(id)?x.label:'',value:stOn?Math.max(1,Math.sqrt((SV[id]||0)/1e6)):S.money?Math.max(1,Math.sqrt(mt/1e6)):(id==='JE'?MAXDEG*1.5:Math.max(1,DEG[id])),title:stOn?`${x.label} — ${CAT[x.cat][0]}${SV[id]?', '+fmt$(SV[id])+' moved in this view':''}`:S.money?`${x.label} — in ${fmt$(MIN[id]||0)}, out ${fmt$(MOUT[id]||0)}`:`${x.label} — ${CAT[x.cat][0]}, ${DEG[id]} links`,
         color:{background:col,border:x.conf==='secondary'?'#ff5c8a':x.conf==='news'?'#ffffff':'#0a2540',highlight:{background:'#ffffff',border:'#ff5c8a'},hover:{background:'#ffffff',border:'#8fd3ff'}},
-        opacity:dim?.18:1,font:{color:dim?'#e9f2fb44':'#e9f2fb',size:fsz(id)},
+        opacity:dim?.18:1,font:lfont(id,dim),
         shapeProperties:{borderDashes:x.conf==='news'?[4,3]:x.conf==='secondary'?[2,3]:false},borderWidth:S.sel===id?4:x.conf==='court'?2:2.5,
-        ...(stOn?{shape:'box',label:x.label,margin:{top:9,bottom:9,left:12,right:12},widthConstraint:{maximum:190},font:{color:dim?'#0a254077':'#0a2540',size:18,face:'"Hanken Grotesk",system-ui,sans-serif',strokeWidth:0},shapeProperties:{borderRadius:9,borderDashes:false},borderWidth:S.sel===id?4:1.5,...(S.story.roomy?{widthConstraint:{minimum:S.story.W,maximum:S.story.W},heightConstraint:{minimum:S.story.H[id],valign:'middle'}}:{})}:{})}});
+        ...(stOn?{shape:'box',label:x.label,margin:{top:9,bottom:9,left:12,right:12},widthConstraint:{maximum:190},font:{color:dim?'#0a254077':'#0a2540',size:18,face:'"Hanken Grotesk",system-ui,sans-serif',strokeWidth:0},shapeProperties:{borderRadius:9,borderDashes:false},borderWidth:S.sel===id?4:1.5,...(S.story.roomy?{widthConstraint:{minimum:S.story.W,maximum:S.story.W},heightConstraint:{minimum:S.story.H[id],valign:'middle'}}:{}),...((S.story.unk||[]).includes(id)?{color:{background:'#143a62',border:'#ff9db8',highlight:{background:'#1c4a7a',border:'#ff9db8'},hover:{background:'#1c4a7a',border:'#ff9db8'}},label:(S.story.labels&&S.story.labels[id])||N[id].label,borderWidth:2.5,shapeProperties:{borderRadius:9,borderDashes:[8,6]},font:{color:dim?'#ffffff77':'#fff',size:18,face:'"Hanken Grotesk",system-ui,sans-serif',strokeWidth:0}}:{})}:{})}});
     const es=stOn?storyEdges(ids):S.money?moneyEdges(ids):EDGES.filter(e=>ids.has(e.a)&&ids.has(e.b)&&(S.path?S.path.er.has(e.id):eShow(e))).map(e=>{const touch=S.sel&&(e.a===S.sel||e.b===S.sel);const dim=lit&&!(touch||(!S.sel&&lit.has(e.a)&&lit.has(e.b)));
       const pr=S.path?S.path.er.get(e.id):-1;
       const hub=e.a==='JE'||e.b==='JE';const other=e.a==='JE'?e.b:e.a;
@@ -603,16 +753,17 @@ function render(keepView){
         width:pr>=0?e.w+(pr?.6:1.6):touch?e.w+.8:pp?Math.max(e.w,1.4):e.w}});
     if(stOn&&S.story.roomy){vis.push(...portNodes(S.story),...useNodes(S.story));es.push(...useEdges(S.story))}
     const keep=new Set(vis.map(v=>v.id));nodesDS.remove(nodesDS.getIds().filter(i=>!keep.has(i)));
-    vis.forEach(v=>{if(v.x===undefined){delete v.x;delete v.y}SHOWN.set(v.id,v.label+'|'+v.font.size)});nodesDS.update(vis);
-    const ke=new Set(es.map(v=>v.id));edgesDS.remove(edgesDS.getIds().filter(i=>!ke.has(i)));edgesDS.update(es);
+    vis.forEach(v=>{if(v.x===undefined){delete v.x;delete v.y}SHOWN.set(v.id,v.label+'|'+v.font.size)});{const old=new Set(nodesDS.get({filter:x=>!!x.label,fields:['id']}).map(x=>x.id));nodesDS.remove(vis.filter(v=>!v.label&&old.has(v.id)).map(v=>v.id))} // the library keeps an old label unless the item is replaced
+    nodesDS.update(vis);relabel();
+    const ke=new Set(es.map(v=>v.id)),lab=new Set(edgesDS.get({filter:x=>!!x.label,fields:['id']}).map(x=>x.id)),gone=new Set(es.filter(v=>!v.label&&lab.has(v.id)).map(v=>v.id));edgesDS.remove(edgesDS.getIds().filter(i=>!ke.has(i)||gone.has(i)));edgesDS.update(es);
     if(S.sel&&ids.has(S.sel))net.selectNodes([S.sel]);
     const zoomTo=!S.path&&((S.sel&&S.hops)||(S.only&&S.q)||S.relayout);
     $('legend').innerHTML=stOn?'<span><b>Gold arrow = dollars itemised between the two, in the direction paid</b></span><span>Thicker arrow = more dollars</span><span>Dotted line = a link on record with no itemised transfer in this view</span><span>Click an arrow for the transfers behind it</span>'+(S.story.U?'<span>Right-hand notes = what the money was used for; a dashed note means the records don’t show it, or it is my reading</span>':''):S.money?'<span>Arrow width and node size = dollars moved</span><span>Label = itemised total for that direction</span><span>Hover or click an arrow for the individual transfers</span>':LEG;
-    $('hint').textContent=stOn?(S.story.U?'Click a note on the right for details · click an arrow for its transfers · click a box to open that entity · Esc closes the story':'Click an arrow for the transfers behind it · click a box to open that entity · drag to rearrange · Esc closes the story'):HINT;
+    $('hint').textContent=stOn&&matchMedia('(pointer:coarse)').matches?'Tap an arrow for its transfers · tap a box to open it':stOn?(S.story.U?'Click a note on the right for details · click an arrow for its transfers · click a box to open that entity · Esc closes the story':'Click an arrow for the transfers behind it · click a box to open that entity · drag to rearrange · Esc closes the story'):HINT;
     if(stOn){S.relayout=false;if(S.story.fit){S.story.fit=false;const fi=[...ids];clearTimeout(fitT);fitT=setTimeout(()=>{if(!inStory())return;if(S.story.roomy){fitRoomy(S.story,0);return}net.fit({nodes:fi.filter(i=>nodesDS.get(i)),animation:false});net.moveTo({scale:net.getScale()*.9,animation:{duration:350,easingFunction:'easeInOutQuad'}})},120)}}
     else if(S.path){S.relayout=false;if(!keepView&&!FIRST)fitTo([...ids])}
     else if(!FIRST&&S.relayout&&!S.money){S.relayout=false;setTimeout(()=>net.fit({animation:{duration:400}}),50)}
-    else if(!FIRST&&zoomTo&&ids.size<=60){S.relayout=false;net.setOptions({physics:{enabled:true}});const fresh=S.money&&!Object.keys(MPOS).length,ids2=[...ids];setTimeout(()=>{net.stabilize(fresh?700:220);net.once('stabilized',()=>{net.setOptions({physics:{enabled:false}});if(S.money&&!(S.sel&&S.hops))MPOS=net.getPositions();fitTo(ids2)})},40)}
+    else if(!FIRST&&zoomTo&&ids.size<=60){S.relayout=false;net.setOptions({physics:{enabled:true}});const fresh=S.money&&!Object.keys(MPOS).length,ids2=[...ids];setTimeout(()=>{net.stabilize(fresh?700:220);net.once('stabilized',()=>{net.setOptions({physics:{enabled:false}});relabel();if(S.money&&!(S.sel&&S.hops))MPOS=net.getPositions();fitTo(ids2)})},40)}
     else if(!keepView&&!FIRST&&zoomTo)fitTo([...ids]);
     if(!S.path&&!stOn&&!keepView&&!FIRST&&!zoomTo&&!S.sel)setTimeout(()=>net.fit({animation:{duration:400}}),50);
     FIRST=false;
@@ -620,7 +771,7 @@ function render(keepView){
     $('mrc').textContent=MR?(S.money?`${ids.size} entities moved money from ${rangeTxt()}`:`${ids.size} entities and ${es.filter(x=>!x.hidden&&!x.use).length} links on record from ${rangeTxt()}`):'Applies to the map and to Money flows below.';
     $('yrc').textContent=S.year?`${ids.size} entities and ${es.filter(x=>!x.hidden&&!x.use).length} links on the map by ${S.year}`:'';
   }
-  figbar(ids);table(ids);
+  figbar(ids);table(ids);markTools();peek();
 }
 function moneyEdges(ids){const pairs=moneyPairs(moneyFlows()).filter(p=>ids.has(p.a)&&ids.has(p.b));const mx=Math.max(1,...pairs.map(p=>p.sum));
   return pairs.map(p=>{const touch=S.sel&&(p.a===S.sel||p.b===S.sel);const dim=S.sel&&!touch;const t=document.createElement('div');t.className='flowtip';
@@ -634,8 +785,8 @@ function roomyLines(t,w,px){const c=roomyLines.c||(roomyLines.c=document.createE
   t.split(/\s+/).forEach(x=>{const k=l?l+' '+x:x;if(l&&c.measureText(k).width>w){n++;l=x}else l=k});return n}
 function layRoomy(st){const nar=$('net').clientWidth<700,U=st.U=st.uses&&!nar?st.uses:null,UW=st.UW=350,W=st.W=nar?146:220,gx=W+(nar?130:U?212:190),vg=nar?30:U?22:44,cols=st.cols.map(c=>c.filter(i=>N[i])),nc=cols.length,ids=new Set(cols.flat()),sk=new Set((st.skip||[]).map(p=>p[0]+'>'+p[1])),deg={},nb={},col={},stk=new Set(),gap=(a,b,g)=>stk.has(a+'|'+b)?Math.max(g,nar?74:88):g;
   cols.forEach((c,i)=>c.forEach(id=>{col[id]=i}));
-  moneyPairs(moneyFlows().filter(f=>ids.has(f.from)&&ids.has(f.to)&&!sk.has(f.from+'>'+f.to))).forEach(p=>[[p.a,p.b],[p.b,p.a]].forEach(([a,b])=>{if(col[a]===col[b]){stk.add(a+'|'+b);return}const k=a+(col[a]<col[b]?'R':'L');deg[k]=(deg[k]||0)+1;(nb[a]=nb[a]||new Set()).add(b)}));
-  st.H={};ids.forEach(id=>{st.H[id]=Math.max(18*roomyLines(N[id].label,W-26)+20,17*Math.max(deg[id+'L']||0,deg[id+'R']||0)+22)});
+  moneyPairs(moneyFlows().filter(f=>ids.has(f.from)&&ids.has(f.to)&&!sk.has(f.from+'>'+f.to)&&!dropped(st,f))).forEach(p=>[[p.a,p.b],[p.b,p.a]].forEach(([a,b])=>{if(col[a]===col[b]){stk.add(a+'|'+b);return}const k=a+(col[a]<col[b]?'R':'L');deg[k]=(deg[k]||0)+1;(nb[a]=nb[a]||new Set()).add(b)}));
+  st.H={};ids.forEach(id=>{st.H[id]=Math.max(18*roomyLines((st.labels&&st.labels[id])||N[id].label,W-26)+20,17*Math.max(deg[id+'L']||0,deg[id+'R']||0)+22)});
   st.UH={};if(U)Object.keys(U).forEach(id=>{st.UH[id]=22*roomyLines(U[id].t,UW-54,18)+22});const RH=id=>Math.max(st.H[id],st.UH[id]||0);
   st.pos={};const x=i=>(i-(nc-1)/2)*gx,big=cols.reduce((m,c,i)=>c.length>cols[m].length?i:m,0),tot=cols[big].reduce((n,id,k,c)=>n+RH(id)+(k?gap(c[k-1],id,vg):0),0);let y=-tot/2;
   cols[big].forEach((id,k,c)=>{if(k)y+=gap(c[k-1],id,vg);st.pos[id]={x:x(big),y:y+RH(id)/2};y+=RH(id)});
@@ -691,7 +842,8 @@ function buildStories(){const st=D.stories||[],box=$('stories');if(!st.length){b
   box.addEventListener('click',e=>{const b=e.target.closest('.story');if(!b)return;if(S.story===st[+b.dataset.i]){clearStory();return}openStory(+b.dataset.i)})}
 function markStories(){document.querySelectorAll('.story').forEach(b=>b.setAttribute('aria-pressed',!!(S.story&&D.stories[+b.dataset.i]===S.story)))}
 function storyFlows(){const st=S.story,ids=new Set(st.ids),sk=new Set((st.skip||[]).map(p=>p[0]+'>'+p[1]));
-  return moneyFlows().filter(f=>ids.has(f.from)&&ids.has(f.to)&&!sk.has(f.from+'>'+f.to))}
+  return moneyFlows().filter(f=>ids.has(f.from)&&ids.has(f.to)&&!sk.has(f.from+'>'+f.to)&&!dropped(st,f))}
+function dropped(st,f){return !!st.drop&&st.drop.some(d=>d[0]===f.from&&d[1]===f.to&&d[2]===f.date)}
 function storyEdges(ids){const pairs=moneyPairs(storyFlows()),mx=Math.max(1,...pairs.map(p=>p.sum)),has=new Set(pairs.map(p=>p.a+'>'+p.b));
   const sk=new Set((S.story.skip||[]).flatMap(p=>[p[0]+'>'+p[1],p[1]+'>'+p[0]]));
   const P=S.story.pos||{},HD={enabled:true,scaleFactor:.6},NO={enabled:false};
@@ -717,11 +869,11 @@ function openStory(i,quiet){const st=(D.stories||[])[i];if(!st)return;if(S.story
     if(S.lt.size<LTORD.length){S.lt=new Set(LTORD);document.querySelectorAll('[data-lt]').forEach(c=>c.setAttribute('aria-pressed','true'))}
     if(S.story!==st)st.prev=MR?[MR.a,MR.b]:null;
     if(st.range)setRange(st.range[0],st.range[1],true);else if(MR)setRange('','',true);
-    document.querySelector('.main').classList.toggle('st-tall',!!st.uses);if(net&&st.uses)net.setSize('100%','100%');layStory(st);st.fit=true;if(edgesDS){edgesDS.clear();nodesDS.clear()}}
+    document.querySelector('.main').classList.toggle('st-tall',!!(st.uses||st.tall));if(net&&(st.uses||st.tall))net.setSize('100%','100%');layStory(st);st.fit=true;if(edgesDS){edgesDS.clear();nodesDS.clear()}}
   S.story=st;if(net)net.unselectAll();markStories();document.querySelector('.main').classList.add('st-on');render(true);storyPanel();
   try{history.replaceState(null,'','#story-'+st.id)}catch(e){}
   if(!quiet)document.querySelector('.main').scrollIntoView({block:'start',behavior:'smooth'})}
-function dropStory(){const st=S.story;if(!st)return;S.story=null;document.querySelector('.main').classList.remove('st-on');if(st.uses){document.querySelector('.main').classList.remove('st-tall');if(net)net.setSize('100%','100%')}markStories();
+function dropStory(){const st=S.story;if(!st)return;S.story=null;document.querySelector('.main').classList.remove('st-on');if(st.uses||st.tall){document.querySelector('.main').classList.remove('st-tall');if(net)net.setSize('100%','100%')}markStories();
   if(st.ids.length){const cur=MR?[MR.a,MR.b]:null,same=(a,b)=>(!a&&!b)||!!(a&&b&&a[0]===b[0]&&a[1]===b[1]);
     if(same(cur,st.range||null)&&!same(cur,st.prev||null))setRange(st.prev?st.prev[0]:'',st.prev?st.prev[1]:'',true);
     if(edgesDS){edgesDS.clear();nodesDS.clear()}S.relayout=true}}
@@ -743,37 +895,48 @@ function figbar(ids){
   if(inStory())b.push(`<span class="fb crumb">${esc(S.story.title)}</span><button class="fb" data-exst>Back to the whole map</button>`);
   if(S.money)b.push(`<span class="fb crumb">Money view</span><button class="fb" data-nomoney>Exit money view</button>`);
   if(S.path)b.push(`<span class="fb crumb">${esc(N[S.path.a].label)} → ${esc(N[S.path.b].label)}</span><button class="fb" data-pp>Route details</button><button class="fb" data-clrpath>Clear path</button>`);
-  if(S.sel){b.push(`<span class="fb crumb">${esc(N[S.sel].label)}</span>`);
+  if(S.sel){b.push(`<span class="fb crumb selc">${esc(N[S.sel].label)}</span>`);
     if(!S.path&&!inStory())[[0,'Whole map'],[1,'1 hop'],[2,'2 hops']].forEach(([h,l])=>b.push(`<button class="fb" data-h="${h}" aria-pressed="${S.hops===h}">${l}</button>`));
     b.push(`<button class="fb" data-clear>Clear selection</button>`)}
   if(S.evt&&!S.sel)b.push(`<span class="fb crumb">${esc(S.evt.date)} · ${esc(S.evt.t)}</span><button class="fb" data-clrev>Clear event</button>`);
   if(S.year&&!S.path)b.push(`<span class="fb" style="cursor:default">As of ${S.year}</span>`);
   if(MR&&!S.path)b.push(`<span class="fb crumb">${esc(rangeTxt())}</span><button class="fb" data-alldates>All dates</button>`);
   if(S.strong&&!S.money)b.push(`<span class="fb" style="cursor:default">Strong links only</span>`);
-  b.push(`<button class="fb" data-fit>Fit view</button>`);
+  b.push(`<button class="fb zm" data-zoom="1.35" aria-label="Zoom in">+</button><button class="fb zm" data-zoom="0.74" aria-label="Zoom out">−</button><button class="fb" data-fit>Fit view</button>`);
   if(radialView())b.push(`<button class="fb" data-reset title="Put every entity back on its ring">Reset layout</button>`);
-  b.push(`<span class="fb" style="cursor:default">${ids.size} shown</span>`);
+  b.push(`<span class="fb cntc" style="cursor:default">${ids.size} shown</span>`);
   $('figbar').innerHTML=b.join('');
   $('figbar').onclick=e=>{const t=e.target.closest('button');if(!t)return;
-    if(t.dataset.h!==undefined){S.hops=+t.dataset.h;render()}else if('exst' in t.dataset){clearStory()}else if('clrpath' in t.dataset){clearPath()}else if('pp' in t.dataset){S.sel=null;net&&net.unselectAll();render(true);pathPanel()}else if('clear' in t.dataset){clearSel()}else if('fit' in t.dataset){if(net&&inStory()&&S.story.roomy)fitRoomy(S.story,400);else net&&net.fit({animation:{duration:400}})}else if('reset' in t.dataset){POS={};render();net&&net.fit({animation:{duration:400}})}else if('clrev' in t.dataset){S.evt=null;markEv();render()}else if('nomoney' in t.dataset){S.money=false;$('money').checked=false;S.relayout=true;render();if(S.sel)pick(S.sel,false)}else if('alldates' in t.dataset){setRange('','')}};
+    if(t.dataset.h!==undefined){S.hops=+t.dataset.h;render()}else if('exst' in t.dataset){clearStory()}else if('clrpath' in t.dataset){clearPath()}else if('pp' in t.dataset){S.sel=null;net&&net.unselectAll();render(true);pathPanel()}else if('clear' in t.dataset){clearSel()}else if('fit' in t.dataset){if(net&&inStory()&&S.story.roomy)fitRoomy(S.story,400);else net&&net.fit({animation:{duration:400}})}else if('reset' in t.dataset){POS={};render();net&&net.fit({animation:{duration:400}})}else if('zoom' in t.dataset){net&&net.moveTo({scale:Math.max(.04,Math.min(4,net.getScale()*+t.dataset.zoom)),animation:{duration:200,easingFunction:'easeInOutQuad'}})}else if('clrev' in t.dataset){S.evt=null;markEv();render()}else if('nomoney' in t.dataset){S.money=false;$('money').checked=false;S.relayout=true;render();if(S.sel)pick(S.sel,false)}else if('alldates' in t.dataset){setRange('','')}};
 }
 
 /* ---------- table ---------- */
+let TRN=25,TSIG='';
+function moreBtn(el,left,step,go){el.innerHTML=left>0?`<button class="chip">Show ${Math.min(step,left)} more (${left.toLocaleString('en-US')} left)</button>`:'';const b=el.querySelector('button');if(b)b.onclick=go}
 function table(ids){
   ids=ids||visibleIds();const toks=S.q.split(/[\s|]+/).filter(Boolean);const [k,dir]=S.sort;
   const rows=[...ids].map(i=>N[i]).sort((a,b)=>{const va=k==='deg'?DEG[a.id]:k==='cat'?CAT[a.cat][0]:(a[k]||'');const vb=k==='deg'?DEG[b.id]:k==='cat'?CAT[b.cat][0]:(b[k]||'');return (va>vb?1:va<vb?-1:0)*dir||a.label.localeCompare(b.label)});
   const mk=s=>{let h=esc(s);toks.forEach(t=>{if(t.length>1)h=h.replace(new RegExp('('+esc(t).replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+')','ig'),'<mark>$1</mark>')});return h};
-  $('tb').innerHTML=rows.map(x=>{const r=x.role||'';return `<tr class="row" data-id="${esc(x.id)}" style="${x.conf==='secondary'?'background:light-dark(#fff0f4,#2a1426)':''}"><td><span class="dot" style="background:${CAT[x.cat][1]}"></span>${mk(x.label)}</td><td>${esc(CAT[x.cat][0])}</td><td>${esc(x.jur||'')}</td><td>${esc([x.formed,x.status].filter(Boolean).join(' · '))}</td><td>${DEG[x.id]}</td><td class="r">${mk(r.length>260?r.slice(0,258)+'…':r)}</td><td>${x.src.map(s=>`<a href="#src-${esc(s)}">${esc(s)}</a>`).join(' ')}</td></tr>`}).join('');
+  const sig=rows.length+'|'+S.q+'|'+S.sort;if(sig!==TSIG){TSIG=sig;TRN=25}moreBtn($('tbm'),rows.length-TRN,50,()=>{TRN+=50;table(ids)});
+  $('tb').innerHTML=rows.slice(0,TRN).map(x=>{const r=x.role||'';return `<tr class="row" data-id="${esc(x.id)}" style="${x.conf==='secondary'?'background:light-dark(#fff0f4,#2a1426)':''}"><td><span class="dot" style="background:${CAT[x.cat][1]}"></span>${mk(x.label)}</td><td data-l="Kind">${esc(CAT[x.cat][0])}</td><td data-l="Jurisdiction">${esc(x.jur||'')}</td><td data-l="Formed">${esc([x.formed,x.status].filter(Boolean).join(' · '))}</td><td data-l="Links">${DEG[x.id]}</td><td class="r">${mk(r.length>260?r.slice(0,258)+'…':r)}</td><td data-l="Sources">${x.src.slice(0,6).map(srcTag).join(' ')}${x.src.length>6?` <span class="muted">+${x.src.length-6} more, listed when you open it</span>`:''}</td></tr>`}).join('');
 }
+let SRN=20;
+function buildSources(){let t;$('sq').addEventListener('input',()=>{clearTimeout(t);t=setTimeout(()=>{SRN=20;drawSources()},180)});drawSources()}
+function drawSources(){const q=$('sq').value.trim().toLowerCase().split(/\s+/).filter(Boolean),all=Object.entries(D.sources).map(([k,s],i)=>[k,s,i+1]).filter(([k,s])=>{const x=(k+' '+s.t+' '+s.u).toLowerCase();return q.length===1&&/^s\d+$/.test(q[0])?k.toLowerCase()===q[0]:q.every(w=>x.includes(w))});
+  $('srcs').innerHTML=all.slice(0,SRN).map(([k,s,i])=>`<li id="src-${esc(k)}" value="${i}"><a href="${esc(s.u)}" target="_blank" rel="noopener">${esc(s.t)}</a> <span class="tag t-${esc(s.k)}">${esc(s.k)}</span></li>`).join('')||'<li style="list-style:none" class="muted">No source matches.</li>';
+  moreBtn($('srm'),all.length-SRN,50,()=>{SRN+=50;drawSources()})}
 
 
 /* ---------- timeline ---------- */
 const PH=[[1985,2006,'Building the structure','Wexner years, Financial Trust, early trusts'],[2007,2010,'Split with Wexner','returned fees, Florida case, Zwirn and Bear Stearns disputes'],[2011,2012,'The 2011 restructuring','new property companies under trusts, Southern Trust set up'],[2013,2018,'Southern Trust years','JPMorgan exit, Barak partnership, living-trust changes'],[2019,2030,'Final trusts and the estate','2019 trust, The 1953 Trust, estate litigation']];
 function markEv(){document.querySelectorAll('.ev').forEach(b=>b.setAttribute('aria-pressed',!!(S.evt&&b.dataset.i==String(D.events.indexOf(S.evt)))))}
+const EVN={};
+function drawPhase(i){const [a,b]=PH[i],ev=D.events||[],list=ev.map((e,j)=>[e,j]).filter(([e])=>e.year>=a&&e.year<=b).sort((x,y)=>String(x[0].date).localeCompare(String(y[0].date))),n=EVN[i]=EVN[i]||8,box=$('ph-'+i);
+  box.querySelector('.evs').innerHTML=list.slice(0,n).map(([e,j])=>`<button class="ev" data-i="${j}" aria-pressed="false"><time>${esc(e.date)}</time><b>${esc(e.t)}</b><small>${esc(e.d)}</small></button>`).join('');
+  moreBtn(box.querySelector('.more'),list.length-n,24,()=>{EVN[i]=n+24;drawPhase(i);markEv()});return list.length}
 function buildTimeline(){
-  const ev=D.events||[];
-  $('phases').innerHTML=PH.map(([a,b,t,sub])=>{const list=ev.map((e,i)=>[e,i]).filter(([e])=>e.year>=a&&e.year<=b).sort((x,y)=>String(x[0].date).localeCompare(String(y[0].date)));if(!list.length)return'';
-    return `<div class="phase"><h3>${esc(t)}<span>${a}–${b>2026?'':b} · ${esc(sub)}</span></h3><div class="evs">${list.map(([e,i])=>`<button class="ev" data-i="${i}" aria-pressed="false"><time>${esc(e.date)}</time><b>${esc(e.t)}</b><small>${esc(e.d)}</small></button>`).join('')}</div></div>`}).join('');
+  $('phases').innerHTML=PH.map(([a,b,t,sub],i)=>`<div class="phase" id="ph-${i}"><h3>${esc(t)}<span>${a}–${b>2026?'':b} · ${esc(sub)}</span></h3><div class="evs"></div><div class="more"></div></div>`).join('');
+  PH.forEach((_,i)=>{if(!drawPhase(i))$('ph-'+i).remove()});
   $('phases').addEventListener('click',e=>{const b=e.target.closest('.ev');if(!b)return;const ev2=D.events[+b.dataset.i];
     if(S.story)dropStory();
     if(S.evt===ev2){S.evt=null;markEv();render();return}
@@ -792,7 +955,7 @@ function buildTimeline(){
     if(net&&!S.sel&&!S.path&&!S.money)net.fit({animation:false});
     const step=()=>{$('yr').value=y;upd();y++;if(y>2026)stopPlay()};
     $('play').innerHTML='&#10074;&#10074; Pause';$('play').setAttribute('aria-label','Pause');step();PLAY=setInterval(step,480)});
-  const T=D.trusts;if(T){$('tvt').innerHTML=`<thead><tr><th></th>${T.cols.map((c,i)=>`<th><button data-tr="${esc(T.ids[i])}">${esc(c)}</button></th>`).join('')}</tr></thead><tbody>${T.rows.map(r=>`<tr>${r.map(c=>`<td>${esc(c)}</td>`).join('')}</tr>`).join('')}</tbody>`;
+  const T=D.trusts;if(T){$('tvt').innerHTML=`<thead><tr><th></th>${T.cols.map((c,i)=>`<th><button data-tr="${esc(T.ids[i])}">${esc(c)}</button></th>`).join('')}</tr></thead><tbody>${T.rows.map(r=>`<tr>${r.map((c,i)=>`<td${i?` data-l="${esc(T.cols[i-1])}"`:''}>${esc(c)}</td>`).join('')}</tr>`).join('')}</tbody>`;
     $('tvt').addEventListener('click',e=>{const b=e.target.closest('[data-tr]');if(b){stopPlay();S.year=null;S.path=null;$('yon').checked=false;$('yrv').textContent='All';S.hops=1;pick(b.dataset.tr,true)}})}
 }
 function stopPlay(){if(!PLAY)return;clearInterval(PLAY);PLAY=null;$('play').innerHTML='&#9654; Play';$('play').setAttribute('aria-label','Play the network growing year by year')}
@@ -875,18 +1038,21 @@ function pick(id,focus){
   const r=x.role||'';const parts=splitRole(r);
   const fl=(D.flows||[]).filter(f=>f.from===id||f.to===id).sort(byDate);
   const mon=fl.length?`<h3 style="margin-top:20px">Money (itemised, in date order)</h3><p class="muted" style="margin:2px 0 6px">In ${fmt$(MIN[id]||0)} · Out ${fmt$(MOUT[id]||0)}</p><ul class="conn">${fl.map(f=>{const o=f.from===id?f.to:f.from;return `<li><i style="background:${CAT[N[o].cat][1]}"></i><div><b>${fmt$(f.amt)}</b> ${f.from===id?'to':'from'} <button data-go="${esc(o)}">${esc(N[o].label)}</button> <span>— ${esc(flowWhen(f))}${f.t?'; '+esc(f.t):''}</span></div></li>`}).join('')}</ul>`:'';
+  const full=fold(x.sum?'Read more: what the records show':'Read more','',`<ul class="role">${parts.map(p=>`<li>${esc(p)}</li>`).join('')}</ul>`);
   $('panel').innerHTML=`<button class="pclose" data-close aria-label="Close and clear selection" title="Close (Esc)">×</button><h2>${esc(x.label)}</h2><span class="tag t-${esc(x.conf)}">${{court:'Court / record',news:'Major news',secondary:'Secondary only, verify'}[x.conf]}</span>
+   ${x.sum?`<div class="sum"><p><b>Who</b>${esc(x.sum.who)}</p><p><b>Money</b>${esc(x.sum.money)}</p><p><b>Still unknown</b>${esc(x.sum.open)}</p></div>${full}`:''}
    <dl><dt>Kind</dt><dd>${esc(CAT[x.cat][0])}</dd>${x.jur?`<dt>Jurisdiction</dt><dd>${esc(x.jur)}</dd>`:''}${x.formed?`<dt>Formed</dt><dd>${esc(x.formed)}</dd>`:''}${x.status?`<dt>Status</dt><dd>${esc(x.status)}</dd>`:''}<dt>Links</dt><dd>${DEG[id]}</dd></dl>
    <div class="acts"><button class="chip" data-hop="1">Show its 1-hop network</button><button class="chip" data-hop="2">2 hops</button><button class="chip" data-hop="0">Whole map</button><button class="chip" data-pfrom>Find a path from here</button>${S.path?'<button class="chip" data-bp>Back to the route</button>':''}${(MIN[id]||MOUT[id])?`<button class="chip" data-mv>${S.money?'Exit money view':'Show its money'}</button>`:''}</div>
-   <h3>What the records show</h3>${parts.length>1?`<ul class="role">${parts.map(p=>`<li>${esc(p)}</li>`).join('')}</ul>`:`<p style="margin:4px 0">${esc(r)}</p>`}
+   ${x.sum?'':r.length>900?`<h3>What the records show</h3><p style="margin:4px 0">${esc(lead(parts))}</p>`:`<h3>What the records show</h3>${parts.length>1?`<ul class="role">${parts.map(p=>`<li>${esc(p)}</li>`).join('')}</ul>`:`<p style="margin:4px 0">${esc(r)}</p>`}`}
+   ${!x.sum&&r.length>900?full:''}
    ${strongest}
-   ${mon}
-   <h3 style="margin-top:20px">Connections</h3>${conn||'<p class="muted">None yet</p>'}
-   <h3>Sources</h3><ol class="srcl">${x.src.map(s=>D.sources[s]?`<li><a href="${esc(D.sources[s].u)}" target="_blank" rel="noopener">${esc(D.sources[s].t)}</a></li>`:'').join('')}</ol>`;
+   ${fl.length>5?fold('All its payments',fl.length,mon.replace(/<h3[^>]*>.*?<\/h3>/,'')):mon}
+   ${DEG[id]>6?fold('Connections',DEG[id],conn):`<h3 style="margin-top:20px">Connections</h3>${conn||'<p class="muted">None yet</p>'}`}
+   ${x.src.length>5?'<details class="fold"><summary>Sources <span>'+x.src.length+'</span></summary>':'<h3>Sources</h3>'}<ol class="srcl">${x.src.map(s=>D.sources[s]?`<li><a href="${esc(D.sources[s].u)}" target="_blank" rel="noopener">${esc(D.sources[s].t)}</a></li>`:'').join('')}</ol>${x.src.length>5?'</details>':''}`;
   $('panel').scrollTop=0;
   $('panel').querySelectorAll('[data-go]').forEach(a=>a.addEventListener('click',()=>pick(a.dataset.go,true)));
   $('panel').querySelectorAll('[data-hop]').forEach(a=>a.addEventListener('click',()=>{if(S.story)dropStory();S.hops=+a.dataset.hop;S.path=null;pick(id,true)}));
-  $('panel').querySelectorAll('[data-pfrom]').forEach(a=>a.addEventListener('click',()=>{$('pa').value=x.label;$('pb').value='';$('pathrow').scrollIntoView({block:'nearest',behavior:'smooth'});$('pb').focus()}));
+  $('panel').querySelectorAll('[data-pfrom]').forEach(a=>a.addEventListener('click',()=>{$('pa').value=x.label;$('pb').value='';openTool('path');$('pathrow').scrollIntoView({block:'nearest',behavior:'smooth'});$('pb').focus()}));
   $('panel').querySelectorAll('[data-bp]').forEach(a=>a.addEventListener('click',()=>{S.sel=null;net&&net.unselectAll();render(true);pathPanel()}));
   $('panel').querySelectorAll('[data-mv]').forEach(a=>a.addEventListener('click',()=>{if(S.story)dropStory();S.path=null;S.money=!S.money;$('money').checked=S.money;S.relayout=true;S.hops=S.money?1:0;pick(id,true)}));
   try{history.replaceState(null,'','#'+encodeURIComponent(id))}catch(e){}

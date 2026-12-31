@@ -103,3 +103,4 @@ section ul.chaps,.doc section ul.chaps{padding:0;max-width:none}
 .cor tr{display:block;padding:13px 0;border-bottom:1px solid var(--line)}.cor td{display:block}.cor td:first-child{color:var(--mut);font-size:14px}.cor td:nth-child(2){font-weight:600;margin:2px 0}.res{left:0;right:0;width:auto}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 @media print{.bar,.side,.toc,.pager{display:none}.cols{display:block}}
+.short{max-width:860px}

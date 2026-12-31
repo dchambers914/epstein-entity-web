@@ -129,6 +129,10 @@ select{font:inherit;font-size:15px;min-height:40px;padding:0 10px;border-radius:
 .acts{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
 .tag{display:inline-block;font-size:13px;padding:2px 10px;border-radius:12px;margin-top:6px}
 .lt{display:inline-block;font-size:11.5px;padding:0 7px;border-radius:9px;border:1px solid currentColor;margin:0 4px 0 2px;white-space:nowrap;opacity:.95}
+.kd{display:inline-flex;align-items:center;gap:6px;font-size:12px;line-height:1.6;padding:0 8px;margin-right:7px;border-radius:9px;border:1px solid var(--line);color:var(--ink);white-space:nowrap}
+.kd i,.chip.kc i{width:9px;height:9px;border-radius:50%;display:inline-block;box-sizing:border-box}.k-b{background:#23875d}.k-d{background:#3577b8}.k-n{background:#8a6d1f}.k-r{border:2px dashed #b4456b}
+.kbar{margin-top:-6px}.kbar .lbl{font-size:13.5px;color:var(--mut)}.knote{margin:-6px 0 16px;font-size:13.5px}
+.rmore{margin:14px 0 4px;padding:12px 14px;border:1px solid var(--line);border-radius:12px}.rmore h3{margin:0 0 4px}.rmore ul{margin:0;padding-left:18px}.rmore li{margin:5px 0;font-size:15px;line-height:1.4}
 .sref{font-size:12px;margin-left:3px;white-space:nowrap}
 .lnk{list-style:none;padding:0;margin:4px 0;font-size:14px}.lnk>li{padding:8px 0;border-bottom:1px solid var(--line)}.lnk .srcl{margin:4px 0 0}.sk{font-size:12px;color:var(--mut);white-space:nowrap}
 .sw{font-size:11.5px;color:var(--mut);white-space:nowrap;margin-left:6px;border:1px solid var(--line);border-radius:8px;padding:0 6px}
@@ -336,11 +340,13 @@ mark{background:#ffd2a688;color:inherit;border-radius:3px}
  <button class="chip" id="mo-date" aria-pressed="true">In date order</button><button class="chip" id="mo-amt" aria-pressed="false">Largest first</button>
  <button class="chip" id="mdl">Download as a spreadsheet</button>
  <span class="mleg"><span class="lbl">Dot size</span><span><i class="mk t0"></i>under $1M</span><span><i class="mk t1"></i>$1M to $10M</span><span><i class="mk t2"></i>$10M to $100M</span><span><i class="mk t3"></i>$100M or more</span></span></div>
+<div class="mctl kbar" id="kbar" role="group" aria-label="Show payments by how solid the record is"></div>
+<p class="muted knote" id="knote"></p>
 <p class="muted" id="mdlt" role="status" hidden></p>
 <div class="mpg" id="mpg1"></div>
 <div class="mtl" id="mtl"></div>
 <div class="mpg b" id="mpg2"></div>
-<p class="muted mnote">A transfer dated only to a month or a year sits at the start of that month or year. Totals that cover several years sit at their first year and are left out of the bars above.</p>
+<p class="muted mnote">A transfer dated only to a month or a year sits at the start of that month or year. Totals that cover several years sit at their first year and are left out of the bars above. The 100 biggest payments were checked against their documents again on December 31, 2026. In longer files, their links open at the right page.</p>
 </div></section>
 
 <section class="band tl" id="sec-timeline" style="padding-top:0"><div class="wrap">
@@ -531,7 +537,7 @@ function byDate(a,b){const x=flowKey(a),y=flowKey(b);return (x.y==null)-(y.y==nu
 const full$=v=>'$'+v.toLocaleString('en-US',{maximumFractionDigits:2});
 function mfRow(f,short){const k=flowKey(f),t=f.amt>=1e8?3:f.amt>=1e7?2:f.amt>=1e6?1:0;
   const nm=i=>`<button class="mfn" data-id="${esc(i)}"><span class="dot" style="background:${CAT[N[i].cat][1]}"></span>${esc(N[i].label)}</button>`;
-  return `<li class="mf" data-id="${esc(f.from)}"><time>${esc(flowWhen(f,short))}</time><i class="mk t${t}" aria-hidden="true"></i><div class="mfb"><div class="mfh">${nm(f.from)}<span aria-hidden="true">→</span>${nm(f.to)}<b class="amt" title="${esc(full$(f.amt))}">${fmt$(f.amt)}</b></div><p class="mft">${k.rng?`<em>Total for ${k.rng[0]}–${k.rng[1]}.</em> `:''}${esc(f.t||'')}${f.src.map(srcTag).join('')}</p></div></li>`}
+  return `<li class="mf" data-id="${esc(f.from)}"><time>${esc(flowWhen(f,short))}</time><i class="mk t${t}" aria-hidden="true"></i><div class="mfb"><div class="mfh">${nm(f.from)}<span aria-hidden="true">→</span>${nm(f.to)}<b class="amt" title="${esc(full$(f.amt))}">${fmt$(f.amt)}</b></div><p class="mft">${kTag(f)}${k.rng?`<em>Total for ${k.rng[0]}–${k.rng[1]}.</em> `:''}${esc(f.t||'')}${f.src.map(k=>srcTagP(k,f.pg&&f.pg[k])).join('')}</p></div></li>`}
 let MALL=[],MR=null;
 function flowSpan(f){const k=flowKey(f);if(k.y==null)return null;const p=n=>String(n).padStart(2,'0');
   if(k.rng)return{a:k.rng[0]+'-01-01',b:k.rng[1]+'-12-31',multi:true};
@@ -553,20 +559,26 @@ function setRange(a,b,quiet){a=a||'';b=b||'';
   if(!quiet){if(S.path){S.path=null;$('panel').innerHTML=blank()}S.relayout=true;render();if(S.sel&&visibleIds().has(S.sel))pick(S.sel,false);else if(S.story&&!S.sel)storyPanel()}}
 function markStrip(){document.querySelectorAll('#ystrip .yb').forEach(b=>{const y=b.dataset.y,out=MR&&(y+'-12-31'<MR.a||y+'-01-01'>MR.b);b.classList.toggle('out',!!out);if(b.dataset.has)b.disabled=!!out})}
 /* the list is drawn a page at a time; year totals always cover the whole list */
+const KD={b:['Bank record','a bank or brokerage record shows the payment'],d:['Office or court record','it comes from an office table, a contract, a tax return or a court filing'],n:['News report','it comes from a news story or an outside report'],r:['Partly my reading','a record shows the money, but part of the entry, such as who was paid or why, is my reading of it']};
+let MK='';function kTag(f){const k=KD[f.k];return k?`<span class="kd" title="${esc(k[0]+': '+k[1])}"><i class="k-${f.k}"></i>${k[0]}</span>`:''}
+function kindBar(){const c={},a={};MALL.forEach(f=>{c[f.k]=(c[f.k]||0)+1;a[f.k]=(a[f.k]||0)+f.amt});
+  $('kbar').innerHTML=`<span class="lbl">How solid</span><button class="chip kc" data-k="" aria-pressed="${!MK}">All ${MALL.length.toLocaleString('en-US')}</button>`+Object.keys(KD).filter(k=>c[k]).map(k=>`<button class="chip kc" data-k="${k}" aria-pressed="${MK===k}"><i class="k-${k}"></i>${KD[k][0]} · ${c[k].toLocaleString('en-US')}</button>`).join('');
+  $('knote').innerHTML=MK?`<b>${KD[MK][0]}:</b> ${KD[MK][1]}. ${pl(c[MK],'payment')}, ${fmt$(a[MK])}.`:'Every payment has a label for how solid its record is. Pick one to see only those payments, here and in the map’s money view.'}
+function setKind(k){MK=MK===k?'':k;kindBar();drawStrip();listMoney();if(S.money){S.relayout=true;render()}}
 const MP=50;let MOFF=0,MQ='',MV=[],MY=new Map(),MYR=[0,0];
-function mhit(f){if(!MQ)return true;const s=(N[f.from].label+' '+N[f.to].label+' '+(f.t||'')+' '+(f.date||'')).toLowerCase();return MQ.split(/\s+/).every(t=>s.includes(t))}
+function mhit(f){if(MK&&f.k!==MK)return false;if(!MQ)return true;const s=(N[f.from].label+' '+N[f.to].label+' '+(f.t||'')+' '+(f.date||'')).toLowerCase();return MQ.split(/\s+/).every(t=>s.includes(t))}
 function listMoney(off){MV=MFL.filter(mhit).sort(MORD==='amt'?(a,b)=>b.amt-a.amt:byDate);MOFF=off||0;MY=new Map();
   MV.forEach((f,i)=>{const k=flowKey(f),y=k.y==null?'none':k.y;if(!MY.has(y))MY.set(y,{i,n:0,sum:0,multi:0,top:null});const g=MY.get(y);if(k.rng)g.multi++;else{g.n++;g.sum+=f.amt;if(!g.top||f.amt>g.top.amt)g.top=f}});
   drawMoney();sumMoney();yearTable()}
 function pl(n,w){return n.toLocaleString('en-US')+' '+w+(n===1?'':'s')}
 function sumMoney(){const fl=MV,tot=fl.reduce((a,f)=>a+f.amt,0),IN={};fl.forEach(f=>{IN[f.to]=(IN[f.to]||0)+f.amt});
-  const top=Object.entries(IN).sort((a,b)=>b[1]-a[1]).slice(0,4).map(([k,v])=>`${esc(N[k].label)} ${fmt$(v)}`).join(' · '),w=(MQ?` matching “${esc(MQ)}”`:'')+(MR?` from ${esc(rangeTxt())}`:'');
+  const top=Object.entries(IN).sort((a,b)=>b[1]-a[1]).slice(0,4).map(([k,v])=>`${esc(N[k].label)} ${fmt$(v)}`).join(' · '),w=(MK?` labelled “${KD[MK][0]}”`:'')+(MQ?` matching “${esc(MQ)}”`:'')+(MR?` from ${esc(rangeTxt())}`:'');
   $('msum').innerHTML=!fl.length?`No itemised transfers${w}.`:`${pl(fl.length,'itemised transfer')}${w}, totalling ${fmt$(tot)} (money moving between Epstein's own entities is counted each time it moves). Largest receivers: ${top}.`+(MR?' Transfers dated only to a month or year show when that month or year overlaps the dates. Totals covering several years show only when all their years fall inside them. To change the dates, open Dates above the map.':'');
   $('mdl').textContent=fl.length===MALL.length?`Download all ${fl.length.toLocaleString('en-US')} as a spreadsheet`:`Download these ${fl.length.toLocaleString('en-US')} as a spreadsheet`;$('mdl').disabled=!fl.length}
 function drawMoney(){const el=$('mtl'),n=MV.length,page=MV.slice(MOFF,MOFF+MP);
   const nav=n>MP?`<button class="chip" data-pg="-1"${MOFF?'':' disabled'}>← Previous</button><button class="chip" data-pg="1"${MOFF+MP<n?'':' disabled'}>Next →</button>`:'';
   $('mpg1').innerHTML=n?`<span>Showing ${(MOFF+1).toLocaleString('en-US')} to ${Math.min(MOFF+MP,n).toLocaleString('en-US')} of ${n.toLocaleString('en-US')}</span>${nav}`:'';$('mpg2').innerHTML=nav?$('mpg1').innerHTML:'';
-  if(!n){el.innerHTML=`<p class="mempty">No itemised transfers${MQ?` match “${esc(MQ)}”`:''}${MR?' from '+esc(rangeTxt()):''}.</p>`;return}
+  if(!n){el.innerHTML=`<p class="mempty">No itemised transfers${MK?` labelled “${KD[MK][0]}”`:''}${MQ?` match “${esc(MQ)}”`:''}${MR?' from '+esc(rangeTxt()):''}.</p>`;return}
   if(MORD==='amt'){el.innerHTML=`<ol class="mfl flat">${page.map(f=>mfRow(f,false)).join('')}</ol>`;return}
   const g=new Map();page.forEach(f=>{const y=flowKey(f).y,k=y==null?'none':y;if(!g.has(k))g.set(k,[]);g.get(k).push(f)});
   el.innerHTML=[...g].map(([k,list])=>{const t=MY.get(k),more=t.i<MOFF&&MV[MOFF]===list[0];
@@ -581,8 +593,8 @@ function yearTable(){const ys=[...MY].filter(([k])=>k!=='none').sort((a,b)=>a[0]
 /* spreadsheet of the payments now listed */
 let DLS=null;const SITE='https://dchambers914.github.io/epstein-entity-web/map/';
 function csvText(){const q=v=>{v=String(v??'');if(/^[=+\-@\t]/.test(v))v="'"+v;return /[",\n\r]/.test(v)?'"'+v.replace(/"/g,'""')+'"':v};
-  return '\ufeff'+[['Date','From','To','Amount (USD)','What the record says','Links to the records'],...MV.map(f=>[f.date||'',N[f.from].label,N[f.to].label,f.amt,f.t||'',f.src.map(k=>D.sources[k]?D.sources[k].u:'').filter(Boolean).join(' ')])].map(r=>r.map(q).join(',')).join('\r\n')}
-async function saveCsv(){const name='epstein-entity-web-payments'+(MR?'-'+MR.a+'-to-'+MR.b:'')+(MQ?'-'+MQ.replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,''):'')+'.csv',say=h=>{$('mdlt').hidden=!h;$('mdlt').innerHTML=h};say('');
+  return '\ufeff'+[['Date','From','To','Amount (USD)','How solid','What the record says','Links to the records'],...MV.map(f=>[f.date||'',N[f.from].label,N[f.to].label,f.amt,KD[f.k]?KD[f.k][0]:'',f.t||'',f.src.map(k=>D.sources[k]?srcU(k,f.pg&&f.pg[k]):'').filter(Boolean).join(' ')])].map(r=>r.map(q).join(',')).join('\r\n')}
+async function saveCsv(){const name='epstein-entity-web-payments'+(MR?'-'+MR.a+'-to-'+MR.b:'')+(MK?'-'+KD[MK][0].toLowerCase().replace(/ /g,'-'):'')+(MQ?'-'+MQ.replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,''):'')+'.csv',say=h=>{$('mdlt').hidden=!h;$('mdlt').innerHTML=h};say('');
   if(DLS){try{await DLS.save({filename:name,data:new Blob([csvText()],{type:'text/csv'})});say('Saved as '+esc(name)+'.')}catch(e){say('The download was cancelled or blocked. You can also get the full list from <a href="'+SITE+'" target="_blank" rel="noopener">the public site</a>.')}return}
   if(window.claude&&window.claude.use){say('Downloads aren’t available in this view. Open <a href="'+SITE+'" target="_blank" rel="noopener">the public site</a> and press the same button there.');return}
   const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([csvText()],{type:'text/csv'}));a.download=name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),2e4);say('Saved as '+esc(name)+'.')}
@@ -595,6 +607,7 @@ function buildMoney(){
   const fl=(D.flows||[]).filter(f=>N[f.from]&&N[f.to]);MIN={};MOUT={};
   fl.forEach(f=>{MOUT[f.from]=(MOUT[f.from]||0)+f.amt;MIN[f.to]=(MIN[f.to]||0)+f.amt});
   MALL=fl;MFL=fl;{const y=fl.map(flowKey).filter(k=>k.y!=null&&!k.rng).map(k=>k.y);MYR=[Math.min(...y),Math.max(...y)]}drawStrip();listMoney();
+  kindBar();$('kbar').addEventListener('click',e=>{const b=e.target.closest('[data-k]');if(b)setKind(b.dataset.k)});
   const st=$('ystrip'),on=e=>{const y=e.target.closest('.yb');if(y)$('yread').textContent=y.getAttribute('aria-label')},off=()=>{$('yread').textContent=MREST};
   st.addEventListener('pointerover',on);st.addEventListener('focusin',on);st.addEventListener('pointerleave',off);st.addEventListener('focusout',off);
   st.addEventListener('click',e=>{const y=e.target.closest('.yb');if(y&&!y.disabled)goYear(y.dataset.y)});
@@ -609,7 +622,7 @@ function buildMoney(){
   [['mo-date','date'],['mo-amt','amt']].forEach(([id,m])=>$(id).addEventListener('click',()=>setMord(m)));
 }
 function moneyFlows(){const min=$('conf').value==='all'?1:RANK[$('conf').value];
-  return (D.flows||[]).filter(f=>N[f.from]&&N[f.to]&&inRange(f)&&(!S.year||(flowYr(f)==null?S.undated:flowYr(f)<=S.year))&&[f.from,f.to].every(i=>(S.on.has(N[i].cat)||i===S.sel)&&RANK[N[i].conf]>=min))}
+  return (D.flows||[]).filter(f=>N[f.from]&&N[f.to]&&(!MK||f.k===MK)&&inRange(f)&&(!S.year||(flowYr(f)==null?S.undated:flowYr(f)<=S.year))&&[f.from,f.to].every(i=>(S.on.has(N[i].cat)||i===S.sel)&&RANK[N[i].conf]>=min))}
 function moneyPairs(fl){const m=new Map();fl.forEach(f=>{const k=f.from+'>'+f.to;if(!m.has(k))m.set(k,{id:'m:'+k,a:f.from,b:f.to,sum:0,items:[]});const p=m.get(k);p.sum+=f.amt;p.items.push(f)});return [...m.values()]}
 function moneyIds(){const fl=moneyFlows();let ids=new Set(fl.flatMap(f=>[f.from,f.to]));
   if(S.sel&&S.hops&&ids.has(S.sel)){const adj={};fl.forEach(f=>{(adj[f.from]=adj[f.from]||[]).push(f.to);(adj[f.to]=adj[f.to]||[]).push(f.from)});
@@ -621,8 +634,9 @@ function nearEdge(pt,sel){if(!pt||!sel||!net||!net.body)return null;const sc=net
     try{const d=ed.edgeType.getDistanceToEdge(ed.from.x,ed.from.y,ed.to.x,ed.to.y,pt.x,pt.y);if(d<bd){bd=d;best=id}}catch(err){}});return best}
 function edgeScreenPt(a,b){if(!net||!net.body)return null;const ed=Object.values(net.body.edges).find(e=>e.connected&&!e.options.hidden&&((e.fromId===a&&e.toId===b)||(e.fromId===b&&e.toId===a)));if(!ed)return null;
   const v=ed.edgeType.getPoint?ed.edgeType.getPoint(.5):{x:(ed.from.x+ed.to.x)/2,y:(ed.from.y+ed.to.y)/2},d=net.canvasToDOM(v),r=$('net').getBoundingClientRect();return {x:r.left+d.x,y:r.top+d.y,id:ed.id,scale:net.getScale()}}
-function srcItem(s){const x=D.sources[s];if(!x)return '';const k=x.k==='court'?'Court / record':x.k==='news'?'Major news':'Secondary, verify';
-  return `<li><a href="${esc(x.u)}" target="_blank" rel="noopener">${esc(x.t)}</a> <span class="sk">${esc(s)} · ${k}</span></li>`}
+function srcItem(s){return srcItemP(s)}
+function srcItemP(s,p){const x=D.sources[s];if(!x)return '';const k=x.k==='court'?'Court / record':x.k==='news'?'Major news':'Secondary, verify';
+  return `<li><a href="${esc(srcU(s,p))}" target="_blank" rel="noopener">${esc(x.t)}</a> <span class="sk">${esc(s)} · ${k}${p?' · opens at page '+p:''}</span></li>`}
 function showLink(eid){const e=EDGES.find(x=>x.id===eid);if(!e)return;S.evt=null;markEv&&markEv();
   const items=[...e.items].sort((p,q)=>LTORD.indexOf(p.t)-LTORD.indexOf(q.t)||(p.y||9999)-(q.y||9999));
   const fl=(D.flows||[]).filter(f=>(f.from===e.a&&f.to===e.b)||(f.from===e.b&&f.to===e.a)).sort(byDate);
@@ -632,7 +646,7 @@ function showLink(eid){const e=EDGES.find(x=>x.id===eid);if(!e)return;S.evt=null
   $('panel').innerHTML=`<button class="pclose" data-close data-link aria-label="Close" title="Close (Esc)">×</button><h2>${esc(N[e.a].label)} — ${esc(N[e.b].label)}</h2><span class="tag t-${gc}">Best evidence: ${g}</span>
    <p class="muted" style="margin:8px 0 0">${esc(strengthTxt(e).replace(/^Strength: /,''))}</p>
    <h3>What links them</h3><ul class="lnk">${items.map(i=>`<li><div><b>${esc(i.l)}</b>${dir(i)} <span class="lt" style="color:${LT[i.t][1]}">${esc(LT[i.t][0])}</span>${i.y?` <span class="muted">· ${i.y}</span>`:''}</div>${i.src.length?`<ol class="srcl">${i.src.map(srcItem).join('')}</ol>`:'<p class="muted" style="margin:2px 0">No document attached to this line yet.</p>'}</li>`).join('')}</ul>
-   ${fl.length?`<h3 style="margin-top:18px">Money between them (${fl.length}, in date order)</h3><ul class="lnk">${fl.map(f=>`<li><div><b>${fmt$(f.amt)}</b> ${esc(N[f.from].label)} → ${esc(N[f.to].label)} <span class="muted">— ${esc(flowWhen(f))}</span></div>${f.t?`<p style="margin:2px 0">${esc(f.t)}</p>`:''}${f.src.length?`<ol class="srcl">${f.src.map(srcItem).join('')}</ol>`:''}</li>`).join('')}</ul>`:''}
+   ${fl.length?`<h3 style="margin-top:18px">Money between them (${fl.length}, in date order)</h3><ul class="lnk">${fl.map(f=>`<li><div><b>${fmt$(f.amt)}</b> ${esc(N[f.from].label)} → ${esc(N[f.to].label)} <span class="muted">— ${esc(flowWhen(f))}</span></div>${f.t?`<p style="margin:2px 0">${esc(f.t)}</p>`:''}${kTag(f)}${f.src.length?`<ol class="srcl">${f.src.map(k=>srcItemP(k,f.pg&&f.pg[k])).join('')}</ol>`:''}</li>`).join('')}</ul>`:''}
    <div class="acts"><button class="chip" data-go="${esc(e.a)}">Open ${esc(N[e.a].label)}</button><button class="chip" data-go="${esc(e.b)}">Open ${esc(N[e.b].label)}</button></div>
    <p class="muted" style="margin-top:14px">${allS.length} document${allS.length===1?'':'s'} behind this link. Each opens the original file in a new tab.</p>`;
   $('panel').scrollTop=0;
@@ -709,7 +723,9 @@ function vItems(e){return e.items.filter(i=>S.lt.has(i.t))}
 function eInRange(e){if(!MR)return true;if(!e.yrs||!e.yrs.length)return S.undated;const a=+MR.a.slice(0,4),b=+MR.b.slice(0,4);return e.yrs.some(y=>y>=a&&y<=b)}
 function eShow(e){return vItems(e).length&&(!S.strong||e.strong)&&(!S.year||(e.y0==null?S.undated:e.y0<=S.year))&&eInRange(e)}
 function eType(e){const v=vItems(e);let best='other',r=99;v.forEach(i=>{const k=LTORD.indexOf(i.t);if(k<r){r=k;best=i.t}});return best}
-function srcTag(s){const x=D.sources[s];return x?`<a class="sref" href="${esc(x.u)}" target="_blank" rel="noopener" title="${esc(x.t)}">${esc(s)}${x.k==='court'?'':x.k==='news'?' (news)':' (secondary)'}</a>`:''}
+function srcU(s,p){const u=D.sources[s].u;return p&&!u.includes('#')?u+'#page='+p:u}
+function srcTag(s){return srcTagP(s)}
+function srcTagP(s,p){const x=D.sources[s];return x?`<a class="sref" href="${esc(srcU(s,p))}" target="_blank" rel="noopener" title="${esc(x.t)}">${esc(s)}${p?', p. '+p:''}${x.k==='court'?'':x.k==='news'?' (news)':' (secondary)'}</a>`:''}
 function hubHidden(e){if(S.lt.size<LTORD.length)return false;if(!S.hub||!(e.a==='JE'||e.b==='JE'))return false;const o=e.a==='JE'?e.b:e.a;if(N[o].cat==='person')return false;return !(S.sel&&(e.a===S.sel||e.b===S.sel))}
 function edgeOk(e,ids){return ids.has(e.a)&&ids.has(e.b)&&!(S.hub&&(e.a==='JE'||e.b==='JE')&&!(S.sel&&(e.a===S.sel||e.b===S.sel)))}
 function hood(start,hops,ids){const seen=new Set([start]);let fr=[start];for(let h=0;h<hops;h++){const nx=[];fr.forEach(id=>ADJ[id].forEach(e=>{if(!ids.has(e.a)||!ids.has(e.b)||!eShow(e))return;if(S.hub&&start!=='JE'&&(e.a==='JE'||e.b==='JE')&&id!=='JE'&&h>0)return;const o=e.a===id?e.b:e.a;if(!seen.has(o)){seen.add(o);nx.push(o)}}));fr=nx}return seen}
@@ -882,7 +898,7 @@ function storyPanel(){const st=S.story;if(!st)return;const all=D.stories,i=all.i
   if(st.ids.length){const fl=storyFlows(),top=[...fl].sort((a,b)=>b.amt-a.amt).slice(0,8);
     if(fl.length)tr=`<h3>Largest transfers in this view</h3><ul class="conn">${top.map(f=>`<li><i style="background:${CAT[N[f.from].cat][1]}"></i><div><b>${fmt$(f.amt)}</b> <button data-go="${esc(f.from)}">${esc(N[f.from].label)}</button> → <button data-go="${esc(f.to)}">${esc(N[f.to].label)}</button> <span>— ${esc(flowWhen(f))}</span></div></li>`).join('')}</ul><p class="muted" style="margin:6px 0 0">${fl.length} itemised transfer${fl.length===1?' sits':'s sit'} behind these arrows${MR?', '+esc(rangeTxt()):''}. Click an arrow on the map for its list.</p>`}
   $('panel').innerHTML=`<button class="pclose" data-close data-story aria-label="Close the story" title="Close (Esc)">×</button><span class="skick">${esc(st.kicker)}</span><h2>${esc(st.title)}</h2>
-   <p style="margin:10px 0 4px">${esc(st.body)}</p>${usesList(st)}${st.uses?'<h3>More on this</h3>':''}<ul class="role">${st.points.map(p=>`<li>${esc(p)}</li>`).join('')}</ul>${tr}
+   <p style="margin:10px 0 4px">${esc(st.body)}</p>${usesList(st)}${st.uses?'<h3>More on this</h3>':''}<ul class="role">${st.points.map(p=>`<li>${esc(p)}</li>`).join('')}</ul>${st.link?`<p><a href="${esc(st.link.u)}" target="_blank" rel="noopener">${esc(st.link.t)}</a></p>`:''}${tr}
    <h3>DOJ files behind this</h3><ol class="srcl">${st.src.map(k=>D.sources[k]?`<li><a href="${esc(D.sources[k].u)}" target="_blank" rel="noopener">${esc(D.sources[k].t)}</a></li>`:'').join('')}</ol>
    <div class="stnav"><button class="chip" data-st="${(i+1)%n}">Next: ${esc(nx.title)} →</button><button class="chip" data-st="x">${st.ids.length?'Back to the whole map':'Close'}</button></div>`;
   $('panel').scrollTop=0;
@@ -1037,10 +1053,11 @@ function pick(id,focus){
   const strongest=top.length?`<h3 style="margin-top:20px">Strongest links</h3><p class="muted" style="margin:2px 0 6px">Court-backed, ranked by dollars itemised and number of sources.</p><ul class="conn">${top.map(e=>{const o=e.a===id?e.b:e.a;return `<li><i style="background:${CAT[N[o].cat][1]}"></i><div><button data-go="${esc(o)}">${esc(N[o].label)}</button>${swTag(e)} <span>— ${esc(shortLab(e.labels))}</span></div></li>`}).join('')}</ul>`:'';
   const r=x.role||'';const parts=splitRole(r);
   const fl=(D.flows||[]).filter(f=>f.from===id||f.to===id).sort(byDate);
-  const mon=fl.length?`<h3 style="margin-top:20px">Money (itemised, in date order)</h3><p class="muted" style="margin:2px 0 6px">In ${fmt$(MIN[id]||0)} · Out ${fmt$(MOUT[id]||0)}</p><ul class="conn">${fl.map(f=>{const o=f.from===id?f.to:f.from;return `<li><i style="background:${CAT[N[o].cat][1]}"></i><div><b>${fmt$(f.amt)}</b> ${f.from===id?'to':'from'} <button data-go="${esc(o)}">${esc(N[o].label)}</button> <span>— ${esc(flowWhen(f))}${f.t?'; '+esc(f.t):''}</span></div></li>`}).join('')}</ul>`:'';
+  const mon=fl.length?`<h3 style="margin-top:20px">Money (itemised, in date order)</h3><p class="muted" style="margin:2px 0 6px">In ${fmt$(MIN[id]||0)} · Out ${fmt$(MOUT[id]||0)}</p><ul class="conn">${fl.map(f=>{const o=f.from===id?f.to:f.from;return `<li><i style="background:${CAT[N[o].cat][1]}"></i><div><b>${fmt$(f.amt)}</b> ${f.from===id?'to':'from'} <button data-go="${esc(o)}">${esc(N[o].label)}</button> <span>— ${esc(flowWhen(f))}${f.t?'; '+esc(f.t):''} ${kTag(f)}</span></div></li>`}).join('')}</ul>`:'';
   const full=fold(x.sum?'Read more: what the records show':'Read more','',`<ul class="role">${parts.map(p=>`<li>${esc(p)}</li>`).join('')}</ul>`);
   $('panel').innerHTML=`<button class="pclose" data-close aria-label="Close and clear selection" title="Close (Esc)">×</button><h2>${esc(x.label)}</h2><span class="tag t-${esc(x.conf)}">${{court:'Court / record',news:'Major news',secondary:'Secondary only, verify'}[x.conf]}</span>
    ${x.sum?`<div class="sum"><p><b>Who</b>${esc(x.sum.who)}</p><p><b>Money</b>${esc(x.sum.money)}</p><p><b>Still unknown</b>${esc(x.sum.open)}</p></div>${full}`:''}
+   ${x.more?`<div class="rmore"><h3>Articles and findings</h3><ul>${x.more.map(m=>`<li><a href="${esc(m.u)}" target="_blank" rel="noopener">${esc(m.t)}</a></li>`).join('')}</ul></div>`:''}
    <dl><dt>Kind</dt><dd>${esc(CAT[x.cat][0])}</dd>${x.jur?`<dt>Jurisdiction</dt><dd>${esc(x.jur)}</dd>`:''}${x.formed?`<dt>Formed</dt><dd>${esc(x.formed)}</dd>`:''}${x.status?`<dt>Status</dt><dd>${esc(x.status)}</dd>`:''}<dt>Links</dt><dd>${DEG[id]}</dd></dl>
    <div class="acts"><button class="chip" data-hop="1">Show its 1-hop network</button><button class="chip" data-hop="2">2 hops</button><button class="chip" data-hop="0">Whole map</button><button class="chip" data-pfrom>Find a path from here</button>${S.path?'<button class="chip" data-bp>Back to the route</button>':''}${(MIN[id]||MOUT[id])?`<button class="chip" data-mv>${S.money?'Exit money view':'Show its money'}</button>`:''}</div>
    ${x.sum?'':r.length>900?`<h3>What the records show</h3><p style="margin:4px 0">${esc(lead(parts))}</p>`:`<h3>What the records show</h3>${parts.length>1?`<ul class="role">${parts.map(p=>`<li>${esc(p)}</li>`).join('')}</ul>`:`<p style="margin:4px 0">${esc(r)}</p>`}`}

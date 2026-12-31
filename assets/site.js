@@ -25,7 +25,7 @@
       let score = 0;
       for (const w of words) score += (s.lt.includes(w) ? 20 : 0) + Math.min(s.lx.split(w).length - 1, 8);
       const whole = s.lx.indexOf(text);
-      if (s.lt.includes(text)) score += 40; else if (whole >= 0) score += 15;
+      if (s.u && s.lt.includes(text)) score += 80; if (s.lt.includes(text)) score += 40; else if (whole >= 0) score += 15;
       hits.push([score, s, whole]);
     }
     hits.sort((a, b) => b[0] - a[0]);
@@ -34,7 +34,7 @@
       const at = Math.max(0, (whole >= 0 ? whole : Math.max(0, s.lx.indexOf(words.find(w => s.lx.includes(w)) || ''))) - 60);
       const cut = s.x.slice(at, at + 180), end = at + 180 < s.x.length;
       const snip = (at ? '…' + cut.replace(/^\S*\s/, '') : cut).replace(end ? /\s\S*$/ : /$^/, '') + (end ? '…' : '');
-      return `<a href="${up}findings/${s.p === 'index' ? '' : s.p + '.html'}#${s.a}"><b>${mark(s.t, words)}</b><small>${esc(s.c)}</small><span>${mark(snip, words)}</span></a>`;
+      return `<a href="${up}${s.u || 'findings/' + (s.p === 'index' ? '' : s.p + '.html') + '#' + s.a}"><b>${mark(s.t, words)}</b><small>${esc(s.c)}</small><span>${mark(snip, words)}</span></a>`;
     }).join('') + (hits.length > 12 ? `<p>${hits.length - 12} more sections match. Add a word to narrow it down.</p>` : ''));
   }
   q.addEventListener('focus', () => load().catch(() => { loading = null; }));

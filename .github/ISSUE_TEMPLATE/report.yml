@@ -1,0 +1,26 @@
+name: Report a mistake or send a tip
+description: Something wrong or missing on the Epstein Entity Web
+title: "Report: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Anyone can read this. Please don't post victims' names or anyone's private details, such as addresses, phone numbers or account numbers.
+  - type: input
+    id: page
+    attributes:
+      label: Which page or map entry is it about?
+      placeholder: A link or a name
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What's wrong or missing?
+    validations:
+      required: true
+  - type: input
+    id: file
+    attributes:
+      label: Which file shows it?
+      placeholder: A link or an EFTA number. Leave it empty if you don't have one.

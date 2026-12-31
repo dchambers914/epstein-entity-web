@@ -77,10 +77,29 @@ code{font-size:.92em}
 .pager a{text-decoration:none;font-weight:600}.pager small{display:block;font-weight:400;color:var(--mut)}.pager .nx{text-align:right;margin-left:auto}
 footer{background:var(--deep);color:#b9d3ea;font-size:15px;padding:26px 0 34px}footer p{margin:6px 0;max-width:86ch}footer a{color:#8fd3ff}
 
+/* name pages, what's new, look up a name */
+section ul.chaps,.doc section ul.chaps{padding:0;max-width:none}
+.kick{margin:0 0 6px;color:var(--mut);font-size:15px}
+.name h1{font-size:clamp(30px,3.6vw,42px);max-width:26ch}
+.sum3{margin:26px 0 24px;border-top:2px solid var(--line);max-width:78ch}
+.sum3 div{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:4px 20px;padding:14px 0;border-bottom:1px solid var(--line)}
+.sum3 dt{font-weight:600;color:var(--mut);font-size:15px;padding-top:2px}.sum3 dd{margin:0;font-size:18px;line-height:1.5}
+.pay td:nth-child(3),.pay td:nth-child(4){min-width:5em;white-space:nowrap}.pay td.amt{min-width:5.5em;font-weight:600;white-space:nowrap}.pay td:nth-child(5){min-width:15em}
+.u{display:none}
+.cor td:first-child{white-space:nowrap;min-width:9.5em}.cor td:last-child{min-width:18em}
+.new{padding-block:34px 60px}.cols2{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:0 56px}
+.rep{align-self:start;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px 24px}
+.look{margin-top:clamp(40px,6vw,72px)}.look p{margin:14px 0}.look p:first-of-type{display:flex;flex-wrap:wrap;gap:10px}
+.nm{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:1px solid var(--line);border-radius:22px;background:var(--card);text-decoration:none;font-size:16px}.nm:hover{border-color:var(--link)}
+
 @media(max-width:1000px){.nine{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:860px){.cols{grid-template-columns:minmax(0,1fr);padding-top:20px}.side{position:static;max-height:none;border:1px solid var(--line);border-radius:12px;background:var(--card);padding:8px 16px}
+@media(max-width:860px){.cols2{grid-template-columns:minmax(0,1fr)}.sum3 div{grid-template-columns:minmax(0,1fr)}.cols{grid-template-columns:minmax(0,1fr);padding-top:20px}.side{position:static;max-height:none;border:1px solid var(--line);border-radius:12px;background:var(--card);padding:8px 16px}
 .hero>.in:first-child{grid-template-columns:minmax(0,1fr)}.two,.chaps{grid-template-columns:minmax(0,1fr)}.say p{max-width:none}.shot{justify-self:center;max-width:440px;margin:0}}
-@media(max-width:620px){body{font-size:16.5px}.nine{grid-template-columns:minmax(0,1fr)}.bar .in{gap:14px;padding-inline:16px}.bar nav{gap:16px}.in{padding-inline:16px}.find input{padding:0 10px}.nums{gap:14px 28px}
-.scroll table{min-width:560px}.res{position:fixed;left:16px;right:16px;top:60px;width:auto}}
+@media(max-width:760px){.bar{position:static}.bar .in{flex-wrap:wrap;padding-bottom:12px;gap:4px}.bar nav{gap:20px;overflow-x:auto;scrollbar-width:none}.bar nav a{white-space:nowrap}.find{flex:1 1 100%;margin:0}html{scroll-padding-top:16px}}
+@media(max-width:620px){body{font-size:16.5px}.nine{grid-template-columns:minmax(0,1fr)}.in{padding-inline:16px}.find input{padding:0 10px}.nums{gap:14px 28px}
+.scroll table{min-width:560px}.scroll table.pay,.scroll table.cor{min-width:0}.pay thead,.cor thead{display:none}
+.pay tr{display:grid;grid-template-columns:auto auto 1fr;gap:3px 14px;padding:13px 0;border-bottom:1px solid var(--line)}.pay td,.cor td{border:0;padding:0;min-width:0!important}
+.pay td:nth-child(1),.pay td:nth-child(5){grid-column:1/-1}.pay td:nth-child(5){order:1}.pay td:nth-child(6){order:2;grid-column:1/-1}.pay td:nth-child(6) br{display:none}.pay td:nth-child(6) a{margin-right:14px}.u{display:inline}
+.cor tr{display:block;padding:13px 0;border-bottom:1px solid var(--line)}.cor td{display:block}.cor td:first-child{color:var(--mut);font-size:14px}.cor td:nth-child(2){font-weight:600;margin:2px 0}.res{left:0;right:0;width:auto}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 @media print{.bar,.side,.toc,.pager{display:none}.cols{display:block}}

@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Jeffrey Epstein network map: companies, people, banks and payments</title><meta name="description" content="An interactive map of 497 companies, trusts, people and banks tied to Jeffrey Epstein, with 4,906 itemised payments and a source for every one."><link rel="canonical" href="https://dchambers914.github.io/epstein-entity-web/map/"><meta property="og:type" content="website"><meta property="og:title" content="Jeffrey Epstein network map: companies, people, banks and payments"><meta property="og:description" content="An interactive map of 497 companies, trusts, people and banks tied to Jeffrey Epstein, with 4,906 itemised payments and a source for every one."><meta property="og:url" content="https://dchambers914.github.io/epstein-entity-web/map/"><meta property="og:image" content="https://dchambers914.github.io/epstein-entity-web/assets/share.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<title>Jeffrey Epstein network map: companies, people, banks and payments</title><meta name="description" content="An interactive map of 497 companies, trusts, people and banks tied to Jeffrey Epstein, with 4,924 itemised payments and a source for every one."><link rel="canonical" href="https://dchambers914.github.io/epstein-entity-web/map/"><meta property="og:type" content="website"><meta property="og:title" content="Jeffrey Epstein network map: companies, people, banks and payments"><meta property="og:description" content="An interactive map of 497 companies, trusts, people and banks tied to Jeffrey Epstein, with 4,924 itemised payments and a source for every one."><meta property="og:url" content="https://dchambers914.github.io/epstein-entity-web/map/"><meta property="og:image" content="https://dchambers914.github.io/epstein-entity-web/assets/share.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="../assets/font.css">
 <style>
 /* VOICE: sober investigator's working file, clinical
@@ -648,8 +648,8 @@ function showPair(eid){const p=moneyPairs(inStory()?storyFlows():(D.flows||[])).
 
 /* ---------- search ---------- */
 function score(n,toks){let s=0;for(const tt of toks){const alts=tt.split('|').filter(Boolean),t=alts.find(a=>n._txt.includes(a));if(!t)return 0;
-  if(n._lab===t)s+=200;else if(n._lab.startsWith(t))s+=120;else if(new RegExp('\\b'+t.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')).test(n._lab))s+=90;else if(n._lab.includes(t))s+=60;else s+=10+(n._txt.split(t).length-1)*2}
-  if(n.cat==='person'&&toks.every(t=>t.split('|').some(a=>a&&n._lab.includes(a))))s+=60;
+  if(n._lab===t)s+=200;else if(n._lab.startsWith(t))s+=120;else if(new RegExp('\\b'+t.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')).test(n._lab))s+=90;else if(n._lab.includes(t))s+=60;else s+=10+Math.min(n._txt.split(t).length-1,40)*2}
+  if(toks.every(t=>t.split('|').some(a=>a&&n._lab.includes(a)))){s+=400;if(n.cat==='person')s+=60;if(n.id==='JE')s+=200;if(n._lab===toks.join(' '))s+=1000}
   return s+Math.min(DEG[n.id],20)/4}
 function onQuery(open){
   S.q=$('q').value.trim().toLowerCase();$('qx').hidden=!S.q;if(S.q){S.evt=null;markEv();if(S.story)dropStory()}S.active=-1;

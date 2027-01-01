@@ -10,6 +10,7 @@ Who paid Jeffrey Epstein, who he paid, and where the trail stops, traced through
 - `findings/`: the key findings, in 17 chapters.
 - `short.html`: the findings in 10 minutes: proven, likely and unknown.
 - `names/`: 29 short pages, one for each major person, company, bank, charity and home.
+- `letters.html`: 15 ready-to-send letters asking for the records that are still missing.
 - `whats-new.html`: the latest updates, corrections and how to report a mistake.
 - `assets/`: styles, the search index and the share picture.
 
